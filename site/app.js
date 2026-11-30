@@ -16,49 +16,78 @@ const store = {
   set(k, v) { try { localStorage.setItem("inadle:" + k, JSON.stringify(v)); } catch {} },
 };
 
-let C, DX, today, day, ctx;
-const APP_VERSION = "1";
-const DAY = 864e5;
-const dayNum = d => Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.parse(C.start + "T00:00:00Z")) / DAY);
-const fmt = n => new Date(Date.parse(C.start + "T00:00:00Z") + n * DAY).toLocaleDateString(undefined, { day: "numeric", month: "short", timeZone: "UTC" });
-const pick = (arr, n) => arr[((n % arr.length) + arr.length) % arr.length];
+let C, DX, ctx, L, day;   // day = index of the puzzle on screen within its mode's list
+const APP_VERSION = "2";
+const fmt = n => "#" + (n + 1);
+
+/* Catalogue: every puzzle is playable any time. Each mode keeps its own place. */
+const keyOf = {
+  case: c => "case:" + c.id,
+  groups: g => "groups:" + g.map(x => x.dx + x.tiles.join("|")).join(",").length + ":" + g.map(x => x.dx).join(","),
+  duel: r => "duel:" + r.map(x => x.id || x.answer + "-" + x.other).join(","),
+};
+const isDone = {
+  case: c => store.get(keyOf.case(c), {}).done,
+  groups: g => { const s = store.get(keyOf.groups(g), {}); return (s.found || []).length === 4 || s.miss >= 4; },
+  duel: r => (store.get(keyOf.duel(r), {}).cur || 0) >= r.length,
+};
+function nextUnplayed(mode, from) {
+  const list = L[mode];
+  for (let k = 1; k <= list.length; k++) { const i = (from + k) % list.length; if (!isDone[mode](list[i])) return i; }
+  return -1;
+}
+function position(mode) {
+  const p = store.get("pos:" + mode, null);
+  if (p != null && p < L[mode].length) return p;
+  const i = nextUnplayed(mode, -1);
+  return i < 0 ? 0 : i;
+}
+function advance(mode) {
+  const i = nextUnplayed(mode, position(mode));
+  if (i >= 0) store.set("pos:" + mode, i);
+  render();
+}
+function nextButton(mode, label) {
+  const i = nextUnplayed(mode, position(mode));
+  if (i < 0) return h("p", { class: "stats" }, "That was the last one. You've played them all.");
+  return h("button", { class: "btn primary", onclick: () => advance(mode) }, label + " →");
+}
 
 async function boot() {
   try { C = await (await fetch("content.json", { cache: "no-cache" })).json(); }
   catch { $("#app").append(h("p", { class: "empty" }, "The first puzzles are still being written. Check back soon.")); return; }
   DX = Object.fromEntries(C.dx.map(d => [d.id, d]));
-  today = Math.min(dayNum(new Date()), C.days.length - 1);
-  const q = new URLSearchParams(location.search).get("d");
-  day = q != null && +q >= 0 && +q <= today ? +q : today;
-  $("#prev").onclick = () => go(day - 1);
-  $("#next").onclick = () => go(day + 1);
+  L = {
+    case: C.days.map(d => d.case),
+    groups: C.days.map(d => d.groups).filter(g => g?.length === 4),
+    duel: C.days.map(d => d.duel).filter(r => r?.length),
+  };
   addEventListener("hashchange", render);
   $("#fb-open").onclick = openFeedback;
   $("#fb-cancel").onclick = () => $("#fb").close();
   render();
 }
-function go(n) { day = Math.max(0, Math.min(today, n)); render(); }
 
 function render() {
-  const D = C.days[day];
-  const has = { case: true, groups: D.groups?.length === 4, duel: D.duel?.length > 0 };
+  const has = { case: L.case.length > 0, groups: L.groups.length > 0, duel: L.duel.length > 0 };
   let tab = (location.hash || "#case").slice(1);
   if (!has[tab]) tab = "case";
   document.querySelectorAll("nav a").forEach(a => { a.classList.toggle("on", a.dataset.tab === tab); a.hidden = !has[a.dataset.tab]; });
   ctx = { mode: tab, items: [], state: {} };
-  $("#date").textContent = day === today ? "Today" : fmt(day);
-  $("#prev").disabled = day <= 0;
-  $("#next").disabled = day >= today;
+  day = position(tab);
+  store.set("pos:" + tab, day);   // stay on this puzzle (result included) until "Next" is pressed
+  const played = L[tab].filter(x => isDone[tab](x)).length;
+  $("#count").textContent = `${played} of ${L[tab].length} played`;
   const app = $("#app");
   app.replaceChildren();
-  ({ case: renderCase, groups: renderGroups, duel: renderDuel }[tab] || renderCase)(app, D);
+  ({ case: renderCase, groups: renderGroups, duel: renderDuel }[tab])(app, L[tab][day]);
   window.scrollTo(0, 0);
 }
 
 /* ---------------- Case ---------------- */
-function renderCase(app, D) {
-  const c = D.case, ans = DX[c.dx];
-  const key = "case:" + (c.id || day);
+function renderCase(app, c) {
+  const ans = DX[c.dx];
+  const key = keyOf.case(c);
   const s = store.get(key, { tries: [], done: false, won: false });
   const shown = s.done ? 6 : Math.min(6, s.tries.length + 1);
   ctx.ref = `case=${c.id} dx=${c.dx} model=${c.model || "?"}`;
@@ -100,8 +129,8 @@ function renderCase(app, D) {
     h("p", {}, c.why),
     c.key ? h("p", { class: "key" }, c.key) : null,
     h("div", { class: "row" },
-      h("button", { class: "btn primary", onclick: e => share(e.target, caseShare(c, s)) }, "Copy result"),
-      h("a", { class: "btn", href: "#groups" }, "Groups →")),
+      nextButton("case", "Next case"),
+      h("button", { class: "btn", onclick: e => share(e.target, caseShare(c, s)) }, "Copy result")),
     statsLine("case"));
   app.prepend(res);
   app.querySelector(".tries")?.remove();
@@ -109,7 +138,7 @@ function renderCase(app, D) {
 
 function caseShare(c, s) {
   const squares = s.tries.map(t => t === c.dx ? "🟩" : DX[t].cat === DX[c.dx].cat ? "🟨" : "⬜").join("");
-  return `inadle ${fmt(day)} · case ${s.won ? s.tries.length : "X"}/6\n${squares}`;
+  return `inadle case ${fmt(day)} · ${s.won ? s.tries.length : "X"}/6\n${squares}`;
 }
 
 function guessBox(used, onPick) {
@@ -140,9 +169,8 @@ function guessBox(used, onPick) {
 }
 
 /* ---------------- Groups ---------------- */
-function renderGroups(app, D) {
-  const g = D.groups;
-  const key = "groups:" + g.map(x => x.dx + x.tiles.join("|")).join(",").length + ":" + g.map(x => x.dx).join(",");
+function renderGroups(app, g) {
+  const key = keyOf.groups(g);
   const s = store.get(key, { found: [], miss: 0, sel: [], log: [] });
   const done = s.found.length === 4 || s.miss >= 4;
   const order = seededShuffle(g.flatMap((grp, gi) => grp.tiles.map(t => ({ t, gi }))), day * 7 + 1);
@@ -202,8 +230,8 @@ function renderGroups(app, D) {
       h("h2", {}, won ? "Solved" : "Out of mistakes"),
       h("div", { class: "sub" }, won ? `${s.miss} mistake${s.miss === 1 ? "" : "s"}` : `${s.found.length} of 4 found`),
       h("div", { class: "row" },
-        h("button", { class: "btn primary", onclick: e => share(e.target, `inadle ${fmt(day)} · groups\n` + s.log.map(r => r.map(i => em[i]).join("")).join("\n")) }, "Copy result"),
-        h("a", { class: "btn", href: "#duel" }, "Duel →")),
+        nextButton("groups", "Next board"),
+        h("button", { class: "btn", onclick: e => share(e.target, `inadle groups ${fmt(day)}\n` + s.log.map(r => r.map(i => em[i]).join("")).join("\n")) }, "Copy result")),
       statsLine("groups")));
   }
 }
@@ -216,9 +244,8 @@ function seededShuffle(arr, seed) {
 }
 
 /* ---------------- Duel ---------------- */
-function renderDuel(app, D) {
-  const rounds = D.duel;
-  const key = "duel:" + rounds.map(x => x.id || x.answer + "-" + x.other).join(",");
+function renderDuel(app, rounds) {
+  const key = keyOf.duel(rounds);
   const s = store.get(key, { picks: [], cur: 0 });
   const done = s.cur >= rounds.length;
   const r = Math.min(s.cur, rounds.length - 1);
@@ -237,7 +264,8 @@ function renderDuel(app, D) {
       h("div", { class: "sub" }, "Differential duel"),
       ...rounds.map((rd, i) => h("p", {}, h("b", {}, (s.picks[i] === rd.answer ? "✓ " : "✗ ") + DX[rd.answer].name), " over ", DX[rd.other].name, ". ", h("span", { style: "color:var(--muted)" }, rd.disc))),
       h("div", { class: "row" },
-        h("button", { class: "btn primary", onclick: e => share(e.target, `inadle ${fmt(day)} · duel ${score}/${rounds.length}\n` + s.picks.map((p, i) => p === rounds[i].answer ? "🟩" : "🟥").join("")) }, "Copy result")),
+        nextButton("duel", "Next duel"),
+        h("button", { class: "btn", onclick: e => share(e.target, `inadle duel ${fmt(day)} · ${score}/${rounds.length}\n` + s.picks.map((p, i) => p === rounds[i].answer ? "🟩" : "🟥").join("")) }, "Copy result")),
       statsLine("duel")));
     return;
   }
@@ -266,15 +294,14 @@ function renderDuel(app, D) {
 
 /* ---------------- shared ---------------- */
 function record(mode, won, n) {
-  const st = store.get("stats:" + mode, { played: 0, won: 0, streak: 0, best: 0, last: null, days: {} });
-  if (st.days[day]) return;
-  st.days[day] = won ? (n || 1) : 0;
+  const st = store.get("stats:" + mode, { played: 0, won: 0, streak: 0, best: 0, seen: {} });
+  st.seen = st.seen || {};
+  const id = keyOf[mode](L[mode][day]);
+  if (id in st.seen) return;
+  st.seen[id] = won ? (n || 1) : 0;
   st.played++; if (won) st.won++;
-  if (day === today) {
-    st.streak = won && st.last === today - 1 ? st.streak + 1 : won ? 1 : 0;
-    st.last = won ? today : st.last;
-    st.best = Math.max(st.best, st.streak);
-  }
+  st.streak = won ? st.streak + 1 : 0;
+  st.best = Math.max(st.best, st.streak);
   store.set("stats:" + mode, st);
 }
 function statsLine(mode) {
@@ -308,7 +335,7 @@ function openFeedback() {
       `About: ${it.label}${it.text && !it.label.includes(it.text) ? `: "${it.text}"` : ""}`,
       `Note: ${note.value.trim()}`,
       "---",
-      `ref: day ${day} (${fmt(day)}) · ${ctx.mode} · ${ctx.ref || ""}`,
+      `ref: ${ctx.mode} ${fmt(day)} of ${L[ctx.mode].length} · ${ctx.ref || ""}`,
       `state: ${JSON.stringify(ctx.state)}`,
       `build: content ${C.version || "?"} (${C.built || "?"}) · app ${APP_VERSION}`,
       `screen: ${innerWidth}x${innerHeight} · ${matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"} · ${new Date().toISOString()}`,

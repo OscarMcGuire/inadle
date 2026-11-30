@@ -42,10 +42,7 @@ header {
 nav { display: flex; gap: 4px; }
 nav a { color: var(--muted); text-decoration: none; padding: 6px 10px; border-radius: 8px; font-weight: 500; font-size: 15px; }
 nav a.on { color: var(--ink); background: var(--card); box-shadow: 0 0 0 1px var(--line); }
-.day { margin-left: auto; display: flex; align-items: center; gap: 2px; color: var(--muted); font-size: 14px; }
-.day button { background: none; border: 0; padding: 4px 8px; font-size: 18px; color: var(--muted); border-radius: 6px; }
-.day button:disabled { opacity: .25; cursor: default; }
-.day button:not(:disabled):hover { color: var(--ink); }
+.day { width: 100%; display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 14px; }
 
 main { max-width: 640px; width: 100%; margin: 0 auto; padding: 8px 16px 32px; flex: 1; }
 footer { text-align: center; color: var(--muted); font-size: 12px; padding: 16px; }
@@ -138,9 +135,8 @@ footer { text-align: center; color: var(--muted); font-size: 12px; padding: 16px
 }
 
 /* ---------- feedback ---------- */
-.fb-open { margin-left: 10px; background: none; border: 1px solid var(--line); color: var(--muted); border-radius: 999px; padding: 3px 11px !important; font-size: 13px !important; font-weight: 500; }
+.fb-open { margin-left: auto; background: none; border: 1px solid var(--line); color: var(--muted); border-radius: 999px; padding: 3px 11px !important; font-size: 13px !important; font-weight: 500; }
 .fb-open:hover { color: var(--ink); }
-@media (max-width: 420px) { .fb-open { margin-left: auto; } }
 
 dialog { border: 1px solid var(--line); border-radius: 16px; background: var(--card); color: var(--ink); width: min(440px, calc(100vw - 32px)); padding: 18px; }
 dialog::backdrop { background: rgba(0,0,0,.35); }
