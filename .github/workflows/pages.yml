@@ -18,5 +18,6 @@ jobs:
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with: { path: site }
+      - run: sleep 20   # deploy-pages sometimes can't see a just-uploaded artifact ("No artifacts named github-pages")
       - id: d
         uses: actions/deploy-pages@v4
