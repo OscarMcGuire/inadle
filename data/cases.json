@@ -95,52 +95,49 @@
  },
  "20": {
   "dx": 20,
-  "writer": "tencent/hy4",
+  "writer": "anthropic/claude-haiku-5.5",
+  "clues": [
+   "'I just feel off lately, tired, chest sometimes tight'; 34-year-old woman, dental hygienist, primary care visit.",
+   "Husband reports three sudden episodes since March, waking gasping, heart pounding, mid-meeting once; no pattern he sees.",
+   "Works night shifts, drinks four energy drinks daily; started pseudoephedrine for allergies in February; sleeps poorly.",
+   "Surge during visit peaks within minutes: palpitations, diaphoresis, tremor, dyspnea, derealization, fear of dying; HR 124.",
+   "Stopped running and highway driving since April; checks pulse hourly; worries attacks mean heart attack; carries cold water.",
+   "Holter 48h normal; TSH normal; urine drug screen negative; attacks persisted after stopping energy drinks and pseudoephedrine six weeks."
+  ],
   "clue_criteria": [
    "context",
-   "context",
+   "Recurrent unexpected panic attacks",
    "context",
    "Abrupt surge with prominent symptoms",
-   "Persistent concern about future attacks; Maladaptive behavior change",
-   "Recurrent unexpected panic attacks; Not due to a substance or condition; Not better explained by another disorder"
+   "Maladaptive behavior change",
+   "Not due to a substance or condition"
   ],
-  "clues": [
-   "\"I just feel awful inside,\" 27-year-old male Ethiopian-born taxi dispatcher, brought to emergency department after evening shift.",
-   "Partner reports three month-long episodes of sudden distress; missed family dinners; irritable; insomnia; worries about bills and health.",
-   "Recently started extra night shifts; drinks two coffees daily; father treated for hypertension; no fever, weight loss, or exertional chest pain.",
-   "During interview, abrupt intense fear peaks in six minutes; palpitations, sweating, trembling, breathlessness, chest tightness, dizziness, fear of dying.",
-   "For six weeks, checks pulse repeatedly; avoids gym and solo driving; carries partner's scarf; asks whether next episode means heart failure.",
-   "Two earlier unprovoked episodes at laundromat and during sleep; ECG, troponin, TSH, glucose, urine drug screen normal; no cued situations."
-  ],
-  "ruled_out": "Substance/medication-induced anxiety, medical causes, and cued attacks better explained by another disorder",
-  "id": "20-10",
+  "ruled_out": "Substance or medication-induced attacks (caffeine, sympathomimetic pseudoephedrine) and cardiac arrhythmia or hyperthyroidism are excluded by normal Holter, TSH and negative drug screen, with attacks persisting after stopping stimulants. GAD is excluded because symptoms are discrete surges peaking within minutes rather than chronic diffuse worry. Social anxiety and specific phobia are excluded because attacks occur unexpectedly without a cue, including during a routine visit.",
+  "id": "20-1",
   "grade": {
    "grader": "z-ai/glm-5.3-flash",
-   "solve_clue": 4,
+   "solve_clue": 2,
    "solved": true,
-   "too_easy": false,
+   "too_easy": true,
    "ambiguous": false,
    "guess": "Panic Disorder",
    "accuracy": 5,
    "progression": 5,
    "no_giveaway": 5,
    "realism": 5,
-   "problems": [
-    "Clue 2's phrase 'three month-long episodes' is slightly ambiguous, potentially conflating episode duration with the DSM one-month persistent concern criterion.",
-    "Clue 3 mentions two coffees daily but the case never explicitly addresses whether caffeine is temporally linked to the attacks, leaving the substance-exclusion criterion only partially addressed by the normal urine drug screen."
-   ]
+   "problems": []
   },
   "explain": {
-   "why": "The patient has recurrent, unprovoked attacks—including one observed peaking in six minutes with seven symptoms—followed by six weeks of pulse-checking, avoidance, and fear of heart failure, meeting full panic disorder criteria. Normal ECG, troponin, TSH, glucose, and drug screen, plus attacks with no cue and even during sleep, rule out medical causes, substance-induced anxiety, and phobic attacks. His worry about bills sounds GAD-like, but his fear arrives as discrete surges with avoidance, not constant worry across topics.",
+   "why": "She has recurrent unexpected panic attacks, more than a month of worry that attacks mean heart attack, and maladaptive changes like quitting running, avoiding highways, and hourly pulse checks. Each episode is a discrete surge peaking within minutes with six of the thirteen symptoms, which is not the chronic diffuse worry of GAD. The main alternative—substance-induced or cardiac attacks—fits poorly because the Holter, TSH, and drug screen are normal and attacks persisted six weeks after stopping energy drinks and pseudoephedrine.",
    "clues": [
-    "Context: age 27 fits panic disorder's typical onset; vague inner distress has no specific trigger or feared object.",
-    "Sudden, discrete episodes with health worries show recurrent attacks plus persistent concern, unlike continuous generalized worry.",
-    "Context: modest caffeine, no exertional chest pain, fever, or weight loss argue against medical or substance causes.",
-    "An observed attack peaking within minutes with palpitations, sweating, trembling, breathlessness, chest tightness, dizziness, and fear of dying meets attack criteria.",
-    "Six weeks of pulse-checking, avoiding gym and solo driving, and a safety scarf show maladaptive change and fear of consequences.",
-    "Unprovoked attacks at the laundromat and during sleep with normal workup and no cues confirm recurrence and exclude medical, substance, and phobic causes."
+    "Nonspecific fatigue and chest tightness in primary care is a typical panic entry point, ruling in nothing by itself.",
+    "Three abrupt episodes, even from sleep and with no pattern, fulfill recurrent unexpected attacks required for diagnosis.",
+    "Caffeine, pseudoephedrine, and night shifts are potential medical or substance mimics that must be excluded before diagnosing panic.",
+    "A minutes-long surge with six symptoms exceeds the four-symptom minimum, qualifying as a full panic attack.",
+    "Avoiding running and highways, hourly pulse checks, and heart-attack worry show maladaptive behavior change plus month-long anticipatory anxiety.",
+    "Normal Holter, TSH, and drug screen, plus persistence after stopping stimulants, exclude cardiac, thyroid, and substance causes."
    ],
-   "key": "Recurrent unexpected panic attacks plus a month or more of worry or avoidance, once medical and substance causes are excluded, define panic disorder."
+   "key": "Recurrent unexpected attacks plus a month of worry or avoidance, once substances and medical causes are excluded, define panic disorder."
   }
  },
  "25": {
@@ -1055,25 +1052,25 @@
  },
  "93": {
   "dx": 93,
-  "writer": "tencent/hy4",
+  "writer": "anthropic/claude-haiku-5.5",
+  "clues": [
+   "\"My tummy really hurts, I want to go home\"; 8-year-old boy, Grade 3 pupil, seen in primary care",
+   "Mother reports stained underwear hidden in bedroom; began after family relocated and he changed schools",
+   "Also wets bed most nights, previously dry; father says he is \"lazy\" about bathroom; attendance patchy",
+   "Watery brown leakage on underwear; abdomen distended, firm left-sided mass; child admits hiding soiled pants",
+   "Diary: soiling 4-6 times monthly for 5 months; often unaware of urge, sometimes deliberate avoidance",
+   "Normal lower-limb reflexes and anal tone; meconium passed within 24 hours of birth; X-ray shows fecal loading"
+  ],
   "clue_criteria": [
    "context",
    "context",
    "context",
    "Repeated passage of feces inappropriately",
-   "Specify constipation and overflow status",
-   "Regular monthly episodes over time; Age-appropriate developmental threshold met; Not caused by a substance or disease"
+   "Regular monthly episodes over time",
+   "Not caused by a substance or disease"
   ],
-  "clues": [
-   "\"My stomach keeps hurting at school,\" says a 7-year-old boy, second-grader and school chess-club member.",
-   "Teacher reports odor, withdrawn behavior, repeated bathroom trips; mother notes stained underwear most weeks since September.",
-   "Recent move, new baby sister, halal school lunches; hard stools since toddlerhood; occasional wet pants; no laxatives.",
-   "Clinician finds brown streaking in underwear; child says accidents happen in class, sometimes hidden in backpack.",
-   "Abdominal palpation reveals left-lower-quadrant stool mass; rectal exam shows hard stool with watery leakage around it.",
-   "Calendar documents ≥1 episode monthly for 5 months; age 7, trained since 3; normal reflexes, meconium day 1, biopsy not indicated; no IBD signs."
-  ],
-  "ruled_out": "Functional constipation without soiling; Hirschsprung disease; neurogenic bowel from spinal or sacral lesion; substance or medical disease causes; developmental delay or lack of toilet training; enuresis",
-  "id": "93-10",
+  "ruled_out": "Hirschsprung disease and neurogenic bowel from spinal or sacral lesion (normal neuro exam, normal anal tone, neonatal meconium passed on time); enuresis, since the soiled material is stool, not urine",
+  "id": "93-0",
   "grade": {
    "grader": "z-ai/glm-5.3-flash",
    "solve_clue": 2,
@@ -1082,45 +1079,48 @@
    "ambiguous": false,
    "guess": "Encopresis",
    "accuracy": 5,
-   "progression": 5,
+   "progression": 4,
    "no_giveaway": 5,
    "realism": 5,
-   "problems": []
+   "problems": [
+    "Clue 6's explicit rule-outs (reflexes, meconium, fecal loading) are clinically appropriate but make the diagnosis essentially confirmed by a specialist workup, slightly front-loading the clinch — though this is realistic for a primary care case.",
+    "Bedwetting (clue 3) is a plausible comorbidity (5-30% of encopresis cases) and the case correctly keeps it secondary, but it could briefly mislead toward enuresis; this serves progression rather than accuracy."
+   ]
   },
   "explain": {
-   "why": "The 7-year-old has monthly soiling for five months with hidden stool-stained underwear, chronic hard stools, and a palpable stool mass with watery leakage around it — the classic constipation-with-overflow pattern. Age 7 and successful toileting since age 3 meet the developmental threshold, while normal reflexes, day-1 meconium, no IBD signs, and no laxatives exclude medical or substance causes. Functional constipation alone fits less well because the repeated inappropriate passage of stool into clothing is exactly what elevates this case to encopresis.",
+   "why": "This 8-year-old has monthly soiling for 5 months with overflow leakage around an impacted stool mass, the classic encopresis-with-constipation pattern. Hirschsprung disease and neurogenic bowel fit less well because meconium was passed on time and the neurologic exam and anal tone are normal, pointing to functional constipation instead.",
    "clues": [
-    "School-age boy with abdominal pain fits the typical encopresis profile; age 7 exceeds the age-4 developmental threshold.",
-    "Odor and stained underwear most weeks since September document repeated, socially noticeable soiling sustained over months.",
-    "Stressors and lifelong hard stools fit constipation-linked soiling; no laxatives rules out substance-caused soiling; wet pants suggest coexisting urinary incontinence.",
-    "Brown streaking and accidents hidden in a backpack confirm repeated inappropriate stool passage, not just constipation alone.",
-    "Left-lower-quadrant stool mass with hard stool and watery leakage around it is the classic overflow-incontinence examination finding.",
-    "Calendar confirms at least one monthly episode for 5 months; toileting achieved; normal reflexes, meconium, and no IBD exclude medical causes."
+    "Abdominal pain in a school-age boy fits the typical encopresis profile and constipation-related pain.",
+    "Hidden stained underwear confirms repeated inappropriate soiling; the relocation suggests a psychosocial trigger or contribution.",
+    "New bedwetting shows coexisting urinary incontinence, common with overflow; blame and patchy attendance reflect behavioral and school strain.",
+    "Watery leakage around a firm left-sided mass is classic overflow soiling around impacted stool; hiding shows some awareness.",
+    "Soiling 4-6 times monthly for 5 months meets the frequency threshold; involuntary and deliberate episodes both qualify.",
+    "Normal reflexes, anal tone, and timely meconium rule out neurogenic bowel and Hirschsprung; fecal loading supports constipation."
    ],
-   "key": "Once a child over 4 soils at least monthly for 3 months, it is encopresis — usually involuntary overflow around a hard constipation stool mass."
+   "key": "Encopresis is repeated soiling in a child over 4, at least monthly for 3 months, usually from constipation with overflow, once Hirschsprung and neurogenic causes are excluded."
   }
  },
  "92": {
   "dx": 92,
-  "writer": "tencent/hy4",
+  "writer": "anthropic/claude-haiku-5.5",
+  "clues": [
+   "Seven-year-old boy, Year 2 pupil: \"I just want to stop feeling so tired at school.\"",
+   "Mother reports wet sheets most nights since newborn sister arrived four months ago; dry previously for one year.",
+   "Teacher notes daytime inattention and poor sleep; constipation for two weeks, hard stools, grandmother's family history of wetting.",
+   "Child reports wet pyjamas on waking; voids into bed on 9 of 14 diary nights; hides sheets from mother.",
+   "Age 7 years 3 months; wetting on 5 nights weekly for four months; no daytime accidents reported.",
+   "Urinalysis negative for glucose, nitrite, leukocytes; normal neuro exam, no sacral dimple; stool soft, daily."
+  ],
   "clue_criteria": [
    "context",
    "context",
    "context",
-   "Repeated voiding into bed or clothes; Specify nocturnal, diurnal, or both",
-   "Minimum age reached; Frequency or distress threshold met",
-   "No substance or medical cause; Frequency or distress threshold met; Specify nocturnal, diurnal, or both"
+   "Repeated voiding into bed or clothes",
+   "Frequency or distress threshold met",
+   "No substance or medical cause"
   ],
-  "clues": [
-   "\"I just feel bad in the mornings,\" says a 7-year-old boy, second-grader, school choir, backpack clutched.",
-   "Mother reports damp pajamas most nights since starting school 10 weeks ago; teacher notes afternoon distraction, low mood.",
-   "Recent move, new baby sister, late toilet training; father wet bed until age nine; occasional constipation, no medications.",
-   "In ED after minor wrist sprain, child admits hiding wet sheets; daytime underwear dry, no dribbling or dysuria.",
-   "Sleepover avoidance, refuses camp, tearful when sheets mentioned; calendar shows 3-4 wet nights weekly for four months.",
-   "Normal exam, lumbosacral skin, gait, reflexes; urinalysis, glucose, culture negative; no fever, polydipsia, weight loss, seizures."
-  ],
-  "ruled_out": "urinary tract infection, diabetes mellitus, neurogenic bladder from spinal dysraphism, nocturnal seizures, medication/diuretic effects, constipation/encopresis, anatomic or neurologic causes",
-  "id": "92-10",
+  "ruled_out": "Urinary tract infection, diabetes mellitus, neurogenic bladder from spinal dysraphism, and encopresis with soiling.",
+  "id": "92-1",
   "grade": {
    "grader": "z-ai/glm-5.3-flash",
    "solve_clue": 2,
@@ -1128,25 +1128,27 @@
    "too_easy": true,
    "ambiguous": false,
    "guess": "Enuresis",
-   "accuracy": 5,
-   "progression": 5,
+   "accuracy": 4,
+   "progression": 4,
    "no_giveaway": 5,
-   "realism": 5,
+   "realism": 4,
    "problems": [
-    "Clue 3 mentions occasional constipation, but the final clue's workup does not document evaluation or exclusion of constipation/encopresis, which is a listed exclusion."
+    "Clue 3 states constipation with hard stools for two weeks, but clue 6 reports stool soft and daily, an internal contradiction.",
+    "Frequency counts differ between clues: clue 4 reports 9 of 14 diary nights (~4.5/week) while clue 6 states 5 nights weekly; both meet threshold but the discrepancy is sloppy.",
+    "The brief constipation mentioned in clue 3 is never addressed as a potential contributing/exclusionary factor in clue 6's rule-out summary."
    ]
   },
   "explain": {
-   "why": "A 7-year-old with 3-4 wet nights weekly for four months meets the age, frequency, duration, and distress criteria for enuresis. The nocturnal-only pattern, father's childhood bedwetting, late toilet training, and recent stressors fit typical nocturnal enuresis. UTI, diabetes, and neurogenic bladder fit less well because dysuria, polydipsia, weight loss, and neurologic signs are absent and testing is negative.",
+   "why": "This seven-year-old relapsed to bedwetting after a year of dryness when his new sister arrived, wetting five nights weekly for four months with clear distress, meeting every enuresis threshold as a secondary, nocturnal case. The workup rules out the medical mimics: urinalysis excludes UTI and diabetes, the normal neurologic and sacral exam excludes spinal dysraphism, and soft daily stools exclude constipation and encopresis. Stressors like a new sibling are a classic trigger for secondary enuresis, and the family history fits its hereditary tendency.",
    "clues": [
-    "Morning distress in a school-age boy hints at nighttime wetting; no daytime urinary symptoms are mentioned.",
-    "Damp pajamas most nights for ten weeks show frequent nocturnal wetting emerging around a school stressor.",
-    "Move, new baby, late toilet training, and father's bedwetting until nine support stress triggers and family history.",
-    "Hiding wet sheets shows shame; dry daytime underwear without dribbling or dysuria argues against UTI or anatomic causes.",
-    "Sleepover and camp avoidance document distress; 3-4 wet nights weekly for four months meets the frequency threshold.",
-    "Normal lumbosacral skin and reflexes with negative urinalysis, glucose, and culture exclude neurogenic bladder, diabetes, UTI, and seizures."
+    "School-age boy with fatigue and distress shows the typical age, impairment, and low mood of enuresis.",
+    "Relapse after one dry year, triggered by a new sibling, defines secondary enuresis.",
+    "Family history supports enuresis; inattention suggests comorbid ADHD; constipation is a common treatable contributor.",
+    "Night-only wetting on 9 of 14 diary nights meets frequency; hiding sheets shows shame and distress.",
+    "Age 7, wetting five nights weekly for four months meets age and frequency-duration thresholds; nocturnal only.",
+    "Negative urinalysis, normal neuro exam, no sacral dimple, and normal stools exclude UTI, diabetes, spinal cause, encopresis."
    ],
-   "key": "After age five, wetting at least twice weekly for three months—or causing significant distress—with medical causes excluded equals enuresis."
+   "key": "Diagnose enuresis when a child over five wets at least twice weekly for three months or is distressed, after medical causes are excluded, remembering it can reappear (secondary) after stress such as a new sibling."
   }
  },
  "42": {
@@ -1297,51 +1299,52 @@
  },
  "43": {
   "dx": 43,
-  "writer": "tencent/hy4",
+  "writer": "anthropic/claude-haiku-5.5",
+  "clues": [
+   "“I'm wiped all the time and my stomach's wrecked.” 20-year-old male, first-year university student, part-time barista.",
+   "Flatmate reports bathroom running after late dinners, three or four nights weekly since October; empties cereal boxes.",
+   "Rowing club member since 17; reflux treated with omeprazole; recent weight-category switch; says he eats “clean” most days.",
+   "Interview: episodes of about 3,000 kcal within two hours, feels unable to stop; eats until physically uncomfortable.",
+   "Russell sign on knuckles; bilateral parotid enlargement; palatal enamel erosion; admits self-induced vomiting after most binges.",
+   "BMI 23, stable two years; vomiting or laxatives ~9 times weekly for four months; no low-weight restriction."
+  ],
   "clue_criteria": [
    "context",
    "context",
    "context",
-   "Recurrent binge eating episodes; Subjective loss of control",
-   "Recurrent compensatory behaviors; Binges and compensation both weekly",
-   "Self-evaluation driven by shape; Binges and compensation both weekly; Not only during anorexia; Differential exclusion: binge eating disorder, purging disorder, anorexia nervosa, medical/substance causes, subthreshold"
+   "Recurrent binge eating episodes",
+   "Recurrent compensatory behaviors",
+   "Binges and compensation both weekly; Not only during anorexia"
   ],
-  "clues": [
-   "\"I just feel bloated and wiped out lately\"; 21-year-old woman; full-time university student; cafeteria job.",
-   "Roommate reports missing food, bathroom fan running, irritability after evenings out; pattern noted since midterm week, about four months.",
-   "Recently joined climbing club; vegetarian since freshman year; grandmother with thyroid disease; denies dieting; grades stable; denies low mood.",
-   "Describes two-hour late-night episodes: whole cereal box, sandwiches, cookies; \"I couldn't stop even when nauseated\"; occurs 3-4 nights weekly.",
-   "After episodes, runs stairs for an hour; admits vomiting or laxatives when dorm gym closed; average five compensation episodes weekly.",
-   "BMI 22.4; menses regular; potassium normal; dental enamel erosion; says, \"If I gain five pounds, I am worthless\"; no marked low weight ever; thyroid, glucose, medication and substance review unremarkable; symptoms persist monthly since September."
-  ],
-  "ruled_out": "Anorexia nervosa, binge-purge type: weight consistently normal or near-normal and no history of markedly low body weight; also rules out binge eating disorder by recurrent compensation, purging disorder by objectively large episodes with loss of control, medical/substance causes by unremarkable review, and subthreshold presentations by weekly frequency for over three months.",
-  "id": "43-10",
+  "ruled_out": "Anorexia nervosa, binge-purge type (weight normal, no low-weight restriction); purging disorder (objective large binges with loss of control present); binge eating disorder (regular compensation present).",
+  "id": "43-0",
   "grade": {
    "grader": "z-ai/glm-5.3-flash",
-   "solve_clue": 5,
+   "solve_clue": 2,
    "solved": true,
-   "too_easy": false,
+   "too_easy": true,
    "ambiguous": false,
    "guess": "Bulimia Nervosa",
-   "accuracy": 4,
-   "progression": 5,
+   "accuracy": 5,
+   "progression": 4,
    "no_giveaway": 5,
    "realism": 5,
    "problems": [
-    "Clue 6 says 'symptoms persist monthly since September,' which contradicts the weekly frequency required by the threshold (clues 2 and 4 correctly state 3-4 nights weekly over ~4 months; 'monthly' appears to be a wording error)"
+    "Clue 6 states 'no low-weight restriction' only at the end, which slightly telegraphs that anorexia nervosa was the main differential rather than ruling it out earlier in a more natural way.",
+    "Clue 3's 'weight-category switch' for rowing could be interpreted as legitimizing restriction, which slightly muddies whether purging is weight/shape-driven versus sport-driven; a clarifying detail on motives would sharpen the criterion."
    ]
   },
   "explain": {
-   "why": "Four months of weekly, objectively large binge episodes with loss of control plus about five compensatory episodes weekly (exercise, vomiting, laxatives) meet the frequency and duration thresholds, with self-worth unduly tied to weight despite a normal BMI. Anorexia nervosa, binge-purge type fits less well because weight has always been normal or near-normal with no restriction to a markedly low weight. Recurrent compensation excludes binge eating disorder, objectively large binges exclude purging disorder, and the unremarkable medical, medication, and substance review excludes other causes.",
+   "why": "Objective binge episodes (~3,000 kcal within two hours with felt loss of control) plus recurrent self-induced vomiting about nine times weekly for four months meet bulimia nervosa criteria at severe intensity. The normal, stable BMI and absence of low-weight restriction rule out anorexia nervosa, binge-purge type. Regular compensation excludes binge eating disorder, while the large binges with loss of control exclude purging disorder.",
    "clues": [
-    "Bloating and fatigue are nonspecific purging sequelae; the cafeteria job means easy food access; nothing diagnostic here.",
-    "Missing food, a running fan, and post-evening irritability reveal secretive binging and purging lasting four months.",
-    "Stable grades and no low mood argue against depression; the family thyroid history prompted the negative medical workup.",
-    "Objectively huge intake within a two-hour window with felt loss of control, occurring three to four nights weekly.",
-    "Exercise plus vomiting or laxatives averages five compensatory episodes weekly, meeting frequency and moderate severity thresholds.",
-    "Normal BMI and menses argue against anorexia; enamel erosion and weight-linked worth support bulimia."
+    "Nonspecific fatigue and stomach complaints hint at unrecognized purging; by themselves they rule nothing in or out.",
+    "Flatmate's report of post-dinner bathroom trips and emptied cereal boxes suggests secretive binges followed by vomiting.",
+    "Athlete weight-category context and 'clean eating' suggest dietary restraint fueling binges; reflux could otherwise mimic purging damage.",
+    "Eating roughly 3,000 kcal within two hours with felt loss of control defines objective binge episodes.",
+    "Russell sign, parotid swelling, and enamel erosion are classic stigmata of chronic self-induced vomiting.",
+    "Normal BMI 23 with no low-weight restriction rules out anorexia; nine compensations weekly meets severe bulimia threshold."
    ],
-   "key": "Normal weight does not rule out bulimia: weekly binges plus compensatory behaviors for three months, with self-worth tied to shape, are the core."
+   "key": "In bulimia nervosa weight is usually normal, so diagnose by binge and compensatory frequency (at least weekly for three months), not BMI."
   }
  },
  "45": {
@@ -1393,28 +1396,28 @@
  },
  "91": {
   "dx": 91,
-  "writer": "tencent/hy4",
+  "writer": "anthropic/claude-haiku-5.5",
+  "clues": [
+   "\"Bloated all the time after eating, food keeps coming back up\"; 19-year-old female, first-year nursing student",
+   "Roommate reports she sits chewing long after meals; weight down 6 kg since September term start",
+   "Takes omeprazole, mother has reflux; one vomit after flatmate's party; low mood, poor sleep before exams",
+   "Observed after lunch: food brought up to mouth with minimal effort, no retching or abdominal heaving; appears relaxed",
+   "Bolus re-chewed and swallowed or spat out; repeated several times within one 30-minute meal observation",
+   "Symptoms for 5 months; endoscopy and pH study normal; denies self-induced vomiting, shape or weight concern"
+  ],
   "clue_criteria": [
    "context",
    "context",
    "context",
    "Repeated effortless regurgitation",
    "Food re-chewed, swallowed, or spat",
-   "Persists at least one month; Not due to a medical condition; Not only within another eating disorder; Independent clinical attention if comorbid"
+   "Persists at least one month; Not due to a medical condition; Not only within another eating disorder"
   ],
-  "clues": [
-   "\"I just feel worn out after meals,\" 20-year-old female university sophomore; dining-hall lunches, biology lab, no stated appetite concerns.",
-   "Roommate reports repeated post-meal mouth movements since September; suspected stress, reflux, secretive dieting, or cannabis-related nausea; no witnessed distress.",
-   "Recent move from rural Navajo community; cafeteria food unfamiliar; midterm pressure; treats acne with doxycycline; denies weight goals or fear of choking.",
-   "During observed lunch, chewed food returns to mouth within minutes; no grimacing, gagging, retching, sweating, or abdominal contractions.",
-   "Tongue rolls returned rice, chews again, swallows; twice more during same meal; once spits into napkin when friend approaches.",
-   "Symptoms documented across 11 weeks; normal endoscopy, barium swallow, gastric emptying; no binge episodes, restriction, body-image concerns, or posturing; mild ADHD, behavior warrants separate care."
-  ],
-  "ruled_out": "Gastroesophageal reflux disease, pyloric stenosis, hiatal hernia, obstruction, Sandifer syndrome, bulimia nervosa, anorexia nervosa, binge-eating disorder, ARFID",
-  "id": "91-10",
+  "ruled_out": "Gastroesophageal reflux disease (medical cause) and bulimia nervosa (purging driven by shape or weight concern); effortless recurrent regurgitation without retching persisting over months.",
+  "id": "91-0",
   "grade": {
    "grader": "z-ai/glm-5.3-flash",
-   "solve_clue": 2,
+   "solve_clue": 1,
    "solved": true,
    "too_easy": true,
    "ambiguous": false,
@@ -1426,95 +1429,91 @@
    "problems": []
   },
   "explain": {
-   "why": "She repeatedly and effortlessly regurgitates food within minutes of eating, re-chews or re-swallows it, and the pattern has lasted 11 weeks, fulfilling rumination disorder criteria. Normal endoscopy, barium swallow, and gastric emptying rule out reflux, pyloric stenosis, and other medical causes of regurgitation. The absence of bingeing, restriction, and weight or shape concerns rules out bulimia, anorexia, binge-eating disorder, and ARFID.",
+   "why": "The repeated, effortless regurgitation of food that she re-chews, re-swallows, or spits out, persisting for five months, directly matches the core criteria of rumination disorder. Normal endoscopy and pH studies rule out reflux or other medical causes, while denial of self-induced vomiting and shape or weight concern rules out bulimia. Her relaxed demeanor during observed episodes further supports rumination, since medical vomiting and purging typically involve retching or distress.",
    "clues": [
-    "Young adult with post-meal fatigue but no appetite or weight concerns, ruling out restrictive eating disorders.",
-    "Repeated post-meal mouth movements since September without distress; rules out secretive purging or painful reflux.",
-    "Stress and unfamiliar food are context; denied weight goals and choking fear rule out bulimia.",
-    "Food returns within minutes with no retching, grimacing, or abdominal effort, the hallmark effortless regurgitation.",
-    "Re-chewing, re-swallowing, and spitting out repeatedly within one meal confirms the defining rumination behavior.",
-    "Eleven weeks exceeds one month; normal tests exclude medical causes; separate care needed despite mild ADHD."
+    "Recurrent post-meal regurgitation with bloating is the core complaint; student age raises eating-disorder concern without confirming it.",
+    "Roommate-observed prolonged chewing after meals plus 6 kg weight loss shows habitual rumination with caloric loss.",
+    "Omeprazole and family reflux raise medical suspicion; situational stress and one vomit don't account for chronic regurgitation.",
+    "Effortless return of food with no retching, patient relaxed, is the hallmark separating rumination from vomiting.",
+    "Re-chewing, re-swallowing, or spitting out repeatedly within one meal is the defining rumination behavior.",
+    "Five months exceeds the one-month threshold; normal tests exclude medical causes; denial excludes bulimia."
    ],
-   "key": "Rumination disorder is recurrent effortless regurgitation with re-chewing, re-swallowing, or spitting for at least one month, without medical or eating-disorder explanation; code F98.21."
+   "key": "Remember rumination disorder as effortless, painless regurgitation with re-chewing or spitting for over one month, not explained by medical illness or body-image-driven purging."
   }
  },
  "82": {
   "dx": 82,
-  "writer": "tencent/hy4",
+  "writer": "anthropic/claude-haiku-5.5",
+  "clues": [
+   "\"I feel like I'm wearing someone else's body\"; 21-year-old assigned-female engineering student; vague low mood, poor sleep, tired",
+   "Roommate reports eight months of withdrawal; missed exams, sleeping through days, stopped swimming team, avoids mirrors and changing rooms",
+   "Described as 'a tomboy' in childhood by mother; daily cannabis since March breakup; failed chemistry exam",
+   "Describes a male identity persisting since age twelve; asks staff to use he and chosen name",
+   "Strong desire for male body features; asks about testosterone and chest surgery; tearful when discussing menstruation",
+   "Identity unchanged after 10 weeks abstinence and antidepressant response; no hallucinations, disorganization, or fixed delusional conviction on MSE"
+  ],
   "clue_criteria": [
    "context",
-   "context",
+   "Clinically significant distress or impairment",
    "context",
    "Marked incongruence between experienced and assigned gender",
-   "Distress about sex characteristics or social role",
+   "Desire for the other gender's characteristics",
    "Duration of at least six months"
   ],
-  "clues": [
-   "\"I just don't feel right at school lately,\" 9-year-old assigned male; fourth-grader; accompanied by mother.",
-   "Teacher reports nine months of withdrawal from boys' games, lunchroom isolation, and declining group participation; parent worried about bullying.",
-   "Recently moved from rural Punjabi household to urban bilingual school; enjoys art, avoids sports; no academic decline or sleep problem.",
-   "Child calmly states, \"I'm a girl, not pretending\"; corrects charts, rejects boy label, asks staff to use she/her.",
-   "Cries before swimming lessons; asks when breasts will grow; says bathroom lines, haircut, and boys' uniforms feel unbearable.",
-   "Pediatric exam normal; no disorder of sex development; no hallucinations, delusions, or preoccupation with isolated appearance flaw."
-  ],
-  "ruled_out": "Objective results, duration or history that rules out psychotic disorder, body dysmorphic disorder, and disorder of sex development; stable identity and coherent history, no isolated appearance preoccupation.",
-  "id": "82-10",
+  "ruled_out": "Depressive disorder with cannabis use and body dysmorphic disorder are excluded: mood resolved with abstinence and treatment while identity persisted, and no hallucinations or disorganization point to a psychotic disorder with gender delusions.",
+  "id": "82-1",
   "grade": {
    "grader": "z-ai/glm-5.3-flash",
-   "solve_clue": 4,
+   "solve_clue": 1,
    "solved": true,
-   "too_easy": false,
+   "too_easy": true,
    "ambiguous": false,
    "guess": "Gender Dysphoria",
-   "accuracy": 4,
+   "accuracy": 5,
    "progression": 5,
    "no_giveaway": 5,
    "realism": 5,
-   "problems": [
-    "Clue 3 relies on gender stereotypes (enjoys art, avoids sports) as if they support the diagnosis, which conflates simple gender nonconformity with dysphoria; the reference sheet explicitly warns to rule out nonconformity without distress.",
-    "Clue 3's cultural/linguistic transition detail is a plausible stressor but slightly muddies the picture without contributing to the diagnostic criteria.",
-    "Nine months of symptoms satisfies the 6-month duration, and clues 4-5 cover the required child criterion (insistence she is a girl) plus distress about sex characteristics and social role, so accuracy is otherwise strong; the exam-exclusion clue 6 appropriately rules out DSD, psychosis, and body dysmorphic disorder."
-   ]
+   "problems": []
   },
   "explain": {
-   "why": "This 9-year-old shows the required child pattern: firm insistence she is a girl, distress about sex characteristics, and desire for female traits, sustained for nine months with real school impairment. That meets the childhood gender dysphoria criteria. The alternatives fit less well because there are no psychotic symptoms, no isolated appearance flaw, and no intersex findings, ruling out psychosis, body dysmorphic disorder, and a DSD.",
+   "why": "The student shows a marked, persistent incongruence between a male identity held since age twelve and her assigned female sex, with a strong desire for male body features and distress about menstruation. Eight months of withdrawal, missed exams, and avoidance of mirrors and changing rooms demonstrate clinically significant impairment lasting well beyond six months. Mood and sleep improved with abstinence and antidepressants while the gendered identity and distress persisted, and the mental status exam showed no psychotic features, so gender dysphoria fits better than depression, substance effects, or a gender-related delusion.",
    "clues": [
-    "Establishes a 9-year-old assigned male with school unhappiness; context only, ruling in age, assigned sex, and distress.",
-    "Nine months of withdrawal exceeds the six-month minimum and shows clinically significant social impairment at school.",
-    "Context: a recent move and nonconforming interests alone don't explain this; rules out adjustment reaction and mere gender nonconformity.",
-    "The required child criterion: calm, persistent insistence she is a girl, with a coherent stable identity, not delusional or feigned.",
-    "Shows distress about sex characteristics and desire for the other gender's traits: wanting breasts, dreading swimming, bathrooms, and uniforms.",
-    "Normal exam and intact reality testing rule out disorder of sex development, psychotic disorder, and body dysmorphic disorder."
+    "Feeling of living in someone else's body signals marked incongruence between experienced gender and assigned sex characteristics.",
+    "Eight months of withdrawal, missed exams, and mirror avoidance show clinically significant distress and impairment over the six-month threshold.",
+    "Childhood tomboy history supports longstanding onset, while recent cannabis, breakup, and exam failure are confounders to rule out.",
+    "Male identity since age twelve with requests for he-pronouns and chosen name shows persistent cross-gender identity, not a transient phase.",
+    "Desire for testosterone, chest surgery, and male features with tearfulness about menstruation meets criteria for wanting other sex characteristics.",
+    "Identity persisting after abstinence and antidepressant response, with no hallucinations or delusions, rules out mood, substance-induced, and psychotic explanations."
    ],
-   "key": "In children, gender dysphoria requires firm insistence on being the other gender plus at least six of eight features for six months with significant distress."
+   "key": "Gender dysphoria requires a persistent, marked incongruence with assigned gender lasting at least six months and causing clinically significant distress or impairment, not mere gender nonconformity."
   }
  },
  "74": {
   "dx": 74,
-  "writer": "tencent/hy4",
+  "writer": "anthropic/claude-haiku-5.5",
   "clues": [
-   "\"I just feel weird and tired,\" 14-year-old boy, middle-school percussionist, sitting in exam room. — context",
-   "Mother reports two days of being 'not himself' after camp; worse at night, improved by breakfast. — acute onset with fluctuation",
-   "No prior school or mood concerns; recent ankle sprain, ibuprofen, leftover codeine syrup, less sleep. — evidence of a causal factor; context",
-   "During interview, loses track of questions; stares at wall; cannot repeat five digits backward. — reduced attention and awareness",
-   "Knows name but thinks clinic is band room; cannot copy intersecting pentagons; misidentifies raincoat as person. — additional cognitive disturbance",
-   "Awake, talking; EEG without epileptiform activity; urinalysis positive for opioid metabolites; no fever, focal deficits, or neck stiffness. — not only severely reduced arousal; not explained by a preexisting disorder; evidence of a causal factor; rules out nonconvulsive status epilepticus and acute neurologic causes"
+   "\"Feel off, like my head's full of fog,\" says 71-year-old Filipino-born retired schoolteacher, woman, in ED with vague malaise.",
+   "Daughter: two days of withdrawal, sleeping through afternoons, wandering at night; new lorazepam from urgent care Monday.",
+   "Lives alone; husband died eight weeks ago; mild word-finding lapses last spring, declined cognitive testing.",
+   "Cannot repeat months backward past 'D'; drifts mid-sentence, needs repeated redirection to stay on questions.",
+   "Oriented to person only; misidentifies day as Thursday, alert at noon, plucking at blanket by 9pm.",
+   "Sodium 121; urinalysis nitrites and leukocytes positive; EEG diffuse slowing, no epileptiform discharges; CT head unremarkable."
   ],
   "clue_criteria": [
    "context",
-   "acute onset with fluctuation",
-   "evidence of a causal factor; context",
-   "reduced attention and awareness",
-   "additional cognitive disturbance",
-   "not only severely reduced arousal; not explained by a preexisting disorder; evidence of a causal factor; rules out nonconvulsive status epilepticus and acute neurologic causes"
+   "Acute onset with fluctuation",
+   "Not explained by a preexisting disorder",
+   "Reduced attention and awareness",
+   "Additional cognitive disturbance",
+   "Evidence of a causal factor"
   ],
-  "ruled_out": "coma or profound obtundation, preexisting/evolving dementia, primary psychiatric disorder, catatonia, nonconvulsive status epilepticus, acute neurologic causes",
-  "id": "74-10",
+  "ruled_out": "Nonconvulsive status epilepticus, via EEG without epileptiform discharges; dementia, given a two-day course from a functional baseline.",
+  "id": "74-2",
   "grade": {
    "grader": "z-ai/glm-5.3-flash",
-   "solve_clue": 5,
+   "solve_clue": 3,
    "solved": true,
-   "too_easy": false,
+   "too_easy": true,
    "ambiguous": false,
    "guess": "Delirium",
    "accuracy": 5,
@@ -1524,16 +1523,16 @@
    "problems": []
   },
   "explain": {
-   "why": "This boy shows an acute, fluctuating impairment of attention and awareness over two days, with additional disorientation, visuospatial, and perceptual problems, meeting core delirium criteria. A causal factor is documented: leftover codeine syrup after an ankle sprain plus sleep deprivation, confirmed by opioid-positive urinalysis. Dementia, depression, and catatonia fit poorly because attention is impaired with abrupt onset rather than gradual decline, preserved attention with low mood, or motor signs, while coma and nonconvulsive status are excluded by his arousal and normal EEG.",
+   "why": "Two days of withdrawal, night wandering, poor attention, disorientation, and diurnal fluctuation from a functional baseline indicate delirium, with clear causal factors found: sodium 121, urinary infection, and new lorazepam. Nonconvulsive status epilepticus is excluded by EEG showing only diffuse slowing without epileptiform discharges. Dementia fits poorly because the change developed over two days rather than months, and attention is markedly impaired.",
    "clues": [
-    "A tired-appearing teen fits hypoactive delirium; young age does not rule delirium out.",
-    "Two-day onset with nighttime worsening and morning improvement shows delirium's hallmark fluctuating course.",
-    "Recent codeine, ibuprofen, poor sleep, and injury give a plausible precipitant for delirium.",
-    "Losing track of questions and failing backward digit span shows impaired attention, delirium's core deficit.",
-    "Disorientation, pentagon-copying failure, and misidentifying a coat show additional cognitive disturbance beyond inattention.",
-    "Awake and talking excludes coma; normal EEG excludes nonconvulsive status; opioid metabolites confirm the cause."
+    "Vague 'fog' and malaise in an older adult suggest an acute cognitive change from medical illness, prompting objective testing.",
+    "Two-day withdrawal with night wandering and new lorazepam shows acute onset, sleep-wake reversal, and a medication precipitant.",
+    "Recent bereavement and prior word-finding lapses are risk factors, but the two-day course means delirium, not dementia.",
+    "Failing months backward and drifting mid-sentence demonstrate the impaired attention and awareness central to delirium.",
+    "Disorientation beyond person plus daytime alertness versus evening plucking shows cognitive disturbance and fluctuation worsening at night.",
+    "Hyponatremia and UTI supply causal factors; normal CT and EEG without epileptiform discharges exclude stroke and nonconvulsive seizures."
    ],
-   "key": "Delirium is acute, fluctuating inattention with added cognitive change from a medical or substance cause, and it can occur at any age, often in hypoactive form."
+   "key": "Delirium is an acute, fluctuating disturbance of attention and awareness with a treatable medical, substance, or medication cause."
   }
  },
  "72": {
@@ -1731,25 +1730,25 @@
  },
  "121": {
   "dx": 121,
-  "writer": "tencent/hy4",
+  "writer": "anthropic/claude-haiku-5.5",
   "clues": [
-   "\"I just feel foggy lately; everything takes longer,\" 74-year-old retired bus mechanic, widower, evening meals often untouched.",
-   "Daughter reports missed bill payments, repeated pill-box errors, getting lost near market; gradual change over eighteen months, no single bad day.",
-   "Tremor and shuffling began eight years ago; recent urinary infection, poor sleep, low mood after brother died; levodopa dose stable.",
-   "Clinician finds reduced movement speed with asymmetric resting tremor and cogwheel rigidity; old neurology notes document clinician-diagnosed Parkinson disease since 2016.",
-   "Bedside testing: impaired trail-making, clock drawing, copy of intersecting pentagons; recall improves with cues; Cannot independently reconcile medication schedule.",
-   "Gradual decline after six years of isolated motor symptoms; normal B12, TSH, electrolytes; no delirium during sepsis workup; MRI without infarcts or mass; no anticholinergics or sedatives; mood symptoms milder than functional cognitive loss."
+   "\"Lately I'm slow and muddled, and I keep losing the thread.\" 71-year-old retired civil engineer, male, Lisbon.",
+   "Daughter reports 18 months of unpaid bills, two missed pill doses weekly, and getting lost driving to the bank.",
+   "Intermittent left-hand shakiness noted by GP at 64; levodopa trial; oxybutynin added 3 months ago; low mood since wife's death.",
+   "Bilateral cogwheel rigidity; 5 Hz resting tremor left hand; reduced arm swing; festinating steps on turning.",
+   "Clock drawing poor; pentagon copy fails; Trails B 4 min with errors; MoCA 17/30; cueing gives no benefit.",
+   "Motor signs began 7 years ago; cognitive decline only 18 months; no hallucinations or REM sleep behaviour; TSH, B12 normal."
   ],
   "clue_criteria": [
    "context",
-   "Meets major neurocognitive disorder threshold: Cognitive decline from a prior level is significant in one or more domains and interferes with independent everyday functioning, such as medications, finances, or self-care.",
-   "Cognitive decline develops in PD context: The cognitive deficits emerge during the course of established PD rather than preceding it or arising from an unrelated primary process.",
-   "Established Parkinson's disease diagnosis: The person has a clinical diagnosis of PD, meaning parkinsonian motor features such as bradykinesia with rest tremor or rigidity, made by a clinician.",
-   "Executive and visuospatial predominance common: Deficits often involve attention, processing speed, executive function, and visuospatial skills, though memory can also be affected.",
-   "Not better explained by another disorder: Other mental disorders, such as depression, do not better account for the cognitive picture; Not only during delirium: The deficits do not occur exclusively in the setting of delirium; Cognitive decline develops in PD context: The cognitive deficits emerge during the course of established PD rather than preceding it or arising from an unrelated primary process."
+   "context",
+   "context",
+   "Established Parkinson's disease diagnosis",
+   "Executive and visuospatial predominance common",
+   "Cognitive decline develops in PD context"
   ],
-  "ruled_out": "Dementia with Lewy bodies, Alzheimer disease, vascular neurocognitive disorder, depression, delirium, metabolic/endocrine derangements, structural lesions, medication effects",
-  "id": "121-10",
+  "ruled_out": "Dementia with Lewy bodies: cognitive decline did not precede or arise within about one year of parkinsonism; motor disease came first by years.",
+  "id": "121-2",
   "grade": {
    "grader": "z-ai/glm-5.3-flash",
    "solve_clue": 3,
@@ -1757,25 +1756,27 @@
    "too_easy": true,
    "ambiguous": false,
    "guess": "Major Neurocognitive Disorder Due to Parkinson's Disease",
-   "accuracy": 5,
+   "accuracy": 4,
    "progression": 5,
    "no_giveaway": 5,
    "realism": 5,
    "problems": [
-    "Minor internal inconsistency: clue 3 says motor symptoms began eight years ago while clue 4 documents a PD diagnosis since 2016 (~9 years), a small timeline discrepancy"
+    "Clue 3 introduces oxybutynin (an anticholinergic, an explicit exclusion/medication confounder) started only 3 months ago, but the case never states whether cognitive decline predated it or persists after adjusting it, leaving a medication-effect explanation unresolved.",
+    "Low mood after wife's death is mentioned but depression as a cause of cognitive impairment is never explicitly ruled out or addressed with treatment trial.",
+    "Clue 4's motor exam is convincing but a formal clinician-made PD diagnosis at onset is only implied, not stated."
    ]
   },
   "explain": {
-   "why": "This man has clinician-diagnosed Parkinson's disease of eight years with a gradual, executive- and visuospatial-dominant cognitive decline that now impairs independent function, meeting major neurocognitive disorder criteria within established PD. Dementia with Lewy bodies fits less well because his dementia emerged about six years after motor onset, well beyond the one-year convention separating DLB from PD dementia. Alzheimer's, vascular disease, depression, delirium, metabolic derangements, structural lesions, and medication effects were specifically excluded by cue-responsive memory, clear MRI, normal labs, stable medications, and mood milder than the functional loss.",
+   "why": "The patient has clinically established Parkinson's disease—resting tremor, rigidity, reduced arm swing, festination—and developed significant cognitive decline about five years into the illness that impairs bills, medications, and navigation. Testing shows the typical executive and visuospatial-predominant pattern (MoCA 17/30), with metabolic, medication, and mood confounders addressed. Dementia with Lewy bodies fits less well because its cognitive decline precedes or arises within about one year of parkinsonism, whereas here motor disease came first by years.",
    "clues": [
-    "Slowed thinking complaints suggest processing-speed decline; untouched meals hint at depression but that alone doesn't fit later findings.",
-    "Bills, medications, and getting lost show independent living is impaired, meeting the major NCD threshold; gradual course argues against delirium.",
-    "Motor symptoms began eight years ago, confirming long-standing PD; stable levodopa and stressors argue against delirium or drug effects.",
-    "Asymmetric resting tremor and cogwheel rigidity with documented 2016 diagnosis confirm the established, clinician-diagnosed Parkinson's criterion.",
-    "Executive and visuospatial deficits with cue-responsive recall fit PD dementia's pattern, not Alzheimer's; medication failure confirms major severity.",
-    "Normal labs, clear MRI, no delirium, no sedatives, and mild mood exclude mimics; six-year timing rules out Lewy body dementia."
+    "Subjective slowed, muddled thinking with losing the thread fits slowed processing speed; context supporting cognitive decline.",
+    "Unpaid bills, missed pills, and getting lost show decline interfering with independence, meeting the major threshold.",
+    "GP-noted tremor and levodopa trial establish Parkinson's; oxybutynin and bereavement are medication and depression confounders to exclude.",
+    "Resting tremor, cogwheel rigidity, reduced arm swing, and festination confirm established parkinsonism on examination.",
+    "Poor clock drawing and pentagon copying with slow Trails B show executive-visuospatial deficits; MoCA 17/30 shows severity.",
+    "Cognition declined years after motor onset, ruling out DLB's one-year window; normal TSH and B12 exclude metabolic causes."
    ],
-   "key": "When dementia develops well after—classically more than a year beyond—established Parkinson's motor onset, diagnose PD neurocognitive disorder rather than dementia with Lewy bodies."
+   "key": "Motor disease preceding dementia by well over one year is the hallmark that separates Parkinson's disease dementia from dementia with Lewy bodies."
   }
  },
  "134": {
@@ -2027,53 +2028,53 @@
  },
  "1": {
   "dx": 1,
-  "writer": "tencent/hy4",
+  "writer": "anthropic/claude-haiku-5.5",
+  "clues": [
+   "\"Lately I just feel out of step with everyone\"; 62-year-old retired machinist, male, widowed, living alone.",
+   "Adult daughter reports two years of bluntness with grandchildren and church members; says he was always \"intense\".",
+   "Wife died 18 months ago; sleeps poorly, lost interest in fishing; recent fall with brief confusion at bank.",
+   "Little back-and-forth; shares no feelings about wife's death; asks interviewer nothing; monologues at length about carburetor repair.",
+   "Nonverbal communication poorly integrated: sparse gestures, mismatched facial expression; misreads joking remark as insult.",
+   "Childhood school records document lifelong object lining-up and fixation on train timetables since age six; full-scale IQ 104."
+  ],
   "clue_criteria": [
    "context",
    "context",
    "context",
    "Social-emotional reciprocity deficits",
-   "Nonverbal social communication deficits; Relationship development difficulties",
-   "Stereotyped or repetitive movements or speech; Insistence on sameness or routine; Highly restricted, fixated interests; Atypical sensory reactivity; features present in early developmental period; exclusions"
+   "Nonverbal social communication deficits",
+   "Stereotyped or repetitive movements or speech; Highly restricted, fixated interests"
   ],
-  "clues": [
-   "\"I just feel worn out by people lately,\" 68-year-old retired female archives volunteer; vague fatigue.",
-   "Husband reports lifelong social awkwardness; since widowhood, retirement lunch invitations declined; increasing isolation over eighteen months.",
-   "Raised in rural boarding school; childhood migraines, parental absence during wartime; recently moved apartments; thyroid tests normal.",
-   "Interview: lengthy timetable monologue; no reciprocal questions; distress when clinician changes topic; limited shared enjoyment.",
-   "Observation: rare eye contact, flat facial feedback; misreads jokes; never hosted peers; confused by condolence gestures.",
-   "Developmental records: age three lining teaspoons, repeated bus timetables, covering ears at hand-dryers; distress when route changed; adult IQ 104, fluent language, no neglect history, standardized observation consistent; no pragmatic-communication-only pattern."
-  ],
-  "ruled_out": "Social (pragmatic) communication disorder; intellectual disability; reactive attachment disorder; language disorder",
-  "id": "1-10",
+  "ruled_out": "Social (pragmatic) communication disorder and intellectual disability; lifelong restricted, repetitive behaviors with childhood onset and normal IQ favor autism spectrum disorder over both.",
+  "id": "1-0",
   "grade": {
    "grader": "z-ai/glm-5.3-flash",
-   "solve_clue": 4,
+   "solve_clue": 6,
    "solved": true,
    "too_easy": false,
    "ambiguous": false,
    "guess": "Autism Spectrum Disorder",
-   "accuracy": 5,
-   "progression": 4,
+   "accuracy": 4,
+   "progression": 5,
    "no_giveaway": 5,
    "realism": 4,
    "problems": [
-    "Clue 1 as 'vague fatigue/worn out by people' is a slightly odd entry point for a late-diagnosed ASD case and reads more like depression screening than a typical presenting complaint, though it is defensible as masking/social exhaustion.",
-    "Clue 3 mixes several red herrings (migraines, wartime parental absence, thyroid tests, rural boarding school) that are clinically plausible but somewhat cluttered; boarding school could raise attachment/RAD considerations, which is arguably useful differential fodder.",
-    "Late-life presentation (age 68) is less typical than the reference sheet's usual toddler/school-age identification, but the sheet explicitly notes some patients are not diagnosed until adulthood when demands change, and widowhood/retirement provides that plausible trigger."
+    "Clue 3 mixes in depressive symptoms and a fall with confusion that are never addressed; while plausible as co-occurring noise, they risk steering the reader toward dementia or late-life depression without later resolution.",
+    "Childhood school records documenting line-ups, timetables, and a formal full-scale IQ are a somewhat convenient 'records conveniently on hand' device; a real case would more often rely on collateral history.",
+    "Clue 2's 'always intense' is vague and could equally support several personality or mood differentials, though this is arguably appropriate for an early clue."
    ]
   },
   "explain": {
-   "why": "She shows lifelong social reciprocity, nonverbal, and relationship deficits together with restricted timetable interests, distress at changes, and childhood repetitive and sensory behaviors, meeting full autism criteria. Developmental records confirm symptoms from age three with normal IQ and fluent language, excluding intellectual disability and language disorder. Unlike social (pragmatic) communication disorder she has clear restricted, repetitive behaviors, and unlike reactive attachment disorder there is no neglect history.",
+   "why": "He shows deficits in all three social communication domains—reciprocity, nonverbal communication, and relationships—plus at least two restricted, repetitive behaviors (object lining-up, timetable fixation) documented since childhood. Social (pragmatic) communication disorder fits less well because restricted, repetitive behaviors are present, and intellectual disability cannot explain his normal IQ of 104. Features may not fully surface until social demands exceed capacity, which fits late-life recognition.",
    "clues": [
-    "Vague fatigue is only the presenting complaint; normal thyroid rules out a medical cause for her withdrawal.",
-    "Lifelong social awkwardness with worsening after losing social structure supports a neurodevelopmental, not new-onset, process.",
-    "Wartime separation raises attachment concerns, but normal thyroid, later records, and no neglect rule that out.",
-    "Timetable monologue, no reciprocal questions, and distress at topic changes show social deficits plus insistence on sameness.",
-    "Rare eye contact, flat affect, and misread gestures demonstrate nonverbal communication and relationship deficits.",
-    "Early repetitive and sensory behaviors confirm autism and, with IQ 104, rule out pragmatic-only pattern and intellectual disability."
+    "Feeling 'out of step' reflects lifelong reciprocity deficits; being widowed and retired is context, not an alternative diagnosis.",
+    "Daughter's report of lifelong 'intensity' points to traits present before the losses, worsening as social demands rose.",
+    "Grief, poor sleep, and a fall with confusion could suggest depression or delirium but don't explain lifelong autistic features.",
+    "One-sided monologuing, no shared feelings, and no questions show the social-emotional reciprocity deficit; carburetor focus hints at fixated interest.",
+    "Sparse gestures and mismatched expression show poorly integrated nonverbal communication; taking a joke as insult shows cue misreading.",
+    "Childhood object lining-up and timetable fixation satisfy restricted, repetitive behavior criteria; IQ 104 rules out intellectual disability."
    ],
-   "key": "Lifelong social communication deficits plus restricted, repetitive behaviors and sensory quirks define autism, even when first recognized late in life."
+   "key": "Autism requires both deficits in all three social communication domains and at least two restricted, repetitive behaviors beginning in early childhood."
   }
  },
  "86": {
@@ -2412,30 +2413,30 @@
  },
  "3": {
   "dx": 3,
-  "writer": "tencent/hy4",
+  "writer": "anthropic/claude-haiku-5.5",
+  "clues": [
+   "“I just can't keep up with the readings anymore”; 20-year-old male, second-year sociology undergraduate, part-time barista",
+   "Roommate says he rereads paragraphs endlessly; grades fell this past year; mother recalls slow reading since primary school",
+   "Vapes, sleeps five hours, reports exam anxiety; switched to reading-heavy courses this year; cousin also struggled with reading",
+   "Oral reading of 120-word passage: frequent substitutions, omitted syllables, context guessing; multisyllabic words misread",
+   "Timed silent reading: about 85 words/minute, roughly half of peer norm; labored, effortful; visibly fatigued by page three",
+   "Decoding 1.8 SD below age mean despite eight months tutoring; attention normal on CPT; FSIQ 112"
+  ],
   "clue_criteria": [
    "context",
    "context",
    "context",
    "Reading accuracy deficit",
    "Reading speed or fluency deficit",
-   "Substantially below age expectations; Persistence despite intervention; Onset in school-age years; Academic or daily-life impairment; exclusions"
+   "Substantially below age expectations"
   ],
-  "clues": [
-   "\"I just can't keep up with all the reading,\" 20-year-old female university sophomore; commuter, biology lab assistant.",
-   "Roommate reports nightly course-reader struggles since September; lost notes, missed deadlines, irritability, appointments overslept; concerns about focus and mood.",
-   "First-generation student; bilingual home, English primary since kindergarten; recent breakup, two part-time jobs; tutoring center visits since midterm examinations.",
-   "Clinic reading sample: 'conservation' becomes 'conversation,' 'thrive' guessed as 'drive'; omits endings; errors persist when untimed and seated alone.",
-   "One-page article aloud: 7 minutes, frequent pauses, finger tracking; recalls details after listening, but misses sequence and main idea after reading.",
-   "Individual testing: word reading 1.7 SD below age; six months of phonics tutoring in third grade and this term; normal vision, hearing, cognition, adaptive function; no childhood language delay; continuous schooling; focused testing shows decoding errors, not distractibility."
-  ],
-  "ruled_out": "ADHD, intellectual disability, developmental language disorder, uncorrected visual or hearing impairment, inadequate or interrupted schooling, limited proficiency in language of instruction, psychosocial adversity as primary explanation",
-  "id": "3-10",
+  "ruled_out": "ADHD is the strongest differential: normal CPT attention and a decoding deficit persisting on focused, untimed testing argue against it, though it can coexist. Intellectual disability excluded by FSIQ 112. Developmental language disorder unlikely given intact oral language, and vision and hearing testing normal (not shown in clues). Anxiety and sleep loss may coexist but do not explain the specific decoding deficit.",
+  "id": "3-0",
   "grade": {
    "grader": "z-ai/glm-5.3-flash",
-   "solve_clue": 4,
+   "solve_clue": 2,
    "solved": true,
-   "too_easy": false,
+   "too_easy": true,
    "ambiguous": false,
    "guess": "Specific Learning Disorder — Reading",
    "accuracy": 5,
@@ -2445,16 +2446,16 @@
    "problems": []
   },
   "explain": {
-   "why": "She shows the core pattern of SLD-reading: slow, effortful reading with characteristic decoding errors, poor reading comprehension despite intact listening comprehension, and word reading 1.7 SD below age expectations despite repeated tutoring. ADHD fits less well because her errors persist during focused, untimed, solitary testing and follow a specific decoding pattern, while the missed deadlines and oversleeping appear to be consequences of reading burden and life stress, not the cause of her reading failures.",
+   "why": "Word-reading accuracy and fluency are markedly below age norms (decoding 1.8 SD below the mean, ~85 words/minute), the problem dates back to primary school, and it persisted through eight months of tutoring despite normal intelligence (FSIQ 112) and real academic impairment. A cousin with reading difficulty further supports a heritable neurodevelopmental reading disorder. ADHD fits less well because attention is normal on CPT and the decoding deficit appears on focused, untimed testing rather than fluctuating with distractibility, though the two can coexist.",
    "clues": [
-    "University reading load exceeding capacity is the classic moment a long-standing reading disorder becomes obvious in adulthood.",
-    "Roommate's report shows real nightly impairment; the focus and mood concerns raise ADHD, which testing later excludes.",
-    "Context rules out limited English proficiency, interrupted schooling, and stress or adversity as the primary explanation.",
-    "Characteristic substitutions, omissions, and guessing that persist untimed and alone show a decoding deficit, not distractibility.",
-    "Seven labored minutes per page shows a fluency deficit; intact listening versus poor reading comprehension shows a specific reading problem.",
-    "Quantifies severity (1.7 SD), proves persistence despite six months of tutoring, and excludes sensory, cognitive, language, and schooling causes."
+    "Adult reading demands now exceed capacity; slow reading impairs his academic work.",
+    "Endless rereading and falling grades show effortful reading; primary-school onset means persistent, lifelong difficulty.",
+    "Cousin's reading struggle supports heritability; vaping, sleep loss, and anxiety are confounders, not explanations; heavier courses unmasked the deficit.",
+    "Substitutions, omissions, and context guessing are decoding errors — the accuracy criterion, not inattention slips.",
+    "Reading roughly half the peer norm with visible fatigue meets the fluency-speed criterion.",
+    "Decoding 1.8 SD below mean despite eight months of tutoring shows severity and persistence; normal attention and IQ exclude alternatives."
    ],
-   "key": "SLD-reading is a specific, persistent decoding and fluency deficit despite adequate instruction, intelligence, and intact senses — listening comprehension stays intact while reading fails."
+   "key": "A persistent, specific decoding and fluency deficit despite adequate instruction, normal IQ, and normal attention defines SLD-reading, and coexisting anxiety or sleep problems cannot explain it."
   }
  },
  "84": {
@@ -2555,53 +2556,52 @@
  },
  "80": {
   "dx": 80,
-  "writer": "tencent/hy4",
+  "writer": "anthropic/claude-haiku-5.5",
+  "clues": [
+   "41-year-old woman, hospital laundry supervisor; says \"I can't settle, I'm just exhausted all the time.\"",
+   "Coworker reports rocking and hand-tapping during breaks for years, worse since spring; supervisor notes missed shifts and wrist bruising.",
+   "Sertraline started three months ago for low mood; daily energy drinks; no antipsychotic or stimulant exposure.",
+   "Bilateral forward rocking with rhythmic hand-patting for four minutes; pauses briefly when addressed; denies any preceding urge.",
+   "Knuckle and forearm abrasions from striking trolley edge; sleep disrupted by night-time rocking; work performance impaired.",
+   "School records from age six describe rocking; neurological exam normal; no other tics on video, predating sertraline by decades."
+  ],
   "clue_criteria": [
    "context",
    "context",
-   "context",
+   "Not due to a substance or medical condition",
    "Repetitive, apparently purposeless movements",
    "Interference with functioning",
-   "Onset in early development; Not due to a substance or medical condition; Not better explained by another disorder; Specify self-injury and related conditions"
+   "Onset in early development"
   ],
-  "clues": [
-   "\"I just feel worn down lately,\" 27-year-old male warehouse inventory clerk; vague fatigue, low appetite.",
-   "Supervisor reports months of interrupted scanning shifts; roommate notes restless evenings; concerns about stress, sleep, mood, focus.",
-   "Recently moved to shared apartment; energy drinks, night shifts; childhood foster records mention 'crib bruises'; no prior psychiatric visits.",
-   "Clinician observes rhythmic, sustained hand flapping and torso rocking during idle waiting; no evident goal; stops briefly when distracted.",
-   "Forearm自? self-biting during concentration leaves fresh marks; repeated episodes disrupt barcode work and cause minor bleeding, needing gloves.",
-   "Mother recalls onset at age 3; normal social communication; no urges, intrusive thoughts, hair loss, tics, drugs, seizures, abnormal exam, MRI, or medication effects."
-  ],
-  "ruled_out": "Persistent motor or vocal tic disorder, OCD, trichotillomania, autism spectrum disorder, substance/medication or neurological causes",
-  "id": "80-10",
+  "ruled_out": "Persistent motor or vocal tic disorder (including Tourette disorder) and SSRI-induced akathisia or dyskinesia",
+  "id": "80-0",
   "grade": {
    "grader": "z-ai/glm-5.3-flash",
-   "solve_clue": 4,
+   "solve_clue": 2,
    "solved": true,
-   "too_easy": false,
+   "too_easy": true,
    "ambiguous": false,
    "guess": "Stereotypic Movement Disorder",
    "accuracy": 5,
-   "progression": 4,
+   "progression": 5,
    "no_giveaway": 5,
    "realism": 4,
    "problems": [
-    "Clue 3's foster-record mention of 'crib bruises' plus Clue 6's mother-confirmed onset at age 3 is a strong early leak of the diagnosis, weakening the sharpening curve between clues 3 and 5.",
-    "Clue 5 contains a stray garbled character ('Forearm自? self-biting') that should be cleaned up for realism.",
-    "Clue 1–2 are generic fatigue/stress complaints that could fit almost any psychiatric presentation, making the bridge to neurodevelopmental content in clues 3–6 somewhat abrupt."
+    "Presentation in a 41-year-old is atypical (stereotypies usually diagnosed in childhood and often lessen with age), though persistence in adults is possible; the case compensates with childhood records.",
+    "Clue 4's structured four-minute direct observation with explicit denial of premonitory urge reads somewhat like a checklist item rather than spontaneous clinical narrative."
    ]
   },
   "explain": {
-   "why": "The man shows rhythmic, sustained, apparently purposeless movements—hand flapping, torso rocking, and self-biting—that began at age 3 and now cause self-injury and interfere with work, fitting stereotypic movement disorder with self-injurious behavior. The movements stop with distraction, occur during idle waiting, and lack any urge, obsession, or social-communication deficit, so tics, OCD, trichotillomania, and autism explain them less well. A normal exam, MRI, and no medication or substance effects rule out neurological or drug-induced causes.",
+   "why": "The rhythmic, sustained rocking with hand-patting began in childhood, occurs in long driven episodes without any premonitory urge, and causes abrasions plus work and sleep impairment — the core pattern of stereotypic movement disorder. Tic disorder fits less well because tics are brief, sudden, and nonrhythmic and are typically preceded by an urge, which she denies. SSRI-induced akathisia or dyskinesia fits less well because the movements predate sertraline by decades and the neurological exam is normal.",
    "clues": [
-    "Nonspecific fatigue and low appetite are background context, ruling in no disorder and not indicating depression or medical illness.",
-    "Months of interrupted work shifts and restless evenings show the movements interfere with daily functioning.",
-    "Energy drinks and night shifts rule out a substance cause; childhood crib bruises hint at early self-injury.",
-    "Rhythmic, sustained, purposeless flapping and rocking during idle waiting that stops with distraction are classic observed stereotypies.",
-    "Self-biting causing bleeding and barcode-work disruption meets the self-injurious behavior specifier and impairment criterion.",
-    "Onset at age 3 with no urges, obsessions, hair loss, tics, social deficits, or neurological findings rules out the differentials."
+    "Adult woman reports exhaustion — nonspecific distress that prompted referral, not diagnostic of any movement disorder.",
+    "Years of rocking and tapping with missed shifts and bruising show chronicity, impairment, and self-injury.",
+    "Sertraline and caffeine are recent; no antipsychotic or stimulant makes drug-induced movements unlikely.",
+    "Rhythmic, sustained rocking with patting and no preceding urge is a stereotypy, not a tic.",
+    "Abrasions, disrupted sleep, and impaired work satisfy the self-injury and functional interference criteria.",
+    "Age-six records with normal neurology confirm childhood onset and rule out neurological or medication causes."
    ],
-   "key": "Remember stereotypic movement disorder as rhythmic, purposeless, early-onset movements causing self-injury or impairment, without urges, obsessions, or autistic social deficits."
+   "key": "Stereotypic movement disorder means rhythmic, purposeless, apparently driven movements beginning early in development that cause self-injury or impairment and can persist into adulthood, distinguished from tics by rhythm, duration, and absent urge."
   }
  },
  "5": {
@@ -2656,25 +2656,25 @@
  },
  "27": {
   "dx": 27,
-  "writer": "tencent/hy4",
+  "writer": "anthropic/claude-haiku-5.5",
   "clues": [
-   "\"I just look wrong lately; I can't seem to get ready anymore,\" 20-year-old female university biology student.",
-   "Roommate reports skipped labs, late-night bathroom visits, and repeated outfit changes for past five months; grades slipping.",
-   "Recently started acne medication after a rural clinic visit; no weight loss, dieting, or steroid use reported.",
-   "Clinician notes slight uneven eyebrow hair and faint cheek redness; patient calls it 'a deformed, blotchy face.'",
-   "Observes 15 minutes of mirror checking, phone-camera inspection, comparing selfies with classmates, and repeated reassurance requests.",
-   "Dermatology exam shows minimal acne, normal BMI, no endocrine or drug cause; admits belief 'may be exaggerated'; two hours daily, social avoidance."
+   "'My face just looks wrong, I can't be seen like this'; 19-year-old man, first-year engineering student, presents to GP.",
+   "Roommate reports three missed tutorials since March; forty minutes nightly under bathroom light; repeatedly asks if nose looks crooked.",
+   "Daily cannabis since exams; hood up in lectures; skips dining hall; lost 4 kg cutting carbs before exams.",
+   "Asks clinician to confirm nose bump; spends ten minutes describing flaw; clinician sees no visible deviation.",
+   "Observed: checks reflection in window six times during interview; repeatedly seeks reassurance; compares nose with classmates' photos.",
+   "ENT and photogrammetry show normal nasal anatomy; BMI stable; insight fair: 'probably not noticeable, but I can't stop.'"
   ],
   "clue_criteria": [
    "context",
-   "Concern causes significant distress",
+   "context",
    "context",
    "Preoccupation with perceived appearance flaw",
    "Repetitive behaviors in response to concern; Mental acts such as comparing",
-   "Not better explained by weight concern; Insight specifier applied; Exclusions: rule out medical/dermatologic, substance-related, eating disorder, and absent-insight somatic delusion"
+   "Insight specifier applied; Not better explained by weight concern"
   ],
-  "ruled_out": "Clue 6 rules out anorexia nervosa, a visible dermatologic explanation, substance-related causes, and absent-insight/delusional somatic belief; fixed non-weight facial concern with repetitive checking and mental comparison settles the diagnosis.",
-  "id": "27-10",
+  "ruled_out": "Delusional disorder, somatic type (insight fair, belief not fixed) and anorexia nervosa (BMI stable, no restriction or shape-driven fear)",
+  "id": "27-0",
   "grade": {
    "grader": "z-ai/glm-5.3-flash",
    "solve_clue": 1,
@@ -2683,22 +2683,25 @@
    "ambiguous": false,
    "guess": "Body Dysmorphic Disorder",
    "accuracy": 5,
-   "progression": 5,
+   "progression": 4,
    "no_giveaway": 5,
    "realism": 5,
-   "problems": []
+   "problems": [
+    "Clue 3 introduces possible differentials (cannabis use, 4 kg weight loss cutting carbs) that are not fully resolved; clue 6 only addresses BMI stability, not whether weight/shape concern drives the appearance preoccupation, though the non-weight nose focus largely mitigates this.",
+    "Clue 1 is arguably slightly early in emphasizing facial appearance ('face looks wrong') before broadening differentials, though it still fits social anxiety or dermatologic concern."
+   ]
   },
   "explain": {
-   "why": "She fixates on facial flaws that others can barely see, spending hours daily on mirror checking, comparison, and reassurance seeking, and this causes skipped labs, social avoidance, and falling grades. That combination—a minor or barely observable perceived defect plus repetitive and mental rituals with real distress and impairment—meets the body dysmorphic disorder criteria. Anorexia nervosa fits less because the concern targets a specific non-weight facial feature with normal BMI and no dieting, while her admission that the belief 'may be exaggerated' preserves fair insight against a delusional somatic disorder.",
+   "why": "The student is preoccupied with a nasal flaw clinicians cannot see, and his hours of checking, comparing, reassurance seeking, and avoidance cause clear impairment. Fair insight ('probably not noticeable, but I can't stop') fits body dysmorphic disorder rather than delusional disorder, somatic type, where the belief is fixed and insight is absent. Anorexia nervosa fits less because BMI is stable and the weight loss reflected exam-related carb cutting, not fear of weight gain or shape.",
    "clues": [
-    "Her own words show appearance preoccupation and impaired functioning; the concern is about looking wrong, not weight.",
-    "Roommate documents impairment: avoidance, lengthy bathroom grooming, camouflaging outfit changes for five months, and falling grades.",
-    "No weight loss, dieting, or steroids—rules out eating disorder and substance causes; dermatology-seeking is typical.",
-    "Examined flaws are slight and barely visible, yet she calls them deformed—defining preoccupation with a minor defect.",
-    "Direct observation shows core repetitive behaviors: mirror checking, reassurance seeking, plus mental comparison with others.",
-    "Medical causes ruled out; her 'may be exaggerated' shows fair insight; two hours daily and avoidance show impairment."
+    "Young adult distressed by a facial flaw he feels makes him unseeable, typical BDD onset and presentation.",
+    "Nightly mirror checking, reassurance seeking, and missed tutorials show repetitive behaviors plus real impairment.",
+    "Cannabis and exam-driven carb cutting are context: they rule out substance causes and shape-driven eating concern.",
+    "He describes the nose bump in detail, but the clinician sees nothing, meaning the flaw is unobservable to others.",
+    "Repeated window checks, reassurance seeking, and comparing photos are classic repetitive and mental acts of BDD.",
+    "Normal ENT findings exclude a real defect; stable BMI excludes anorexia; fair insight excludes delusional disorder."
    ],
-   "key": "Body dysmorphic disorder is preoccupation with a slight or imagined appearance flaw plus repetitive or mental rituals causing significant distress or impairment."
+   "key": "Remember BDD as preoccupation with a minor or unobservable flaw plus repetitive or mental acts causing distress, with insight rated on a spectrum."
   }
  },
  "30": {
@@ -3041,25 +3044,25 @@
  },
  "124": {
   "dx": 124,
-  "writer": "tencent/hy4",
+  "writer": "anthropic/claude-haiku-5.5",
   "clues": [
-   "\"I can't keep living with these thoughts,\" 34-year-old male probation officer, divorced, tired and vague in ED. clue_criteria: ",
-   "Ex-wife reports secretive internet use, missed shifts, tearful evenings; escalating concern over past eighteen months; no clear explanation. clue_criteria: ",
-   "Recent insomnia after job discipline; drinking nightly; childhood sexual abuse disclosed; no violence, spending sprees, elation, hallucinations, or disorientation. clue_criteria: ",
-   "Private interview: recurrent, intense fantasies since adolescence focused on flat-chested, no pubic hair, prepubescent girls around eight. clue_criteria: ",
-   "Computer forensicsConsent-documented review: saved images of prepubescent girls; no adult material; cried, called urges unwanted, feared hurting someone. clue_criteria: ",
-   "Records show urges present over sixteen years; age 34; no manic symptoms, psychosis, substances before onset, broad criminality, or pubertal-only focus. clue_criteria: "
+   "'I don't feel like myself and I can't sleep.' 34-year-old male, warehouse shift supervisor, ED walk-in.",
+   "Sister reports 4 months of withdrawal, nightly drinking, and recent refusal to attend family events with children present.",
+   "Divorced a year; coworker complaint about crude jokes; cannabis most nights; no arrests; lifelong shame about intrusive sexual thoughts.",
+   "Discloses recurrent, intense sexual fantasies about prepubescent children; affect constricted; describes urges as 'hard to push away.'",
+   "Fantasies recur weekly for over eight years; rates distress 8/10; never acted on urges; drinks nightly to suppress them.",
+   "Attraction stable since age 14, predating alcohol use; no manic episodes; MRI and MoCA normal; no adult-directed arousal."
   ],
   "clue_criteria": [
    "context",
-   "Acted on urges or marked distress",
+   "context",
    "context",
    "Recurrent intense arousal to prepubescent children",
-   "Acted on urges or marked distress",
-   "Sustained pattern over six months; Minimum age and age gap; Exclusions; Specify exclusive or nonexclusive type"
+   "Sustained pattern over six months",
+   "Exclusions"
   ],
-  "ruled_out": "Antisocial personality disorder with opportunistic offending, mania/frontotemporal hypersexuality, substance-induced sexual behavior, psychosis, attraction to pubertal minors, teenage relationship age exception, and sexual offending without persistent attraction pattern",
-  "id": "124-10",
+  "ruled_out": "Hypersexuality from mania or frontotemporal neurocognitive disorder; substance-induced sexual behavior; antisocial personality disorder with opportunistic offending; sexual offending without a paraphilic attraction",
+  "id": "124-0",
   "grade": {
    "grader": "z-ai/glm-5.3-flash",
    "solve_clue": 4,
@@ -3069,21 +3072,24 @@
    "guess": "Pedophilic Disorder",
    "accuracy": 5,
    "progression": 5,
-   "no_giveaway": 5,
+   "no_giveaway": 4,
    "realism": 5,
-   "problems": []
+   "problems": [
+    "Clue 4 uses nearly verbatim DSM criterion wording ('recurrent, intense sexual fantasies about prepubescent children'), which slightly telegraphs the diagnosis",
+    "Four months of withdrawal at work presentation is plausible but the timeline in clue 2 could be tightened relative to the 8-year symptom duration to explain why he now presents"
+   ]
   },
   "explain": {
-   "why": "He reports recurrent, intense sexual attraction to prepubescent girls since adolescence, present for over sixteen years, and he has both acted on the urges and experienced marked distress. At 34, the age and age-gap criteria are met, and the focus on prepubescent rather than pubertal children is explicit. The alternatives fit less well because there is no mania, psychosis, substance-driven onset, broad criminality, or teenage-relationship exception.",
+   "why": "Eight years of recurrent, intense fantasies about prepubescent children far exceed the six-month duration requirement, and his marked distress (8/10) satisfies the acted-on-or-distress criterion even though he never acted on the urges. He meets the age requirements: 34 years old with a stable attraction pattern present since adolescence. The main alternatives fit less well because the attraction predates alcohol use, there is no mania or cognitive decline, no arrests or broader criminality, and the arousal is exclusively child-directed rather than opportunistic or substance-driven.",
    "clues": [
-    "Distressed presentation with thoughts he can't live with shows marked distress; age 34 satisfies the age requirement.",
-    "Eighteen months of secrecy, missed shifts, and tearful evenings indicate a sustained pattern with interpersonal difficulty.",
-    "Nightly drinking and stressors don't explain the urges; no elation, hallucinations, or disorientation rules out mania and psychosis.",
-    "Recurrent intense fantasies about eight-year-old prepubescent girls since adolescence directly meet the core arousal criterion.",
-    "Saved images show acted-on urges; absence of adult material suggests exclusive type; shame and fear show marked distress.",
-    "Sixteen years of urges confirms the duration threshold; no mania, psychosis, substance onset, or criminality rules out differentials."
+    "Context clue: ED visit with insomnia and feeling unlike himself shows distress and prompts disclosure, but is nonspecific.",
+    "Withdrawal, nightly drinking, and avoiding events with children show interpersonal difficulty and distress around child-related settings.",
+    "Crude-joke complaint shows interpersonal difficulty; no arrests rules out antisocial criminality; lifelong shame suggests chronic unwanted sexual thoughts.",
+    "Core criterion: recurrent, intense sexual fantasies about prepubescent children, described as hard to push away.",
+    "Weekly fantasies over eight years far exceed six months; distress 8/10 qualifies even without acting on urges.",
+    "Stable attraction since 14 predating alcohol excludes substance-induced cause; no mania, normal MRI/MoCA, exclusive child-directed arousal."
    ],
-   "key": "Pedophilic Disorder requires at least six months of recurrent, intense arousal to prepubescent children plus acted-on urges or marked distress, in someone at least 16 and five years older."
+   "key": "Marked distress alone, without ever acting on urges, satisfies the diagnostic threshold for pedophilic disorder."
   }
  },
  "107": {
@@ -3810,30 +3816,30 @@
  },
  "7": {
   "dx": 7,
-  "writer": "tencent/hy4",
+  "writer": "anthropic/claude-haiku-5.5",
+  "clues": [
+   "\"I just can't focus anymore, everything feels off\"; 26-year-old male, night-shift order picker at distribution warehouse",
+   "Supervisor reports eight months of missed shifts, lunch alone, flat affect, claims coworkers track his breaks",
+   "Daily vaped THC for two years; stopped three months ago; uncle hospitalized repeatedly; lives alone; quit college year two",
+   "Mutters replies to voices; says two male voices narrate his actions and comment on him constantly",
+   "Answers derail mid-sentence into unrelated words; affect flat; spontaneous speech sparse; negative symptom ratings elevated",
+   "Urine drug screen negative; voices persist three months after cannabis stopped; no lifetime mood episodes; MRI, TSH, B12 normal"
+  ],
   "clue_criteria": [
    "context",
-   "context",
+   "Functional decline",
    "context",
    "Two or more active-phase symptoms",
-   "Two or more active-phase symptoms; Functional decline",
-   "Six-month continuous course; Functional decline; Mood disorder ruled out; Not substance or medical"
+   "Two or more active-phase symptoms",
+   "Not substance or medical"
   ],
-  "clues": [
-   "\"I just feel worn down and behind on everything,\" says a 31-year-old mother, part-time pharmacy technician, caring for twins.",
-   "Partner reports 8 months of growing withdrawal, missed shifts, whispered replies; initially after childcare stress and a family move.",
-   "Recent cannabis gummies for sleep, twice weekly; no fever, seizures, steroids, antidepressants; childhood speech delay reportedly resolved by age seven.",
-   "Interview: flat face, long pauses; suddenly says neighbors route thoughts through smoke detectors and record her kitchen.",
-   "Hears two voices conversing about her parenting; laughter without trigger; leaves twins' lunches unmade, unwashed, staring for hours.",
-   "Records show 10-month decline; voices and beliefs continuous 7 weeks; urine screen negative, MRI/EEG/TSH normal, no sustained mood episode."
-  ],
-  "ruled_out": "Schizoaffective disorder and mood disorders with psychotic features; schizophreniform disorder; brief psychotic disorder; substance-induced psychotic disorder; psychotic disorder due to a medical condition; autism spectrum disorder with comorbid psychosis.",
-  "id": "7-10",
+  "ruled_out": "Substance/cannabis-induced psychotic disorder (voices persist about three months after stopping, urine negative); mood disorder with psychotic features and schizoaffective disorder (no lifetime mood episodes); schizophreniform and brief psychotic disorder (duration far exceeds six months with functional decline); psychotic disorder due to medical cause (MRI, TSH, B12 normal).",
+  "id": "7-1",
   "grade": {
    "grader": "z-ai/glm-5.3-flash",
-   "solve_clue": 4,
+   "solve_clue": 2,
    "solved": true,
-   "too_easy": false,
+   "too_easy": true,
    "ambiguous": false,
    "guess": "Schizophrenia",
    "accuracy": 5,
@@ -3843,16 +3849,16 @@
    "problems": []
   },
   "explain": {
-   "why": "She meets schizophrenia criteria: two-plus active-phase domains (delusions, conversing hallucinations, inappropriate affect, negative symptoms) within ten months of decline and seven weeks of continuous psychosis, with marked functional deterioration. Normal MRI/EEG/TSH, a negative drug screen, and a resolved childhood speech delay exclude medical, substance, and autism-related causes. Schizoaffective and mood disorders fit worse because no sustained manic or depressive episode occurred during the psychosis, and substance-induced psychosis fits worse because symptoms persist despite only light cannabis use.",
+   "why": "A 26-year-old man with commenting auditory hallucinations, disorganized speech, and negative symptoms within an eight-month course of missed work and isolation meets all schizophrenia thresholds: two-plus active-phase symptoms for over a month, six months of illness, and functional decline. The main alternative, cannabis-induced psychotic disorder, fits less well because the voices persisted about three months after he stopped THC with a negative urine screen, far past the expected resolution window. Normal MRI, TSH, and B12 with no lifetime mood episodes close out the medical and mood differentials.",
    "clues": [
-    "Feeling 'behind on everything' shows functional decline from her prior role as a working mother.",
-    "Eight months of withdrawal, missed shifts, and whispered replies show prodromal decline lasting beyond six months.",
-    "Occasional cannabis, normal tests, and resolved speech delay rule out substance-induced, medical, and autism-related psychosis.",
-    "Flat affect gives negative symptoms; the smoke-detector surveillance delusion is a classic psychotic belief.",
-    "Two conversing voices and inappropriate laughter show hallucinations and disorganized behavior; neglected lunches show avolition.",
-    "Records confirm ten months of decline, seven weeks of psychosis, negative workup, and no mood episode."
+    "Vague 'everything feels off' in a 26-year-old man fits the typical prodromal start of schizophrenia.",
+    "Eight months of work decline meets the six-month rule; flat affect and 'tracked' idea add delusions and negative symptoms.",
+    "Two years of daily THC flags cannabis-induced psychosis as the alternative; quitting college suggests prodromal decline.",
+    "Two male voices narrating and commenting on his actions are classic hallucinations, one required active-phase symptom domain.",
+    "Mid-sentence derailment is disorganized speech, while flat affect and sparse speech add negative symptoms, meeting the two-symptom rule.",
+    "Voices persist three months sober with a negative screen; normal labs and no mood episodes rule out alternatives."
    ],
-   "key": "Schizophrenia requires at least six months of illness including one month of active-phase psychotic symptoms, with functional decline and no better explanation."
+   "key": "Remember that psychosis persisting well past a month of abstinence and lasting six-plus months with functional decline is schizophrenia, not cannabis-induced psychosis."
   }
  },
  "11": {
@@ -4003,53 +4009,52 @@
  },
  "77": {
   "dx": 77,
-  "writer": "tencent/hy4",
+  "writer": "anthropic/claude-haiku-5.5",
+  "clues": [
+   "'I just can't get there with my husband, and I've stopped trying.' 34-year-old married woman, pharmacy technician, Vietnamese-American",
+   "Husband says she used to climax; for past year she asks him to stop, avoids sex, blames work",
+   "Low mood since second birth 14 months ago; sertraline started then; night shifts, toddler, husband texting another woman",
+   "Interview: orgasm in about 1 of 10 partnered encounters over past year; intensity faint, 'like a flicker'",
+   "Tearful, describes feeling broken and inadequate; sexual distress scale high; husband reports no complaint himself",
+   "Orgasm reliable with self-stimulation; partnered decline began about two years before sertraline, when sex became intercourse-only"
+  ],
   "clue_criteria": [
    "context",
    "context",
    "context",
    "Persistent orgasm difficulty or reduced intensity",
-   "Present almost always or always",
-   "Not explained by other factors; Duration of about six months; Clinically significant distress in the individual"
+   "Clinically significant distress in the individual",
+   "Not explained by other factors"
   ],
-  "clues": [
-   "\"Something feels off in my body lately,\" 29-year-old married woman, bilingual community health worker; vague complaint.",
-   "Partner reports eight months of quiet frustration after intimacy; withdrawn afterward; also fewer shifts, tearful some mornings; unclear.",
-   "Recent move after flood; mother-in-law visiting; no new prescriptions; menarche regular; denies pain; intercourse often brief, unvaried.",
-   "Clinician hears consistent climax absent or much weaker during partnered sex; desire, lubrication, subjective excitement intact.",
-   "Private diary across 32 encounters: climax absent in 29, faint in 3; self-stimulation with adequate manual technique also unreliable.",
-   "Nine-month pattern; PHQ-9 2, GAD-7 3; no SSRI, antihypertensive, alcohol, thyroid or prolactin abnormality; relationship inventory normal; no pelvic pain; patient distressed, tearful, avoids intimacy."
-  ],
-  "ruled_out": "Substance/medication-induced sexual dysfunction, depression/anxiety, relationship distress, medical conditions, genito-pelvic pain/penetration disorder, female sexual interest/arousal disorder, inadequate stimulation/normal variation",
-  "id": "77-10",
+  "ruled_out": "Substance/medication-induced sexual dysfunction (decline predates sertraline by about two years) and inadequate stimulation/normal variation (she is distressed and reaches orgasm with self-stimulation, so the problem is partner-context specific but not explained by technique alone); female sexual interest/arousal and genito-pelvic pain not reported as primary complaints.",
+  "id": "77-1",
   "grade": {
    "grader": "z-ai/glm-5.3-flash",
-   "solve_clue": 4,
+   "solve_clue": 1,
    "solved": true,
-   "too_easy": false,
+   "too_easy": true,
    "ambiguous": false,
    "guess": "Female Orgasmic Disorder",
-   "accuracy": 5,
-   "progression": 4,
+   "accuracy": 4,
+   "progression": 5,
    "no_giveaway": 5,
    "realism": 5,
    "problems": [
-    "Clue 3's 'intercourse often brief, unvaried' hints at inadequate stimulation, a confounder the case never explicitly addresses in the exclusion workup",
-    "Clue 2's tearful mornings and withdrawal briefly raise a depression possibility before being ruled out, momentarily muddying the differential",
-    "Clue 5's diary count (29 of 32 absent, 3 faint) slightly exceeds the 'almost always' threshold framing but is within spec; minor inconsistency that self-stimulation is also unreliable while summary highlights situational patterns are typical"
+    "Relationship distress (husband texting another woman) and major stressors (night shifts, toddler) are introduced in clue 3 but never explicitly addressed or ruled out as explanations, leaving the 'not better explained by relationship distress or stressor' criterion only partially satisfied.",
+    "Postpartum low mood is mentioned but depression is never explicitly ruled out as a nonsexual mental disorder explaining the dysfunction."
    ]
   },
   "explain": {
-   "why": "The case fits Female Orgasmic Disorder because climax is absent or markedly weakened in nearly all encounters for nine months while desire, lubrication, and excitement remain intact, and the woman herself is distressed. The main alternatives fit less well: no drug, mood, relationship, pain, or medical cause was found, and even adequate self-stimulation was unreliable, so inadequate stimulation cannot explain it.",
+   "why": "Her inability to reach orgasm with her husband occurs in about 9 of 10 encounters, has lasted roughly a year, and causes marked distress in her, meeting the frequency, duration, and distress thresholds. The substance-induced alternative fails because the decline began about two years before sertraline was started, and inadequate stimulation fits less well because she orgasms reliably with self-stimulation yet remains genuinely distressed despite the situational pattern.",
    "clues": [
-    "A vague complaint from a bilingual health worker suggests the sexual problem is unspoken, so a private, direct sexual history is needed to rule the diagnosis in or out.",
-    "Partner frustration dates the problem but does not count as diagnostic distress; the woman's own distress must be separately confirmed.",
-    "Flood, move, and in-law stressors exist, but no new prescriptions, no pain, and brief unvaried intercourse flag possible inadequate stimulation needing exploration.",
-    "Desire, lubrication, and subjective excitement are intact while climax fails, isolating orgasm as the problem and ruling out interest/arousal disorder.",
-    "The diary shows absent or faint climax in 32 of 32 encounters, meeting the 75-100 percent threshold, and inadequate technique cannot explain the failure.",
-    "Nine months exceeds six months; clean depression, anxiety, drug, laboratory, relationship, and pain screens leave distressing orgasm difficulty as the diagnosis."
+    "States the core problem: inability to reach orgasm with her partner, pointing to orgasm rather than desire or pain.",
+    "Husband's history confirms acquired onset about a year ago; avoidance and excuses show the problem is persistent and distressing.",
+    "Stacks confounders to rule out: sertraline, postpartum low mood, and major stressors must be checked against the timeline.",
+    "Roughly 90 percent failure with faint intensity exceeds the 75-100 percent frequency threshold and shows reduced orgasmic intensity.",
+    "Distress is hers—tearful, feeling broken, high scale score—satisfying the criterion; her husband's lack of complaint is irrelevant.",
+    "Intact self-stimulation shows preserved response capacity; decline predating sertraline rules out medication-induced dysfunction, supporting situational FOD."
    ],
-   "key": "In Female Orgasmic Disorder only orgasm fails while desire and arousal stay intact, and drugs, mood, relationship, pain, and inadequate stimulation must be excluded first."
+   "key": "Timing is decisive: orgasm difficulty that predates an SSRI, spares self-stimulation, and distresses the woman herself is acquired, situational Female Orgasmic Disorder, not a drug effect."
   }
  },
  "76": {
@@ -4300,51 +4305,54 @@
  },
  "98": {
   "dx": 98,
-  "writer": "tencent/hy4",
+  "writer": "anthropic/claude-haiku-5.5",
   "clues": [
-   "\"I'm just tired all the time,\" 15-year-old male student; mother present; vague school-day fatigue.",
-   "Teacher reports late arrivals, falling asleep first period, missed assignments for four months; weekends reportedly easier.",
-   "Family moved apartments; phone use debated; tries melatonin gummies; no sadness, worries, or school refusal described.",
-   "Clinician notes asleep quickly at 4 AM, difficult arousal at 7 AM; alert when allowed later schedule.",
-   "Sleepiness limited to required early mornings; no involuntary sleep episodes; normal strength with startling laughter; no snoring.",
-   "Two-week actigraphy plus diary: stable 3:40 AM-11:20 AM sleep; vacation schedule restored alertness; polysomnography AHI 1, MSLT no REM."
+   "19-year-old man, first-year engineering student in university residence; says: \"I'm just exhausted all the time and can't concentrate.\"",
+   "Roommate reports he sleeps past 4 AM most nights since October; misses 9 AM lectures; sleeps till 2 PM weekends.",
+   "Gaming and phone use past 2 AM; two energy drinks daily; roommate jokes he snores; PHQ-9 score 11, mood flat.",
+   "Sleep diary: onset 3-5 AM, wakes 11 AM; sleep latency short once asleep; nods off during 9 AM clinic visit.",
+   "Dim-light melatonin onset 23:40, about 3 hours later than age norms; sleep shifts earlier only with bright morning light.",
+   "Polysomnography AHI 2/h, no awakenings; 7-8 h unbroken sleep on free-schedule days; impairing exams for 14 months."
   ],
   "clue_criteria": [
    "context",
-   "Functional impairment; Thresholds",
-   "Circadian misalignment as the cause; context",
-   "Persistent sleep pattern disruption; Insomnia or excessive sleepiness",
-   "Insomnia or excessive sleepiness; Exclusions",
-   "Objective confirmation; Thresholds; Exclusions; Subtype specification; Circadian misalignment as the cause"
+   "Persistent sleep pattern disruption",
+   "context",
+   "Insomnia or excessive sleepiness",
+   "Circadian misalignment as the cause",
+   "Objective confirmation"
   ],
-  "ruled_out": "insomnia disorder, narcolepsy, obstructive sleep apnea, insufficient sleep opportunity",
-  "id": "98-10",
+  "ruled_out": "Insomnia disorder excluded: sleep is normal and unbroken when timing matches his clock, with no nocturnal awakenings; obstructive sleep apnea excluded by normal polysomnography (AHI 2/h); normal late chronotype excluded by 14 months of exam impairment; depression and substance use treated as non-explanatory given the timing-specific pattern.",
+  "id": "98-1",
   "grade": {
    "grader": "z-ai/glm-5.3-flash",
-   "solve_clue": 3,
+   "solve_clue": 2,
    "solved": true,
    "too_easy": true,
    "ambiguous": false,
    "guess": "Circadian Rhythm Sleep-Wake Disorder",
-   "accuracy": 5,
+   "accuracy": 4,
    "progression": 5,
    "no_giveaway": 5,
    "realism": 4,
    "problems": [
-    "Clue 3's mention of a family apartment move and phone-use debate is plausible context but somewhat filler-like; the case reads slightly like a checklist of exclusion questions rather than a naturally told story."
+    "Clue 2 wording 'sleeps past 4 AM most nights' is ambiguous — it presumably means he falls asleep after 4 AM, but as written it reads like sleeping until past 4 AM; clarity issue rather than clinical error.",
+    "Daily energy drinks (caffeine) are a plausible contributor to delayed sleep onset and are not explicitly ruled out or accounted for before attributing the delay to circadian misalignment; the DLMO finding partially mitigates this.",
+    "PHQ-9 of 11 (moderate depression range) with flat mood is not clearly excluded as a mental disorder driving or maintaining the sleep disruption; only mild sleep-relevant comment is given.",
+    "Clue 6 'impairing exams for 14 months' is grammatically awkward; also the October onset in clue 2 and 14-month duration should be made consistent with the academic timeline."
    ]
   },
   "explain": {
-   "why": "This is delayed sleep-wake phase disorder: his sleep is stably shifted hours late, and sleepiness appears only when school forces early waking, while he sleeps well and stays alert on his natural schedule. Insomnia disorder fits poorly because he falls asleep instantly at 4 AM and has no sleep complaints at his preferred clock time, and normal polysomnography and MSLT rule out apnea and narcolepsy. Vacation alertness confirms the problem is circadian schedule mismatch, not poor sleep itself.",
+   "why": "His 3-5 AM sleep onset, melatonin onset 3 hours late, and full unbroken sleep on a free schedule show an internal clock shifted behind the student schedule he must keep, causing morning sleepiness and night-time sleep failure. Insomnia disorder fits less well because latency is short once he sleeps at his preferred time and there are no awakenings, so the problem is timing rather than sleep itself. Obstructive sleep apnea is excluded by the normal AHI, and a mere late chronotype by 14 months of exam impairment.",
    "clues": [
-    "Teen student with vague fatigue matches the typical delayed sleep-phase age group and prompts a schedule-focused evaluation.",
-    "Four months of late arrivals and first-period sleepiness show functional impairment; weekend relief points to a timing mismatch.",
-    "No sadness, worries, or school refusal rules out a mental disorder as the cause of the sleep problem.",
-    "Instant sleep at 4 AM but hard waking at 7 AM shows a delayed internal clock, not insomnia.",
-    "Sleepiness occurs only in forced early mornings; no cataplexy or snoring argues against narcolepsy and apnea.",
-    "Actigraphy documents stable delayed sleep; normal AHI and MSLT objectively exclude apnea and narcolepsy."
+    "A 19-year-old student exhausted and unfocused: the age group and functional complaints typical of delayed sleep phase.",
+    "Past-4-AM sleep, missed 9 AM lectures, 2 PM weekend wakes: persistent delay since October, easing on free weekends.",
+    "Late-night screens, energy drinks, light snoring, PHQ-9 11: aggravating factors, snoring hint, and mood too mild to explain timing.",
+    "Diary shows 3-5 AM onset, 11 AM wake, short latency once asleep, dozing at 9 AM: objectively documented delayed timing.",
+    "DLMO at 23:40, three hours late, and sleep shifts earlier with bright morning light: objective circadian delay, light-responsive.",
+    "Normal AHI 2/h, no awakenings, 7-8 unbroken hours when free, 14 months impaired: rules out apnea and insomnia; chronicity met."
    ],
-   "key": "In delayed sleep-wake phase disorder, sleep is normal but shifted late, so alertness returns whenever the schedule matches the internal clock."
+   "key": "In delayed sleep-wake phase disorder, sleep amount and quality are normal and only the timing is shifted, so treatment realigns the clock with timed light rather than treating classic insomnia."
   }
  },
  "47": {
@@ -4692,53 +4700,49 @@
  },
  "97": {
   "dx": 97,
-  "writer": "tencent/hy4",
+  "writer": "anthropic/claude-haiku-5.5",
   "clues": [
-   "“I just can’t get comfortable at night,” 68-year-old retired female school crossing guard; vague tiredness.",
-   "Partner reports months of pacing hallway before bed; nightly delayed sleep; also low mood after retirement and reduced activity.",
-   "Evening tea, occasional diphenhydramine for allergies; osteoarthritis knee pain documented; daughter had similar leg complaints during pregnancy.",
-   "During interview, seated 20 minutes: calves “pulling”; shift, rub thighs; asked to stand immediately.",
-   "Walks clinic corridor; reports discomfort eases while walking, returns after sitting; stretching helps only during movement.",
-   "Ferritin 78 ng/mL; creatinine normal; no antihistamine use for 3 weeks; mononeuropathy exam absent; sleep diary shows evening-only symptoms with impaired sleep."
+   "\"My legs won't settle at night; I'm wrecked by morning.\" 71-year-old retired school cafeteria manager, female.",
+   "Husband reports 6 months of 2am hallway walking, irritability, snapping, and nightly kicking that wakes him.",
+   "Type 2 diabetes on metformin; tingling feet in socks; nightly OTC diphenhydramine for sleep; no prior iron studies.",
+   "Seated still in clinic chair: crawling urge in calves; stands, paces; relief only while walking, returns on sitting.",
+   "Symptoms peak 9pm-1am, rare during afternoon sitting; no cramps, no swelling, calves unremarkable on exam.",
+   "Nerve conduction normal, monofilament intact; ferritin 85; sleep study PLM index 3/hour; urge persists 3 weeks off diphenhydramine."
   ],
   "clue_criteria": [
    "context",
-   "clinically significant distress or impairment",
    "context",
-   "urge to move legs; onset during rest or inactivity",
-   "relief with movement; evening or night predominance",
-   "not explained by another condition; evening or night predominance; clinically significant distress or impairment"
+   "context",
+   "Urge to move legs; Relief with movement",
+   "Evening or night predominance",
+   "Not explained by another condition"
   ],
-  "ruled_out": "Nocturnal leg cramps, akathisia, peripheral neuropathy, iron deficiency, renal disease, medication-induced restlessness, periodic limb movement disorder",
-  "id": "97-10",
+  "ruled_out": "Diabetic peripheral neuropathy (normal nerve conduction and monofilament), periodic limb movement disorder (PLM index 3/hour, urge is waking and rest-triggered), iron deficiency (ferritin 85), and diphenhydramine-induced restlessness (urge persists off drug).",
+  "id": "97-0",
   "grade": {
    "grader": "z-ai/glm-5.3-flash",
-   "solve_clue": 3,
+   "solve_clue": 1,
    "solved": true,
    "too_easy": true,
    "ambiguous": false,
    "guess": "Restless Legs Syndrome",
-   "accuracy": 4,
+   "accuracy": 5,
    "progression": 5,
    "no_giveaway": 5,
    "realism": 5,
-   "problems": [
-    "Clue 3 mentions occasional diphenhydramine use but clue 6 states no antihistamine use for 3 weeks; the resolution is implied but the timeline of when use stopped is not explained.",
-    "Ferritin of 78 ng/mL is borderline-low; many clinicians would check or treat below 75-100, but the case does not address iron status as a modifiable factor.",
-    "Osteoarthritis knee pain is documented but the case never explicitly rules out that knee pain/positional discomfort accounts for symptoms, leaving the 'not better explained by another condition' criterion only partially addressed."
-   ]
+   "problems": []
   },
   "explain": {
-   "why": "This patient shows all core restless legs syndrome features: an urge to move her legs with pulling calf sensations that begins during rest, is relieved by walking only while movement continues, and predominates in the evening, disrupting sleep. Nocturnal leg cramps fit less well because there are no brief painful muscle contractions, only a rest-triggered urge eased by movement, and akathisia, neuropathy, iron deficiency, renal disease, and medication effects are excluded by her stopped antihistamine, normal ferritin and creatinine, and unremarkable neurologic exam. Her arthritis knee pain is positional joint discomfort rather than a rest-triggered motor urge, and her daughter's pregnancy leg complaints support a familial tendency.",
+   "why": "This case fulfills all core RLS criteria: a crawling calf urge that starts when she sits still, is relieved only while she keeps walking, and peaks between 9pm and 1am, with six months of distress and disrupted sleep. The main alternatives were actively excluded: diabetic peripheral neuropathy by normal nerve conduction and intact monofilament testing, periodic limb movement disorder by the waking rest-triggered urge and low PLM index of 3/hour, iron deficiency by ferritin of 85, and diphenhydramine-induced restlessness by persistence three weeks off the drug. With mimics ruled out, the bedside pattern of rest-triggered, movement-relieved evening urge confirms restless legs syndrome.",
    "clues": [
-    "Older woman with nightly discomfort and vague tiredness matches RLS's typical presentation and hints at sleep disruption.",
-    "Months of nightly pacing before bed shows a rest-triggered urge relieved by walking; low mood reduced activity.",
-    "Evening tea and antihistamine are possible aggravators; knee arthritis is an alternative explanation; daughter's pregnancy legs suggest family tendency.",
-    "Observed rest-induced calf pulling with rubbing and an immediate request to stand demonstrates the core urge-to-move criterion.",
-    "Discomfort easing only while walking and returning after sitting confirms the relief-with-movement criterion.",
-    "Normal ferritin, creatinine, exam, and stopped antihistamine rule out secondary causes; diary confirms evening-only, sleep-impairing symptoms."
+    "Nocturnal leg restlessness wrecking her mornings points to an evening-worsening sleep-related movement disorder causing impairment.",
+    "Bed partner confirms six months of nightly 2am hallway walking, kicking, and irritability, showing duration and impact.",
+    "Context clue: diabetes, tingling feet, nightly diphenhydramine, and no iron studies raise causes that must be excluded.",
+    "Directly demonstrates core criteria: crawling calf urge at rest, relieved only while walking, returning when she sits.",
+    "Evening-night predominance confirms the circadian pattern; normal calves without swelling or cramps rule out edema, arthritis, cramps.",
+    "Testing excludes neuropathy, iron deficiency, periodic limb movement disorder, and diphenhydramine, leaving RLS as the diagnosis."
    ],
-   "key": "Restless legs syndrome is a clinical diagnosis of a rest-triggered, evening-predominant urge to move the legs relieved by movement, after excluding iron deficiency, renal disease, neuropathy, and aggravating drugs."
+   "key": "Remember RLS as a rest-triggered, movement-relieved urge to move the legs that worsens at night, diagnosed only after excluding neuropathy, iron deficiency, medications, and periodic limb movements."
   }
  },
  "132": {
@@ -5135,52 +5139,52 @@
  },
  "56": {
   "dx": 56,
-  "writer": "tencent/hy4",
+  "writer": "anthropic/claude-haiku-5.5",
+  "clues": [
+   "16-year-old female high school junior: 'I'm just really tired and can't focus anymore.'",
+   "Mother reports grades fell from Bs to Ds over two semesters; sleeps until noon, quit soccer in spring.",
+   "Vape pen found in backpack; recent breakup; anxious before tests; mother suspects nicotine, patient says it's 'just flavored water.'",
+   "Clinician notes she planned to stop after exams, failed three times; says 'I always mean to quit.'",
+   "Cravings at night; spends most afternoons getting and using; irritable when unable; missed three school days weekly.",
+   "Urine THC positive; 14-month pattern; mood and attention normal after six weeks supervised abstinence; childhood reports unremarkable."
+  ],
   "clue_criteria": [
    "context",
    "context",
    "context",
-   "Using more or longer than intended; Failed attempts to cut down",
-   "Role failure; Giving up activities; Craving",
-   "Tolerance; Withdrawal; Use despite known harm; Use in hazardous settings; exclusions"
+   "Failed attempts to cut down",
+   "Craving; Large time investment",
+   "context"
   ],
-  "clues": [
-   "\"I just feel worn down and unfocused lately,\" 29-year-old male warehouse dispatcher; vague fatigue, low motivation.",
-   "Supervisor reports eight months of lateness, missed dispatch logs, irritable calls; partner notes evening withdrawal, weekend errands skipped.",
-   "Recently moved in with aging father; overtime during holiday rush; gym membership unused; treats seasonal allergies with sedating antihistamines.",
-   "States each morning use was meant to be one quick inhale before shift; often continues until noon despite repeated promises to stop.",
-   "During interview, checks phone for dealer replies; declined basketball league and nephew's birthday; says urges spike whenever deadlines appear.",
-   "Chart documents needing triple prior amount, tremulous irritability after two abstinent days, continued use despite cough warnings, post-use forklift near-miss; problems persist across ten months, not a brief episode, and attention complaints absent during three documented abstinent weeks in college."
-  ],
-  "ruled_out": "transient cannabis intoxication or withdrawal episode, primary ADHD/anxiety/depression, cannabis-induced psychotic disorder, medical cannabis taken as directed",
-  "id": "56-10",
+  "ruled_out": "Primary depressive disorder and ADHD ruled out: mood and attention normalized with supervised abstinence and childhood school history was unremarkable; nicotine vaping and a single intoxication episode do not account for the 14-month pattern of impairment.",
+  "id": "56-2",
   "grade": {
    "grader": "z-ai/glm-5.3-flash",
-   "solve_clue": 4,
+   "solve_clue": 6,
    "solved": true,
    "too_easy": false,
    "ambiguous": false,
    "guess": "Cannabis Use Disorder",
    "accuracy": 5,
-   "progression": 5,
-   "no_giveaway": 4,
+   "progression": 4,
+   "no_giveaway": 5,
    "realism": 5,
    "problems": [
-    "Clue 4's 'one quick inhale' plus clue 6's pattern makes cannabis strongly inferable by mid-sequence, though the diagnosis is never named",
-    "Clue 3 packs several loosely connected details (aging father, antihistamines, unused gym) that feel slightly like padding"
+    "Clue 5's 'irritable when unable' could suggest withdrawal, which alone does not establish the diagnosis, though it is correctly not framed as diagnostic by itself.",
+    "Clue 3's nicotine ambiguity is realistic but slightly distracts from the cannabis line of questioning (acceptable red herring)."
    ]
   },
   "explain": {
-   "why": "This dispatcher meets far more than the required two criteria over a sustained period — using more than intended, failed cut-downs, craving, role failure, abandoned activities, hazardous forklift use, use despite known harm, tolerance, and withdrawal — placing him in the severe range. Transient intoxication or withdrawal fits poorly because the problems spanned ten months rather than days, and primary ADHD or depression fits poorly because attention and motivation were normal during documented abstinent weeks.",
+   "why": "A 14-month pattern of failed quit attempts, cravings, heavy time spent using, and falling school performance far exceeds the two-criterion threshold for cannabis use disorder. Mood and attention normalized after six weeks of supervised abstinence and childhood history was unremarkable, arguing against primary depression or ADHD. Nicotine vaping and any single intoxication episode cannot explain a sustained year-long pattern of impairment.",
    "clues": [
-    "Vague fatigue and low motivation are the presenting face of near-daily use, not a primary mood disorder.",
-    "Collateral reports document role failure, skipped errands, and withdrawal-like evening irritability as use wears off.",
-    "Context only: caregiving change, holiday overtime, and sedating antihistamines could explain fatigue, but not the cannabis pattern.",
-    "One quick inhale stretching to noon despite repeated promises shows using more than intended and failed cut-down attempts.",
-    "Watching for dealer replies, dropping league and family events, and deadline-triggered urges show craving and abandoned activities.",
-    "Chart verifies tolerance, withdrawal, use despite cough harm, forklift near-miss over ten months; clear abstinent weeks exclude ADHD."
+    "Tiredness and poor concentration are nonspecific complaints that fit heavy, prolonged cannabis use.",
+    "Falling grades, sleeping until noon, and quitting soccer show role failure and giving up activities.",
+    "The THC vape plus 'flavored water' denial shows minimization; test anxiety suggests use to cope.",
+    "Planning to stop yet failing three times directly meets the failed-cutting-down criterion.",
+    "Nightly cravings, afternoons spent obtaining and using, irritability, and missed school tally several criteria.",
+    "Positive THC with 14-month impairment; recovery during abstinence rules out primary depression and ADHD."
    ],
-   "key": "Two or more of the eleven criteria within twelve months diagnose cannabis use disorder; six or more mean severe."
+   "key": "A 12-month pattern of two or more cannabis-related problems defines the disorder, and symptoms that clear with abstinence point away from a primary disorder."
   }
  },
  "127": {
@@ -5484,53 +5488,49 @@
  },
  "114": {
   "dx": 114,
-  "writer": "tencent/hy4",
+  "writer": "anthropic/claude-haiku-5.5",
   "clues": [
-   "\"I just feel awful and can't sleep,\" 16-year-old male student, varsity swimmer, shifting on clinic chair.",
-   "Mother reports three days of irritability, missed practice, repeated bathroom trips since family weekend cabin trip.",
-   "Recently grounded after stealing money; also recovering from wrist fracture, with leftover prescribed pills at home.",
-   "Clinician notes watery eyes, runny nose, frequent yawning, gooseflesh on arms despite warm examination room.",
-   "Pupils enlarged; abdominal cramping, loose stools, sweats, insomnia; repeatedly asks whether clinic has \"something for flu\".",
-   "Urine toxicology negative for sedatives, stimulants, alcohol; no fever, cough, contacts sick; prescription refill records show six weeks of daily opioid use ending abruptly four days ago."
+   "“I feel like I have the flu and my stomach is wrecked.” 16-year-old girl, high school student, weekend bakery job.",
+   "Mother reports 9 weeks of oxycodone after spinal fusion; ran out 2 days ago; crying, sleeping poorly, skipping school.",
+   "Classmate had stomach bug last week; she reports cramps and loose stools since yesterday; diet poor, skipping meals.",
+   "Observed yawning repeatedly; eyes tearing and nasal discharge; pupils 6 mm bilaterally; agitated, pacing in room.",
+   "Gooseflesh on forearms and sweating on upper lip; diffuse muscle aches; vitals BP 122/76, pulse 92, tremor absent.",
+   "Afebrile 36.7 C throughout; no vomiting in clinic, no sick household contacts; PDMP shows nine weeks of escalating oxycodone fills."
   ],
   "clue_criteria": [
    "context",
-   "context",
+   "Heavy, prolonged opioid use ends",
    "context",
    "Two or more characteristic symptoms",
-   "Two or more characteristic symptoms; Clinically significant distress or impairment",
-   "Heavy, prolonged opioid use ends; Symptoms start soon after cessation; Not explained by another cause"
+   "Two or more characteristic symptoms",
+   "Not explained by another cause"
   ],
-  "ruled_out": "Viral gastroenteritis or influenza; alcohol or benzodiazepine withdrawal; stimulant withdrawal; opioid intoxication; antidepressant discontinuation syndrome",
-  "id": "114-10",
+  "ruled_out": "Viral gastroenteritis or influenza: afebrile, no infectious signs or sick household contacts, and PDMP-confirmed weeks of escalating oxycodone that stopped 2 days ago with tearing, yawning and dilated pupils.",
+  "id": "114-0",
   "grade": {
    "grader": "z-ai/glm-5.3-flash",
-   "solve_clue": 3,
+   "solve_clue": 1,
    "solved": true,
    "too_easy": true,
    "ambiguous": false,
    "guess": "Opioid Withdrawal",
    "accuracy": 5,
    "progression": 5,
-   "no_giveaway": 4,
+   "no_giveaway": 5,
    "realism": 5,
-   "problems": [
-    "Clue 6 comes close to a giveaway by structurally confirming the exact diagnostic criteria (duration of use, abrupt cessation, exclusions), though it never names opioids or the diagnosis",
-    "Urine toxicology result for opioids themselves is not explicitly stated, leaving the drug history reliant on refill records rather than confirmation",
-    "Clue 4's gooseflesh plus clue 3's opioid exposure make the diagnosis inferable slightly early, mildly reducing challenge"
-   ]
+   "problems": []
   },
   "explain": {
-   "why": "Six weeks of daily prescribed opioid use ended abruptly four days ago, followed by watery eyes, runny nose, yawning, gooseflesh, dilated pupils, cramps, diarrhea, sweating, and insomnia—far more than the two required symptoms, within the expected timing window. Distress and impairment are clear from irritability, missed swim practice, and repeated bathroom trips. Viral illness fits worse because there is no fever, cough, or sick contacts, clean toxicology rules out alcohol, sedative, and stimulant withdrawal, and dilated pupils with agitation argue against opioid intoxication.",
+   "why": "Nine weeks of prescribed oxycodone ended two days ago, and she then developed dysphoria, insomnia, diarrhea, yawning, tearing, runny nose, dilated pupils, gooseflesh, sweating, and muscle aches — far more than the two required symptoms. Skipping school and crying show clinically significant distress and impairment. Viral gastroenteritis or influenza fits less well because she stayed afebrile with no vomiting or sick household contacts, and symptom onset tracks the medication stopping rather than any exposure, as the PDMP record confirms.",
    "clues": [
-    "Dysphoric mood and insomnia are two listed withdrawal symptoms; the restless teen presentation fits.",
-    "Three days of irritability and bathroom trips dating to the cabin trip set the onset timeline after supply stopped.",
-    "Leftover prescribed pills from a wrist fracture plus grounding point to opioid access and abrupt stopping.",
-    "Watery eyes, runny nose, yawning, and gooseflesh in a warm room are classic opioid withdrawal signs.",
-    "Dilated pupils with cramps, diarrhea, sweats, and insomnia add more listed symptoms, unlike intoxication's pinpoint pupils.",
-    "Clean urine screen and no fever rule out other substances and infection; records confirm heavy opioid use ending abruptly."
+    "Flu-like and stomach complaints are exactly how withdrawal often masquerades as influenza; it flags infection for checking.",
+    "Nine weeks of oxycodone ending two days ago meets the core criterion; crying and insomnia are two characteristic symptoms.",
+    "Diarrhea is one of the nine symptoms; the sick classmate exposure is the one point favoring gastroenteritis.",
+    "Yawning, tearing, runny nose, dilated pupils, and agitation are hallmark withdrawal signs; dilated pupils distinguish from intoxication.",
+    "Gooseflesh, sweating, and muscle aches add more criteria; absent tremor argues against alcohol or benzodiazepine withdrawal.",
+    "Afebrile, no vomiting, and no sick household contacts rule out infection; PDMP confirms the oxycodone history."
    ],
-   "key": "Sudden stopping after weeks of daily opioids plus tearing, yawning, gooseflesh, and diarrhea means opioid withdrawal, not the flu."
+   "key": "Flu-like symptoms with dilated pupils, yawning, tearing, and gooseflesh appearing within days of stopping opioids mean opioid withdrawal, not infection."
   }
  },
  "126": {
@@ -6115,151 +6115,6 @@
     "Negative autism screen, absent trauma intrusions, and confirmed severe neglect with caregiver changes establish exclusions and pathogenic care."
    ],
    "key": "RAD means a young child's inhibited, withdrawn attachment behavior is caused by documented extremes of insufficient care, not autism or trauma intrusions."
-  }
- },
- "8": {
-  "dx": 8,
-  "writer": "tencent/hy4",
-  "clue_criteria": [
-   "context",
-   "context",
-   "context",
-   "Concurrent mood episode with psychosis; Schizophrenia-type symptom profile",
-   "Schizophrenia-type symptom profile; Specify bipolar or depressive type",
-   "Psychosis without mood episode; Mood symptoms dominate the illness; Not due to substances or medical illness"
-  ],
-  "clues": [
-   "\"I just feel worn down and unfocused lately,\" 29-year-old male night-shift warehouse dispatcher; vague fatigue.",
-   "Supervisor reports missed scans, suspicious emails to IT, and three weeks of near-constant gloom after schedule change.",
-   "Roommate notes withdrawal since college, broken sleep, brief cannabis use last year, and an aunt with thyroid disease.",
-   "At evaluation, tearful, slowed, anhedonic for six weeks; convinced coworkers encode his thoughts in barcode labels.",
-   "Bedside: hears forklift beeps whispering insults; speech derails mid-sentence; flat affect; no elevated mood ever documented.",
-   "Chart review: 14 months of impairment; three weeks of voices and monitoring beliefs with euthymic ratings; normal TSH, MRI, urine toxicology."
-  ],
-  "ruled_out": "Substance/medication-induced psychosis or mood disorder; psychotic disorder due to medical condition; mood disorder with psychotic features; schizophrenia; schizophreniform disorder",
-  "id": "8-10",
-  "grade": {
-   "grader": "z-ai/glm-5.3-flash",
-   "solve_clue": 6,
-   "solved": true,
-   "too_easy": false,
-   "ambiguous": false,
-   "guess": "Schizoaffective Disorder",
-   "accuracy": 5,
-   "progression": 5,
-   "no_giveaway": 5,
-   "realism": 5,
-   "problems": []
-  },
-  "explain": {
-   "why": "This 29-year-old has a full major depressive episode running alongside schizophrenia-level psychosis (delusions, hallucinations, disorganized speech, flat affect), and the chart documents three weeks of psychosis while he was euthymic, satisfying the required 2 weeks of psychosis without a mood episode. Mood symptoms dominate his 14-month illness, and normal TSH, MRI, and urine toxicology exclude medical and substance causes. Mood disorder with psychotic features fits less well because his psychosis clearly persisted beyond mood episodes, while schizophrenia fits less well because mood episodes are present for most of the illness.",
-   "clues": [
-    "Vague fatigue and poor focus suggest prodromal or depressive symptoms; alone it rules nothing in or out.",
-    "Work paranoia plus three weeks of near-constant gloom shows psychosis and depressed mood disrupting daily functioning.",
-    "Withdrawal since college and broken sleep indicate a chronic prodrome; brief, remote cannabis use argues against substance-induced psychosis.",
-    "Six weeks of tearful, anhedonic, psychomotor-slowed depression with delusional beliefs means a mood episode is concurrent with psychosis.",
-    "Auditory hallucinations, derailed speech, and flat affect satisfy schizophrenia Criterion A; never any mania means depressive type.",
-    "Three weeks of psychosis while euthymic meets the no-mood criterion; a 14-month course and clean labs close the differentials."
-   ],
-   "key": "Schizoaffective disorder requires schizophrenia-level psychosis lasting at least 2 weeks without any mood episode, plus mood episodes present for most of the illness."
-  }
- },
- "94": {
-  "dx": 94,
-  "writer": "tencent/hy4",
-  "clues": [
-   "\"I just can't get on top of things at work,\" 46-year-old male bus depot dispatcher; vague fatigue. \"",
-   "Wife reports six months of short temper, missed shifts, repeated deadlines; employer notes declined punctuality after route reorganization. ",
-   "Type 2 diabetes for 12 years; recent divorce mediation; old knee injury flares; denies low mood. ",
-   "Clinician reviews endocrinology notes: hemoglobin A1c rises from 7.1% to 9.8%; retinopathy unchanged. ",
-   "Pharmacy records show metformin refilled 4 of 9 months; glucose log entries cluster after conflict-laden mediation dates. ",
-   "No major depressive episode, generalized worry, trauma reenactment, abrupt fear episodes, intentional falsification, disability claim, or substance effect documented; stress-linked hyperglycemia and skipped care complicate diabetes. "
-  ],
-  "clue_criteria": [
-   "context",
-   "context",
-   "context",
-   "Confirmed medical condition present; Worsened course or delayed recovery",
-   "Psychological factors clearly affect the illness; Impaired treatment adherence or engagement; Physiological reactions aggravate or trigger symptoms",
-   "Other documented added health risks; Exclusions; Worsened course or delayed recovery"
-  ],
-  "ruled_out": "major depressive disorder, generalized anxiety disorder, PTSD, panic disorder, adjustment disorder, somatic symptom disorder, illness anxiety disorder, factitious disorder, malingering, substance/medication effects",
-  "id": "94-10",
-  "grade": {
-   "grader": "z-ai/glm-5.3-flash",
-   "solve_clue": 6,
-   "solved": true,
-   "too_easy": false,
-   "ambiguous": false,
-   "guess": "Psychological Factors Affecting Other Medical Condition",
-   "accuracy": 5,
-   "progression": 5,
-   "no_giveaway": 4,
-   "realism": 5,
-   "problems": [
-    "Clue 6 comes close to reading like a diagnostic checklist by listing exclusions and naming the mechanism ('stress-linked hyperglycemia and skipped care complicate diabetes'), which slightly telegraphs the diagnosis even without naming it.",
-    "Clue 4's note that 'retinopathy unchanged' is a nice detail but its relevance is never explained; a brief rationale could improve flow.",
-    "Clue 1 and 2 focus heavily on work dysfunction; an earlier hint of the diabetes diagnosis in the patient's own words (not the clinician's) would make the patient perspective more natural."
-   ]
-  },
-  "explain": {
-   "why": "A confirmed medical illness (type 2 diabetes) is measurably worse, with A1c rising from 7.1% to 9.8% while retinopathy stayed unchanged, and psychological factors demonstrably drive it through stress-linked hyperglycemia and skipped medication refills. This fits psychological factors affecting another medical condition, where real stress and poor coping worsen a genuine illness and are coded separately rather than as their own disorder. Major depressive disorder and the other alternatives fit less well because the patient denies low mood and no depressive, anxiety, trauma, panic, intentional-falsification, incentive, or substance picture is documented.",
-   "clues": [
-    "Vague fatigue and work overload suggest stress but no specific mental-disorder symptoms.",
-    "Six months of irritability, missed shifts, and deadlines date the stressor to the route reorganization.",
-    "Confirmed diabetes is the target illness; divorce mediation is the active stressor; denied low mood rules out depression.",
-    "A1c rose from 7.1% to 9.8% while retinopathy stayed unchanged, showing worsening beyond disease progression.",
-    "Metformin refilled only 4 of 9 months shows nonadherence; glucose spikes cluster after conflict-laden mediation dates.",
-    "Absence of mood, anxiety, trauma, panic, fabrication, incentive, or substance effects leaves stress-linked hyperglycemia and skipped care."
-   ],
-   "key": "Remember: a genuine medical illness is being measurably worsened by stress and poor self-care, yet the psychological factors themselves do not amount to a separate mental disorder."
-  }
- },
- "128": {
-  "dx": 128,
-  "writer": "tencent/hy4",
-  "clue_criteria": [
-   "context",
-   "context",
-   "context",
-   "Dysphoric mood is present",
-   "Two or more additional symptoms",
-   "Not explained by another cause"
-  ],
-  "clues": [
-   "\"I just feel wrecked and can't face my shift,\" 34-year-old female warehouse dispatcher; vague complaint.",
-   "Partner reports three days of sleeping after a frantic workweek; missed dispatch calls; irritability; appetite changed; cannabis gummies nightly.",
-   "Recently switched from day shifts to nights; union warning after errors; no prior psychiatric treatment; thyroid complaint in mother; vending-machine receipts doubled.",
-   "At occupational health, tearful, sour mood; says pleasure gone since Monday; denies elation; wants to go back to bed.",
-   "Observed heavy eyelids, slowed gait; slept 13 hours; disturbing dreams described; finished two lunches; constantly picking at sleeve.",
-   "Urine screen negative for opioids, alcohol, sedatives; TSH normal; no lifelong sleepiness; symptoms began 18 hours after abrupt stop of heavy nonprescribed amphetamine use, fading by day five."
-  ],
-  "ruled_out": "Major depressive disorder, opioid withdrawal, sedative/alcohol withdrawal, thyroid disease, narcolepsy/idiopathic hypersomnia",
-  "id": "128-10",
-  "grade": {
-   "grader": "z-ai/glm-5.3-flash",
-   "solve_clue": 6,
-   "solved": true,
-   "too_easy": false,
-   "ambiguous": false,
-   "guess": "Stimulant Withdrawal",
-   "accuracy": 5,
-   "progression": 5,
-   "no_giveaway": 5,
-   "realism": 5,
-   "problems": []
-  },
-  "explain": {
-   "why": "Dysphoric mood appeared within 18 hours of abruptly stopping heavy nonprescribed amphetamines, accompanied by hypersomnia, vivid dreams, increased appetite, and psychomotor slowing or agitation. Symptoms caused job impairment and faded by day five, fitting the time-limited rebound of stimulant withdrawal. Major depressive disorder fits less well because the symptoms emerged only after cessation, had no prior history, and resolved within days rather than persisting.",
-   "clues": [
-    "Vague, wrecked distress with inability to work shows impairment but is nonspecific, prompting a fuller substance and symptom history.",
-    "Three days of hypersomnia, irritability, and appetite change after a frantic week suggests rebound; nightly cannabis is a confounder to consider.",
-    "Shift change and job warnings are context stressors; family thyroid history flags a medical rule-out; doubled vending receipts suggest appetite rebound.",
-    "Tearful, sour mood with anhedonia since Monday meets the required dysphoric criterion; denied elation makes a manic switch unlikely.",
-    "Observed fatigue, slowing, 13-hour sleep, disturbing dreams, doubled eating, and fidgety agitation supply several additional withdrawal symptoms.",
-    "Clean screen, normal TSH, no lifelong sleepiness, onset 18 hours post-cessation, and day-five resolution rule out alternatives and confirm timing."
-   ],
-   "key": "Dysphoria plus rebound hypersomnia, vivid dreams, hunger, and fatigue beginning within a day of stopping heavy stimulants and fading within days defines stimulant withdrawal."
   }
  }
 }
