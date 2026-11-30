@@ -110,3 +110,26 @@ HY4 with reasoning off is the drop-in alternative for quality, at the same cost 
 
 **Cache rates for the run that produced the live content (1 Dec regen)**: case writing (Haiku, cache_control)
 75% of 1.01M input tokens; blind solver (GLM) 87%; audit (GLM) 62%; explanations (GLM) 26%.
+
+**Final case-writer setup (1 Dec, shipped)**: two writers, graded by GLM (a third family), best draft per
+diagnosis ships. Production numbers:
+
+| writer | drafts graded | pass | ambiguous | cost | per 1k passing | per 1k passing at clue 4-6 |
+|---|---|---|---|---|---|---|
+| Haiku 5.5, 3/dx, batch + cache_control | 397 | 77% | 70 | $0.39 | **$1.27** | **$3.31** |
+| HY4, 1/dx, sync, reasoning off | 95 (of 133; 38 invalid) | 87% | 10 | $0.27 | $3.23 | $9.24 |
+
+At scale Haiku on batch is ~2.6x cheaper per usable case, so it is the primary writer; HY4's single
+draft wins 21 diagnoses outright (cleaner, less ambiguous) and lifts the live set from 114 to 122 cases
+(129/134 diagnoses; 86 solved at clue 4-6). The bake-off's per-case cost estimate for HY4 was optimistic
+(small sample, no invalid outputs).
+
+Stage -> model, and why:
+| stage | model | why |
+|---|---|---|
+| fact sheets | Haiku 5.5 (batch) | foundation; strongest batch model on the medical index |
+| fact check | GLM-5.3-flash (batch), DeepSeek v4-0731 tie-break | cheap, cross-family; GLM alone makes confident false flags |
+| cases | Haiku 5.5 x3 (batch, cached) + HY4 x1 (sync) | hardest stage; measured best difficulty and cost per usable case |
+| grading (prefix solve + audit) | GLM-5.3-flash (batch) | cheapest, different family from both writers |
+| explanations | GLM-5.3-flash (batch) | answer fixed; cheap tier |
+| Groups tiles, Duel rounds | DeepSeek v4.1-flash (batch), checked by GLM | cheap tier; tiles merged with Haiku's |
