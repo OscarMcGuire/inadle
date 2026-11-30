@@ -59,9 +59,18 @@ def _parse(content):
         return json.loads(content[s:e + 1])
 
 
-def body(system, user, schema=None, max_tokens=2000, reasoning=None, temperature=None):
-    b = {"messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
-         "max_tokens": max_tokens}
+def body(system, user, schema=None, max_tokens=2000, reasoning=None, temperature=None, prefix=None):
+    """prefix: the fixed start of the user message (e.g. a diagnosis fact sheet). When given, the system
+    prompt and the prefix carry cache_control breakpoints so Anthropic caches them; DeepSeek/GLM cache
+    shared prefixes automatically, and the same layout serves both."""
+    if prefix is None:
+        msgs = [{"role": "system", "content": system}, {"role": "user", "content": user}]
+    else:
+        cc = {"type": "ephemeral"}
+        msgs = [{"role": "system", "content": [{"type": "text", "text": system, "cache_control": cc}]},
+                {"role": "user", "content": [{"type": "text", "text": prefix, "cache_control": cc},
+                                             {"type": "text", "text": user}]}]
+    b = {"messages": msgs, "max_tokens": max_tokens}
     if schema:
         b["response_format"] = {"type": "json_schema", "json_schema": {"name": "out", "strict": True, "schema": schema}}
     if reasoning:

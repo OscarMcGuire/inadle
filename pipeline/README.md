@@ -61,3 +61,19 @@ exhibitionistic disorder), and Haiku will apply a wrong flag if told to. So a th
 (DeepSeek v4-0731) votes on each flag; 42/58 were confirmed and only those went to Haiku, which is
 also told to reject flags it isn't sure of. 50 sheets changed; all 49 live cases built on them
 still pass a re-audit against the corrected sheets.
+
+**Prompt caching, measured (from per-request usage in `data/cache/`):**
+
+| stage (model) | input tokens served from cache |
+|---|---|
+| blind solver, 6 prefixes per case (GLM) | 83% |
+| audits (GLM) | 50% |
+| explanations / tiles / duels (GLM, DeepSeek) | 17-28% |
+| case writing, before cache_control (Haiku) | 2% |
+| case writing, with cache_control (Haiku, batch test) | 5 of 6 requests hit; 2,037-2,187 of ~2,100-2,250 tokens cached |
+
+DeepSeek and GLM cache shared prefixes automatically, so putting fixed text first (stage instructions,
+then the 134-name diagnosis list or the fact sheet) is enough. Anthropic needs explicit
+`cache_control` breakpoints: `orb.body(..., prefix=sheet)` puts them on the system prompt and the fact
+sheet, and Anthropic's batch endpoint honours them (`pipeline/cachetest.py`). The live cases were written
+before this change; any regeneration from now on gets the cached rate.

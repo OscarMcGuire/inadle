@@ -99,6 +99,10 @@ Return JSON only."""
 CASE_SCHEMA = obj({"clues": arr(S), "clue_criteria": arr(S), "ruled_out": S})
 
 
+def case_task(variant):
+    return case_user("", variant).strip()
+
+
 def case_user(sheet_txt, variant):
     seeds = ["an adult in a work setting", "an older adult", "a child or teenager seen with a parent",
              "a young adult at university", "someone seen in an emergency department", "someone seen in primary care",

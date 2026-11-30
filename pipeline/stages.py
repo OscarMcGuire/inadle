@@ -162,7 +162,7 @@ def bakeoff():
 # ---------- Stage 1-2: cases ----------
 def cases(variants=3):
     gen = MODELS["case"]
-    items = [(f"{d['id']}-{v}", orb.body(P.CASE_SYS, P.case_user(sheet(d["id"]), v + d["id"]), P.CASE_SCHEMA, 8000))
+    items = [(f"{d['id']}-{v}", orb.body(P.CASE_SYS, P.case_task(v + d["id"]), P.CASE_SCHEMA, 8000, prefix=sheet(d["id"])))
              for d in DX for v in range(variants)]
     res = run("case", "case", items)
     cs = {cid: {"dx": int(cid.split("-")[0]), **c} for cid, c in res.items() if valid_case(c)}
