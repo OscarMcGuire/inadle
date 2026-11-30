@@ -64,13 +64,13 @@ def pick_grader(gen_slug, role="grader"):
 
 def solve_items(cases):
     """One request per clue prefix, so the solver never sees later clues."""
-    return [(f"{cid}@{k}", orb.body(P.GRADE_SYS, P.grade_user(NAMES, c["clues"][:k]), P.GRADE_SCHEMA, 3000, reasoning="low"))
+    return [(f"{cid}_p{k}", orb.body(P.GRADE_SYS, P.grade_user(NAMES, c["clues"][:k]), P.GRADE_SCHEMA, 3000, reasoning="low"))
             for cid, c in cases.items() for k in range(1, 7)]
 
 
 def solve_clue(blind, cid, dx):
     ans = norm(BYID[dx]["name"])
-    gs = [blind.get(f"{cid}@{k}") for k in range(1, 7)]
+    gs = [blind.get(f"{cid}_p{k}") for k in range(1, 7)]
     if any(x is None for x in gs):
         return None, None
     hits = [norm(x["guess"]) == ans for x in gs]
@@ -195,6 +195,12 @@ def tiles():
         ok = [t["tile"] for t in v["tiles"] if t["fits"] and not t["giveaway"] and not t["confusable_with"].strip()]
         if len(ok) >= 4:
             good[k] = ok
+    # merge with tiles kept from earlier runs (other writer models): more diagnoses can join Groups
+    prev = load("tiles_all", {})
+    for k, v in good.items():
+        prev[k] = list(dict.fromkeys(prev.get(k, []) + v))
+    save("tiles_all", prev)
+    good = {k: v for k, v in prev.items() if len(v) >= 4}
     save("tiles", good)
     print(f"tiles: {len(good)}/{len(DX)} diagnoses with >=4 usable tiles, {sum(map(len, good.values()))} tiles")
 
@@ -244,7 +250,7 @@ def acronym(name):
 def build():
     rng = random.Random(20261130)
     cs, tl, du = load("cases", {}), load("tiles", {}), load("duels", [])
-    case_list = [c for c in cs.values() if "explain" in c]
+    case_list = [c for c in cs.values() if "explain" in c and c.get("grade", {}).get("solve_clue", 9) > 1]   # clue-1 solves are giveaways
     if len(case_list) < MIN_CASES:
         print(f"build skipped: {len(case_list)} playable cases, need {MIN_CASES}")
         return
