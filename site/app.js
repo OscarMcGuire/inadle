@@ -17,7 +17,7 @@ const store = {
 };
 
 let C, DX, ctx, L, day;   // day = index of the puzzle on screen within its mode's list
-const APP_VERSION = "2";
+const APP_VERSION = "3";
 const fmt = n => "#" + (n + 1);
 
 /* Catalogue: every puzzle is playable any time. Each mode keeps its own place. */
@@ -65,6 +65,8 @@ async function boot() {
   addEventListener("hashchange", render);
   $("#fb-open").onclick = openFeedback;
   $("#fb-cancel").onclick = () => $("#fb").close();
+  $("#fb").addEventListener("close", () => rec?.stop());
+  setupMic();
   render();
 }
 
@@ -317,6 +319,36 @@ async function share(btn, text) {
 }
 
 /* ---------------- Feedback ---------------- */
+let rec = null;
+function setupMic() {
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const btn = $("#fb-mic"), note = $("#fb-note");
+  if (!SR) return;           // unsupported: keyboard dictation still works
+  btn.hidden = false;
+  btn.onclick = () => {
+    if (rec) { rec.stop(); return; }
+    rec = new SR();
+    rec.lang = navigator.language || "en-NZ";
+    rec.interimResults = true;
+    rec.continuous = true;
+    const base = note.value ? note.value.replace(/\s*$/, " ") : "";
+    let finalText = "";
+    rec.onresult = e => {
+      let interim = "";
+      for (let i = e.resultIndex; i < e.results.length; i++) {
+        const t = e.results[i][0].transcript;
+        if (e.results[i].isFinal) finalText += t; else interim += t;
+      }
+      note.value = base + finalText + interim;
+    };
+    const end = () => { btn.classList.remove("on"); btn.setAttribute("aria-label", "Dictate"); rec = null; };
+    rec.onend = end;
+    rec.onerror = e => { end(); if (e.error === "not-allowed") $("#fb-msg").textContent = "Mic blocked. Allow it in browser settings, or use the keyboard's mic."; };
+    rec.start();
+    btn.classList.add("on"); btn.setAttribute("aria-label", "Stop dictating");
+  };
+}
+
 function openFeedback() {
   const dlg = $("#fb");
   const sel = $("#fb-about"), note = $("#fb-note"), msg = $("#fb-msg");
@@ -330,6 +362,7 @@ function openFeedback() {
     e.preventDefault();
     if (!note.value.trim()) { msg.textContent = "Write a note first."; return; }
     const it = items[+sel.value];
+    rec?.stop();
     const text = [
       "inadle feedback",
       `About: ${it.label}${it.text && !it.label.includes(it.text) ? `: "${it.text}"` : ""}`,
