@@ -696,3 +696,7 @@
 {"t": 1796072855.020791, "stage": "case-case2", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 1129, "completion_tokens": 1200, "cost": 0.001971393}
 {"t": 1796072856.92359, "stage": "case-case2", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 1106, "completion_tokens": 300, "cost": 0.000836352}
 {"t": 1796072858.2982452, "stage": "case-case2", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 1086, "completion_tokens": 346, "cost": 0.000480031}
+{"t": 1796074544.6087391, "stage": "tiles", "model": "deepseek/deepseek-v4.1-flash", "mode": "batch", "batch": "batch-1796073827-I3lJjpdmKxYX2JyzMJc8", "n": 134, "cost": 0.0517272, "prompt_tokens": 120540, "completion_tokens": 304668}
+{"t": 1796074601.370373, "stage": "tilecheck", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796074545-KbC8niWfq0nP8hyxqLct", "n": 125, "cost": 0.01359077, "prompt_tokens": 153767, "completion_tokens": 32905}
+{"t": 1796079886.273494, "stage": "duel", "model": "deepseek/deepseek-v4.1-flash", "mode": "batch", "batch": "batch-1796074602-XI7XDsTg9jlteFBa3i7B", "n": 236, "cost": 0.061202794, "prompt_tokens": 219415, "completion_tokens": 384418}
+{"t": 1796080311.3787699, "stage": "duelcheck", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796079886-ePnB2R2ifH9PuCvjCQpI", "n": 236, "cost": 0.00368585, "prompt_tokens": 55753, "completion_tokens": 4990}

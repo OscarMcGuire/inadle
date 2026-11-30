@@ -209,7 +209,7 @@ def explain():
 
 # ---------- Stage 4: criterions tiles ----------
 def tiles():
-    res = run("tiles", "tiles", [(str(d["id"]), orb.body(P.TILES_SYS, sheet(d["id"]) + "\n\nWrite the 8 tiles.", P.TILES_SCHEMA, 5000, reasoning="low")) for d in DX])
+    res = run("tiles", "tiles", [(str(d["id"]), orb.body(sheet(d["id"]) + "\n\n" + P.TILES_SYS, "Write the 8 tiles.", P.TILES_SCHEMA, 5000, reasoning="low")) for d in DX])
     g = pick_grader(MODELS["tiles"]["slug"])
     chk = orb.run_batch("tilecheck", g["slug"], [(k, orb.body(P.TILECHECK_SYS, P.tilecheck_user(BYID[int(k)]["name"], NAMES, v["tiles"]), P.TILECHECK_SCHEMA, 5000, reasoning="low"))
                                                for k, v in res.items() if v], provider=g.get("provider"))
@@ -231,6 +231,11 @@ def tiles():
 
 
 # ---------- Stage 5: duels ----------
+def tiles_then_duels():
+    """Same model, same leading fact sheet: run tiles first so duels read the sheet prefix from cache."""
+    tiles(); duels()
+
+
 def duels():
     facts_ = load("facts")
     byname = {norm(d["name"]): d["id"] for d in DX}
@@ -240,7 +245,7 @@ def duels():
             o = byname.get(norm(diff["name"]))
             if o and o != d["id"]:
                 pairs.append((d["id"], o))
-    res = run("duel", "duel", [(f"{a}-{b}", orb.body(P.DUEL_SYS, P.duel_user(sheet(a), BYID[b]["name"]), P.DUEL_SCHEMA, 5000, reasoning="low")) for a, b in pairs])
+    res = run("duel", "duel", [(f"{a}-{b}", orb.body(sheet(a) + "\n\n" + P.DUEL_SYS, P.duel_user("", BYID[b]["name"]).strip(), P.DUEL_SCHEMA, 5000, reasoning="low")) for a, b in pairs])
     g = pick_grader(MODELS["duel"]["slug"])
     items = []
     for a, b in pairs:

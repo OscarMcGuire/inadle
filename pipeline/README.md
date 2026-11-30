@@ -147,3 +147,12 @@ rate is in the tables above.
 cache_control: 75% of input cached). Live: 114 cases, 126/134 diagnoses, rebuilt from cached drafts and
 grades with no new model calls. The drafted HY4 follow-up (provider pin, output cap) stays in the code for a
 future retry and is inactive while `case2` is unset.
+
+**Tiles and duels, sheet-first (1 Dec)**: the fact sheet now leads the system message for both DeepSeek stages, so tiles (run first) and duels share one cached prefix per diagnosis. Before: tiles 0%, duels 47%.
+
+| stage | requests | input from cache |
+|---|---|---|
+| Groups tiles (DeepSeek v4.1, sheet-first) | 134 | 0% of 120,540 |
+| Duel rounds (DeepSeek v4.1, sheet-first) | 236 | 74% of 219,415 |
+    tiles: 105/134 diagnoses with >=4 usable tiles, 1109 tiles
+    duels: 236 pairs, 235 passed
