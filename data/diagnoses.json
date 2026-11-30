@@ -1,0 +1,806 @@
+[
+ {
+  "id": 22,
+  "code": "F40.00",
+  "name": "Agoraphobia",
+  "category": "Anxiety Disorders"
+ },
+ {
+  "id": 19,
+  "code": "F41.1",
+  "name": "Generalized Anxiety Disorder",
+  "category": "Anxiety Disorders"
+ },
+ {
+  "id": 20,
+  "code": "F41.0",
+  "name": "Panic Disorder",
+  "category": "Anxiety Disorders"
+ },
+ {
+  "id": 25,
+  "code": "F94.0",
+  "name": "Selective Mutism",
+  "category": "Anxiety Disorders"
+ },
+ {
+  "id": 24,
+  "code": "F93.0",
+  "name": "Separation Anxiety Disorder",
+  "category": "Anxiety Disorders"
+ },
+ {
+  "id": 21,
+  "code": "F40.10",
+  "name": "Social Anxiety Disorder",
+  "category": "Anxiety Disorders"
+ },
+ {
+  "id": 23,
+  "code": "F40.2*",
+  "name": "Specific Phobia",
+  "category": "Anxiety Disorders"
+ },
+ {
+  "id": 12,
+  "code": "F31.*",
+  "name": "Bipolar I Disorder",
+  "category": "Bipolar and Related Disorders"
+ },
+ {
+  "id": 13,
+  "code": "F31.81",
+  "name": "Bipolar II Disorder",
+  "category": "Bipolar and Related Disorders"
+ },
+ {
+  "id": 14,
+  "code": "F34.0",
+  "name": "Cyclothymic Disorder",
+  "category": "Bipolar and Related Disorders"
+ },
+ {
+  "id": 18,
+  "code": "F34.81",
+  "name": "Disruptive Mood Dysregulation Disorder",
+  "category": "Depressive Disorders"
+ },
+ {
+  "id": 15,
+  "code": "F32.* / F33.*",
+  "name": "Major Depressive Disorder",
+  "category": "Depressive Disorders"
+ },
+ {
+  "id": 16,
+  "code": "F34.1",
+  "name": "Persistent Depressive Disorder",
+  "category": "Depressive Disorders"
+ },
+ {
+  "id": 17,
+  "code": "F32.81",
+  "name": "Premenstrual Dysphoric Disorder",
+  "category": "Depressive Disorders"
+ },
+ {
+  "id": 59,
+  "code": "F91.1 / F91.2 / F91.9",
+  "name": "Conduct Disorder",
+  "category": "Disruptive, Impulse-Control, and Conduct Disorders"
+ },
+ {
+  "id": 60,
+  "code": "F63.81",
+  "name": "Intermittent Explosive Disorder",
+  "category": "Disruptive, Impulse-Control, and Conduct Disorders"
+ },
+ {
+  "id": 61,
+  "code": "F63.2",
+  "name": "Kleptomania",
+  "category": "Disruptive, Impulse-Control, and Conduct Disorders"
+ },
+ {
+  "id": 58,
+  "code": "F91.3",
+  "name": "Oppositional Defiant Disorder",
+  "category": "Disruptive, Impulse-Control, and Conduct Disorders"
+ },
+ {
+  "id": 62,
+  "code": "F63.1",
+  "name": "Pyromania",
+  "category": "Disruptive, Impulse-Control, and Conduct Disorders"
+ },
+ {
+  "id": 37,
+  "code": "F48.1",
+  "name": "Depersonalization/Derealization Disorder",
+  "category": "Dissociative Disorders"
+ },
+ {
+  "id": 36,
+  "code": "F44.0 / F44.1",
+  "name": "Dissociative Amnesia",
+  "category": "Dissociative Disorders"
+ },
+ {
+  "id": 35,
+  "code": "F44.81",
+  "name": "Dissociative Identity Disorder",
+  "category": "Dissociative Disorders"
+ },
+ {
+  "id": 93,
+  "code": "F98.1",
+  "name": "Encopresis",
+  "category": "Elimination Disorders"
+ },
+ {
+  "id": 92,
+  "code": "F98.0",
+  "name": "Enuresis",
+  "category": "Elimination Disorders"
+ },
+ {
+  "id": 42,
+  "code": "F50.01* / F50.02* / F50.00",
+  "name": "Anorexia Nervosa",
+  "category": "Feeding and Eating Disorders"
+ },
+ {
+  "id": 46,
+  "code": "F50.82",
+  "name": "Avoidant/Restrictive Food Intake Disorder",
+  "category": "Feeding and Eating Disorders"
+ },
+ {
+  "id": 44,
+  "code": "F50.81*",
+  "name": "Binge-Eating Disorder",
+  "category": "Feeding and Eating Disorders"
+ },
+ {
+  "id": 43,
+  "code": "F50.2*",
+  "name": "Bulimia Nervosa",
+  "category": "Feeding and Eating Disorders"
+ },
+ {
+  "id": 45,
+  "code": "F98.3 / F50.83",
+  "name": "Pica",
+  "category": "Feeding and Eating Disorders"
+ },
+ {
+  "id": 91,
+  "code": "F98.21 / F50.84",
+  "name": "Rumination Disorder",
+  "category": "Feeding and Eating Disorders"
+ },
+ {
+  "id": 82,
+  "code": "F64.2 / F64.0",
+  "name": "Gender Dysphoria",
+  "category": "Gender Dysphoria"
+ },
+ {
+  "id": 74,
+  "code": "F05",
+  "name": "Delirium",
+  "category": "Neurocognitive Disorders"
+ },
+ {
+  "id": 72,
+  "code": "(G30.9 + F02.*) / F03.*",
+  "name": "Major Neurocognitive Disorder Due to Alzheimer's Disease",
+  "category": "Neurocognitive Disorders"
+ },
+ {
+  "id": 120,
+  "code": "(G31.09 + F02.*) / F03.*",
+  "name": "Major Neurocognitive Disorder Due to Frontotemporal Lobar Degeneration",
+  "category": "Neurocognitive Disorders"
+ },
+ {
+  "id": 133,
+  "code": "B20 + F02.*",
+  "name": "Major Neurocognitive Disorder Due to HIV Infection",
+  "category": "Neurocognitive Disorders"
+ },
+ {
+  "id": 122,
+  "code": "G10 + F02.*",
+  "name": "Major Neurocognitive Disorder Due to Huntington's Disease",
+  "category": "Neurocognitive Disorders"
+ },
+ {
+  "id": 121,
+  "code": "(G20.C + F02.*) / F03.*",
+  "name": "Major Neurocognitive Disorder Due to Parkinson's Disease",
+  "category": "Neurocognitive Disorders"
+ },
+ {
+  "id": 134,
+  "code": "A81.9 + F02.*",
+  "name": "Major Neurocognitive Disorder Due to Prion Disease",
+  "category": "Neurocognitive Disorders"
+ },
+ {
+  "id": 123,
+  "code": "S06.2XAS + F02.*",
+  "name": "Major Neurocognitive Disorder Due to Traumatic Brain Injury",
+  "category": "Neurocognitive Disorders"
+ },
+ {
+  "id": 118,
+  "code": "(G31.83 + F02.*) / F03.*",
+  "name": "Major Neurocognitive Disorder with Lewy Bodies",
+  "category": "Neurocognitive Disorders"
+ },
+ {
+  "id": 119,
+  "code": "F01.* / F03.*",
+  "name": "Major Vascular Neurocognitive Disorder",
+  "category": "Neurocognitive Disorders"
+ },
+ {
+  "id": 73,
+  "code": "F06.70 / F06.71 / G31.84",
+  "name": "Mild Neurocognitive Disorder",
+  "category": "Neurocognitive Disorders"
+ },
+ {
+  "id": 2,
+  "code": "F90.0 / F90.1 / F90.2",
+  "name": "Attention-Deficit/Hyperactivity Disorder",
+  "category": "Neurodevelopmental Disorders"
+ },
+ {
+  "id": 1,
+  "code": "F84.0",
+  "name": "Autism Spectrum Disorder",
+  "category": "Neurodevelopmental Disorders"
+ },
+ {
+  "id": 86,
+  "code": "F80.81",
+  "name": "Childhood-Onset Fluency Disorder",
+  "category": "Neurodevelopmental Disorders"
+ },
+ {
+  "id": 85,
+  "code": "F82",
+  "name": "Developmental Coordination Disorder",
+  "category": "Neurodevelopmental Disorders"
+ },
+ {
+  "id": 6,
+  "code": "F70 / F71 / F72 / F73",
+  "name": "Intellectual Disability",
+  "category": "Neurodevelopmental Disorders"
+ },
+ {
+  "id": 4,
+  "code": "F80.2",
+  "name": "Language Disorder",
+  "category": "Neurodevelopmental Disorders"
+ },
+ {
+  "id": 79,
+  "code": "F95.1",
+  "name": "Persistent Motor or Vocal Tic Disorder",
+  "category": "Neurodevelopmental Disorders"
+ },
+ {
+  "id": 87,
+  "code": "F80.89",
+  "name": "Social (Pragmatic) Communication Disorder",
+  "category": "Neurodevelopmental Disorders"
+ },
+ {
+  "id": 83,
+  "code": "F81.2",
+  "name": "Specific Learning Disorder \u00e2\u0080\u0094 Mathematics",
+  "category": "Neurodevelopmental Disorders"
+ },
+ {
+  "id": 3,
+  "code": "F81.0",
+  "name": "Specific Learning Disorder \u00e2\u0080\u0094 Reading",
+  "category": "Neurodevelopmental Disorders"
+ },
+ {
+  "id": 84,
+  "code": "F81.81",
+  "name": "Specific Learning Disorder \u00e2\u0080\u0094 Written Expression",
+  "category": "Neurodevelopmental Disorders"
+ },
+ {
+  "id": 78,
+  "code": "F80.0",
+  "name": "Speech Sound Disorder",
+  "category": "Neurodevelopmental Disorders"
+ },
+ {
+  "id": 80,
+  "code": "F98.4",
+  "name": "Stereotypic Movement Disorder",
+  "category": "Neurodevelopmental Disorders"
+ },
+ {
+  "id": 5,
+  "code": "F95.2",
+  "name": "Tourette's Disorder",
+  "category": "Neurodevelopmental Disorders"
+ },
+ {
+  "id": 27,
+  "code": "F45.22",
+  "name": "Body Dysmorphic Disorder",
+  "category": "Obsessive-Compulsive and Related Disorders"
+ },
+ {
+  "id": 30,
+  "code": "F42.4",
+  "name": "Excoriation Disorder",
+  "category": "Obsessive-Compulsive and Related Disorders"
+ },
+ {
+  "id": 28,
+  "code": "F42.3",
+  "name": "Hoarding Disorder",
+  "category": "Obsessive-Compulsive and Related Disorders"
+ },
+ {
+  "id": 26,
+  "code": "F42.2",
+  "name": "Obsessive-Compulsive Disorder",
+  "category": "Obsessive-Compulsive and Related Disorders"
+ },
+ {
+  "id": 29,
+  "code": "F63.3",
+  "name": "Trichotillomania",
+  "category": "Obsessive-Compulsive and Related Disorders"
+ },
+ {
+  "id": 105,
+  "code": "F65.2",
+  "name": "Exhibitionistic Disorder",
+  "category": "Paraphilic Disorders"
+ },
+ {
+  "id": 109,
+  "code": "F65.0",
+  "name": "Fetishistic Disorder",
+  "category": "Paraphilic Disorders"
+ },
+ {
+  "id": 106,
+  "code": "F65.81",
+  "name": "Frotteuristic Disorder",
+  "category": "Paraphilic Disorders"
+ },
+ {
+  "id": 124,
+  "code": "F65.4",
+  "name": "Pedophilic Disorder",
+  "category": "Paraphilic Disorders"
+ },
+ {
+  "id": 107,
+  "code": "F65.51",
+  "name": "Sexual Masochism Disorder",
+  "category": "Paraphilic Disorders"
+ },
+ {
+  "id": 108,
+  "code": "F65.52",
+  "name": "Sexual Sadism Disorder",
+  "category": "Paraphilic Disorders"
+ },
+ {
+  "id": 110,
+  "code": "F65.1",
+  "name": "Transvestic Disorder",
+  "category": "Paraphilic Disorders"
+ },
+ {
+  "id": 104,
+  "code": "F65.3",
+  "name": "Voyeuristic Disorder",
+  "category": "Paraphilic Disorders"
+ },
+ {
+  "id": 64,
+  "code": "F60.2",
+  "name": "Antisocial Personality Disorder",
+  "category": "Personality Disorders"
+ },
+ {
+  "id": 70,
+  "code": "F60.6",
+  "name": "Avoidant Personality Disorder",
+  "category": "Personality Disorders"
+ },
+ {
+  "id": 63,
+  "code": "F60.3",
+  "name": "Borderline Personality Disorder",
+  "category": "Personality Disorders"
+ },
+ {
+  "id": 71,
+  "code": "F60.7",
+  "name": "Dependent Personality Disorder",
+  "category": "Personality Disorders"
+ },
+ {
+  "id": 65,
+  "code": "F60.4",
+  "name": "Histrionic Personality Disorder",
+  "category": "Personality Disorders"
+ },
+ {
+  "id": 66,
+  "code": "F60.81",
+  "name": "Narcissistic Personality Disorder",
+  "category": "Personality Disorders"
+ },
+ {
+  "id": 69,
+  "code": "F60.5",
+  "name": "Obsessive-Compulsive Personality Disorder",
+  "category": "Personality Disorders"
+ },
+ {
+  "id": 67,
+  "code": "F60.0",
+  "name": "Paranoid Personality Disorder",
+  "category": "Personality Disorders"
+ },
+ {
+  "id": 68,
+  "code": "F60.1",
+  "name": "Schizoid Personality Disorder",
+  "category": "Personality Disorders"
+ },
+ {
+  "id": 10,
+  "code": "F23",
+  "name": "Brief Psychotic Disorder",
+  "category": "Schizophrenia Spectrum and Other Psychotic Disorders"
+ },
+ {
+  "id": 81,
+  "code": "F06.1",
+  "name": "Catatonia",
+  "category": "Schizophrenia Spectrum and Other Psychotic Disorders"
+ },
+ {
+  "id": 9,
+  "code": "F22",
+  "name": "Delusional Disorder",
+  "category": "Schizophrenia Spectrum and Other Psychotic Disorders"
+ },
+ {
+  "id": 8,
+  "code": "F25.0 / F25.1",
+  "name": "Schizoaffective Disorder",
+  "category": "Schizophrenia Spectrum and Other Psychotic Disorders"
+ },
+ {
+  "id": 7,
+  "code": "F20.9",
+  "name": "Schizophrenia",
+  "category": "Schizophrenia Spectrum and Other Psychotic Disorders"
+ },
+ {
+  "id": 88,
+  "code": "F20.81",
+  "name": "Schizophreniform Disorder",
+  "category": "Schizophrenia Spectrum and Other Psychotic Disorders"
+ },
+ {
+  "id": 11,
+  "code": "F21",
+  "name": "Schizotypal Personality Disorder",
+  "category": "Schizophrenia Spectrum and Other Psychotic Disorders"
+ },
+ {
+  "id": 102,
+  "code": "F52.32",
+  "name": "Delayed Ejaculation",
+  "category": "Sexual Dysfunctions"
+ },
+ {
+  "id": 100,
+  "code": "F52.21",
+  "name": "Erectile Disorder",
+  "category": "Sexual Dysfunctions"
+ },
+ {
+  "id": 77,
+  "code": "F52.31",
+  "name": "Female Orgasmic Disorder",
+  "category": "Sexual Dysfunctions"
+ },
+ {
+  "id": 76,
+  "code": "F52.22",
+  "name": "Female Sexual Interest/Arousal Disorder",
+  "category": "Sexual Dysfunctions"
+ },
+ {
+  "id": 103,
+  "code": "F52.6",
+  "name": "Genito-Pelvic Pain/Penetration Disorder",
+  "category": "Sexual Dysfunctions"
+ },
+ {
+  "id": 75,
+  "code": "F52.0",
+  "name": "Male Hypoactive Sexual Desire Disorder",
+  "category": "Sexual Dysfunctions"
+ },
+ {
+  "id": 101,
+  "code": "F52.4",
+  "name": "Premature Ejaculation",
+  "category": "Sexual Dysfunctions"
+ },
+ {
+  "id": 99,
+  "code": "G47.31 / G47.37",
+  "name": "Central Sleep Apnea",
+  "category": "Sleep-Wake Disorders"
+ },
+ {
+  "id": 98,
+  "code": "G47.2*",
+  "name": "Circadian Rhythm Sleep-Wake Disorder",
+  "category": "Sleep-Wake Disorders"
+ },
+ {
+  "id": 48,
+  "code": "F51.11",
+  "name": "Hypersomnolence Disorder",
+  "category": "Sleep-Wake Disorders"
+ },
+ {
+  "id": 47,
+  "code": "F51.01",
+  "name": "Insomnia Disorder",
+  "category": "Sleep-Wake Disorders"
+ },
+ {
+  "id": 49,
+  "code": "G47.411 / G47.419 / G47.421 / G47.429",
+  "name": "Narcolepsy",
+  "category": "Sleep-Wake Disorders"
+ },
+ {
+  "id": 51,
+  "code": "F51.5",
+  "name": "Nightmare Disorder",
+  "category": "Sleep-Wake Disorders"
+ },
+ {
+  "id": 96,
+  "code": "F51.4",
+  "name": "Non-REM Sleep Arousal Disorder \u00e2\u0080\u0094 Sleep Terrors",
+  "category": "Sleep-Wake Disorders"
+ },
+ {
+  "id": 95,
+  "code": "F51.3",
+  "name": "Non-REM Sleep Arousal Disorder \u00e2\u0080\u0094 Sleepwalking",
+  "category": "Sleep-Wake Disorders"
+ },
+ {
+  "id": 50,
+  "code": "G47.33",
+  "name": "Obstructive Sleep Apnea Hypopnea",
+  "category": "Sleep-Wake Disorders"
+ },
+ {
+  "id": 52,
+  "code": "G47.52",
+  "name": "REM Sleep Behavior Disorder",
+  "category": "Sleep-Wake Disorders"
+ },
+ {
+  "id": 97,
+  "code": "G25.81",
+  "name": "Restless Legs Syndrome",
+  "category": "Sleep-Wake Disorders"
+ },
+ {
+  "id": 132,
+  "code": "G47.34 / G47.35 / G47.36",
+  "name": "Sleep-Related Hypoventilation",
+  "category": "Sleep-Wake Disorders"
+ },
+ {
+  "id": 41,
+  "code": "F68.10 / F68.A",
+  "name": "Factitious Disorder",
+  "category": "Somatic Symptom and Related Disorders"
+ },
+ {
+  "id": 40,
+  "code": "F44.4 / F44.5 / F44.6 / F44.7",
+  "name": "Functional Neurological Symptom Disorder",
+  "category": "Somatic Symptom and Related Disorders"
+ },
+ {
+  "id": 39,
+  "code": "F45.21",
+  "name": "Illness Anxiety Disorder",
+  "category": "Somatic Symptom and Related Disorders"
+ },
+ {
+  "id": 94,
+  "code": "F54",
+  "name": "Psychological Factors Affecting Other Medical Condition",
+  "category": "Somatic Symptom and Related Disorders"
+ },
+ {
+  "id": 38,
+  "code": "F45.1",
+  "name": "Somatic Symptom Disorder",
+  "category": "Somatic Symptom and Related Disorders"
+ },
+ {
+  "id": 53,
+  "code": "F10.10 / F10.20",
+  "name": "Alcohol Use Disorder",
+  "category": "Substance-Related and Addictive Disorders"
+ },
+ {
+  "id": 117,
+  "code": "F10.13* / F10.23* / F10.93*",
+  "name": "Alcohol Withdrawal",
+  "category": "Substance-Related and Addictive Disorders"
+ },
+ {
+  "id": 131,
+  "code": "F15.920",
+  "name": "Caffeine Intoxication",
+  "category": "Substance-Related and Addictive Disorders"
+ },
+ {
+  "id": 130,
+  "code": "F15.93",
+  "name": "Caffeine Withdrawal",
+  "category": "Substance-Related and Addictive Disorders"
+ },
+ {
+  "id": 56,
+  "code": "F12.10 / F12.20",
+  "name": "Cannabis Use Disorder",
+  "category": "Substance-Related and Addictive Disorders"
+ },
+ {
+  "id": 127,
+  "code": "F12.13 / F12.23 / F12.93",
+  "name": "Cannabis Withdrawal",
+  "category": "Substance-Related and Addictive Disorders"
+ },
+ {
+  "id": 55,
+  "code": "F14.10 / F14.20",
+  "name": "Cocaine Use Disorder",
+  "category": "Substance-Related and Addictive Disorders"
+ },
+ {
+  "id": 57,
+  "code": "F63.0",
+  "name": "Gambling Disorder",
+  "category": "Substance-Related and Addictive Disorders"
+ },
+ {
+  "id": 116,
+  "code": "F16.983",
+  "name": "Hallucinogen Persisting Perception Disorder",
+  "category": "Substance-Related and Addictive Disorders"
+ },
+ {
+  "id": 125,
+  "code": "F18.10 / F18.20",
+  "name": "Inhalant Use Disorder",
+  "category": "Substance-Related and Addictive Disorders"
+ },
+ {
+  "id": 54,
+  "code": "F11.10 / F11.20",
+  "name": "Opioid Use Disorder",
+  "category": "Substance-Related and Addictive Disorders"
+ },
+ {
+  "id": 114,
+  "code": "F11.13 / F11.23 / F11.93",
+  "name": "Opioid Withdrawal",
+  "category": "Substance-Related and Addictive Disorders"
+ },
+ {
+  "id": 126,
+  "code": "F16.10 / F16.20",
+  "name": "Other Hallucinogen Use Disorder",
+  "category": "Substance-Related and Addictive Disorders"
+ },
+ {
+  "id": 112,
+  "code": "F13.10 / F13.20",
+  "name": "Sedative, Hypnotic, or Anxiolytic Use Disorder",
+  "category": "Substance-Related and Addictive Disorders"
+ },
+ {
+  "id": 115,
+  "code": "F13.13* / F13.23* / F13.93*",
+  "name": "Sedative, Hypnotic, or Anxiolytic Withdrawal",
+  "category": "Substance-Related and Addictive Disorders"
+ },
+ {
+  "id": 111,
+  "code": "F15.10 / F15.20",
+  "name": "Stimulant Use Disorder \u00e2\u0080\u0094 Amphetamine-Type",
+  "category": "Substance-Related and Addictive Disorders"
+ },
+ {
+  "id": 128,
+  "code": "F14.13 / F14.23 / F14.93 / F15.13 / F15.23 / F15.93",
+  "name": "Stimulant Withdrawal",
+  "category": "Substance-Related and Addictive Disorders"
+ },
+ {
+  "id": 113,
+  "code": "F17.2*",
+  "name": "Tobacco Use Disorder",
+  "category": "Substance-Related and Addictive Disorders"
+ },
+ {
+  "id": 129,
+  "code": "F17.203 / F17.213 / F17.223 / F17.293",
+  "name": "Tobacco Withdrawal",
+  "category": "Substance-Related and Addictive Disorders"
+ },
+ {
+  "id": 32,
+  "code": "F43.0",
+  "name": "Acute Stress Disorder",
+  "category": "Trauma- and Stressor-Related Disorders"
+ },
+ {
+  "id": 33,
+  "code": "F43.2*",
+  "name": "Adjustment Disorder",
+  "category": "Trauma- and Stressor-Related Disorders"
+ },
+ {
+  "id": 89,
+  "code": "F94.2",
+  "name": "Disinhibited Social Engagement Disorder",
+  "category": "Trauma- and Stressor-Related Disorders"
+ },
+ {
+  "id": 31,
+  "code": "F43.10",
+  "name": "Post-Traumatic Stress Disorder",
+  "category": "Trauma- and Stressor-Related Disorders"
+ },
+ {
+  "id": 90,
+  "code": "F43.81",
+  "name": "Prolonged Grief Disorder",
+  "category": "Trauma- and Stressor-Related Disorders"
+ },
+ {
+  "id": 34,
+  "code": "F94.1",
+  "name": "Reactive Attachment Disorder",
+  "category": "Trauma- and Stressor-Related Disorders"
+ }
+]

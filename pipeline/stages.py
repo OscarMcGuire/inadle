@@ -1,0 +1,272 @@
+"""inadle content pipeline. Run stages in order: python3 stages.py facts | bakeoff | cases | explain | tiles | duels | build"""
+import json, random, sys, pathlib, re
+from concurrent.futures import ThreadPoolExecutor
+import orb
+import prompts as P
+from models import MODELS, family
+
+D = orb.ROOT / "data"
+DX = json.loads((D / "diagnoses.json").read_text())
+BYID = {d["id"]: d for d in DX}
+NAMES = "\n".join(sorted(d["name"] for d in DX))
+
+
+def load(name, default=None):
+    p = D / f"{name}.json"
+    return json.loads(p.read_text()) if p.exists() else default
+
+
+def save(name, obj):
+    (D / f"{name}.json").write_text(json.dumps(obj, indent=1, ensure_ascii=False))
+
+
+def norm(s):
+    return re.sub(r"[^a-z0-9]", "", (s or "").lower())
+
+
+def run(stage, role, items, **kw):
+    m = MODELS[role]
+    return orb.run_batch(stage, m["slug"], items, provider=m.get("provider"), sync=m.get("sync", False), **kw)
+
+
+# ---------- Stage 0 ----------
+def facts():
+    gen = run("facts", "facts", [(str(d["id"]), orb.body(P.FACT_SYS, P.fact_user(d), P.FACT_SCHEMA, 3000)) for d in DX])
+    # retry anything truncated (reasoning tokens count against max_tokens) with a bigger cap
+    miss = [d for d in DX if not gen.get(str(d["id"]))]
+    if miss:
+        gen.update(run("facts-retry", "facts", [(str(d["id"]), orb.body(P.FACT_SYS, P.fact_user(d), P.FACT_SCHEMA, 8000)) for d in miss]))
+    chk = run("factcheck", "factcheck", [(k, orb.body(P.FACT_CHECK_SYS, P.sheet_text(BYID[int(k)], v), P.FACT_CHECK_SCHEMA, 8000))
+                                        for k, v in gen.items() if v])
+    bad = {k: v["errors"] for k, v in chk.items() if v and v["errors"]}
+    print(f"fact check: {len(bad)}/{len(chk)} sheets flagged, {sum(v is None for v in chk.values())} checker outputs missing")
+    fixes = run("factfix", "facts", [(k, orb.body(P.FACT_SYS, P.fact_user(BYID[int(k)]) + "\n\nA reviewer flagged these errors in an earlier draft; avoid them:\n" +
+                                                  "\n".join(f"- {e['field']}: {e['problem']} -> {e['fix']}" for e in errs), P.FACT_SCHEMA, 3000))
+                                       for k, errs in bad.items()])
+    sheets = {k: (fixes.get(k) or v) for k, v in gen.items() if v}
+    save("facts", sheets)
+    save("factcheck", {k: chk[k] for k in chk})
+    print("sheets:", len(sheets))
+
+
+def sheet(dxid):
+    return P.sheet_text(BYID[dxid], load("facts")[str(dxid)])
+
+
+# ---------- grading helpers ----------
+def pick_grader(gen_slug, role="grader"):
+    """Cheapest grader from a different family than the generator."""
+    for g in MODELS[role + "_pool"]:
+        if family(g["slug"]) != family(gen_slug):
+            return g
+    raise RuntimeError("no cross-family grader")
+
+
+def grade_cases(stage, gen_slug, cases):
+    """cases: {cid: {dx, clues}}. Returns {cid: grade dict}."""
+    g = pick_grader(gen_slug)
+    blind = orb.run_batch(stage + "-blind", g["slug"], [(cid, orb.body(P.GRADE_SYS, P.grade_user(NAMES, c["clues"]), P.GRADE_SCHEMA, 5000))
+                                                       for cid, c in cases.items()], provider=g.get("provider"))
+    audit = orb.run_batch(stage + "-audit", g["slug"], [(cid, orb.body(P.AUDIT_SYS, P.audit_user(sheet(c["dx"]), c["clues"]), P.AUDIT_SCHEMA, 5000))
+                                                       for cid, c in cases.items()], provider=g.get("provider"))
+    out = {}
+    for cid, c in cases.items():
+        b, a = blind.get(cid), audit.get(cid)
+        if not b or not a:
+            continue
+        ans = norm(BYID[c["dx"]]["name"])
+        out[cid] = {
+            "grader": g["slug"],
+            "solved": norm(b["blind_guess_after_6"]) == ans,
+            "too_easy": norm(b["blind_guess_after_2"]) == ans,
+            "ambiguous": b["ambiguous"],
+            "guess": b["blind_guess_after_6"],
+            **{k: a[k] for k in ("accuracy", "progression", "no_giveaway", "realism", "problems")},
+        }
+    return out
+
+
+def score(gr):
+    s = gr["accuracy"] + gr["progression"] + gr["no_giveaway"] + gr["realism"]
+    return s + (4 if gr["solved"] else -8) - (2 if gr["too_easy"] else 0) - (2 if gr["ambiguous"] else 0)
+
+
+def passes(gr):
+    return gr["solved"] and not gr["ambiguous"] and min(gr["accuracy"], gr["no_giveaway"]) >= 4 and gr["progression"] >= 3
+
+
+def valid_case(c):
+    return c and isinstance(c.get("clues"), list) and len(c["clues"]) == 6 and all(isinstance(x, str) and x.strip() for x in c["clues"])
+
+
+# ---------- Bake-off ----------
+BAKE_DX = [20, 15, 74, 42, 12, 35, 59, 120, 82, 92, 46, 13]
+
+
+def bakeoff():
+    rows = []
+    def one(cand):
+        items = [(f"{d}-{v}", orb.body(P.CASE_SYS, P.case_user(sheet(d), v), P.CASE_SCHEMA, 8000)) for d in BAKE_DX for v in (0, 1)]
+        res = orb.run_batch("bake-case", cand["slug"], items, sync=cand.get("sync", False), provider=cand.get("provider"))
+        cases = {cid: {"dx": int(cid.split("-")[0]), **c} for cid, c in res.items() if valid_case(c)}
+        gr = grade_cases("bake-grade", cand["slug"], cases)
+        return cand["slug"], res, gr
+    with ThreadPoolExecutor(8) as ex:
+        results = list(ex.map(one, MODELS["candidates"]))
+    report = []
+    for slug, res, gr in results:
+        n = len(BAKE_DX) * 2
+        vals = list(gr.values())
+        report.append({
+            "model": slug, "valid": len(vals), "of": n,
+            "solved": sum(v["solved"] for v in vals), "too_easy": sum(v["too_easy"] for v in vals),
+            "ambiguous": sum(v["ambiguous"] for v in vals), "pass": sum(passes(v) for v in vals),
+            "mean_score": round(sum(score(v) for v in vals) / max(1, len(vals)), 2),
+            "accuracy": round(sum(v["accuracy"] for v in vals) / max(1, len(vals)), 2),
+            "grader": vals[0]["grader"] if vals else None,
+        })
+    save("bakeoff", {"report": report, "detail": {slug: {"cases": res, "grades": gr} for slug, res, gr in results}})
+    for r in sorted(report, key=lambda r: -r["mean_score"]):
+        print(r)
+
+
+# ---------- Stage 1-2: cases ----------
+def cases(variants=3):
+    gen = MODELS["case"]
+    items = [(f"{d['id']}-{v}", orb.body(P.CASE_SYS, P.case_user(sheet(d["id"]), v + d["id"]), P.CASE_SCHEMA, 8000))
+             for d in DX for v in range(variants)]
+    res = run("case", "case", items)
+    cs = {cid: {"dx": int(cid.split("-")[0]), **c} for cid, c in res.items() if valid_case(c)}
+    gr = grade_cases("case-grade", gen["slug"], cs)
+    best = {}
+    for cid, g in gr.items():
+        dx = cs[cid]["dx"]
+        if passes(g) and (dx not in best or score(g) > best[dx][1]):
+            best[dx] = (cid, score(g))
+    picked = {str(dx): {**cs[cid], "id": cid, "grade": gr[cid]} for dx, (cid, _) in best.items()}
+    save("cases", picked)
+    print(f"cases: {len(cs)} generated, {sum(passes(g) for g in gr.values())} passed, {len(picked)}/{len(DX)} diagnoses covered")
+
+
+# ---------- Stage 3: explanations ----------
+def explain():
+    cs = load("cases")
+    res = run("explain", "explain", [(k, orb.body(P.EXPLAIN_SYS, P.explain_user(sheet(c["dx"]), c["clues"], c.get("ruled_out", "")), P.EXPLAIN_SCHEMA, 5000))
+                                     for k, c in cs.items()])
+    for k, v in res.items():
+        if v and len(v.get("clues", [])) == 6:
+            cs[k]["explain"] = v
+    save("cases", cs)
+    print("explained:", sum("explain" in c for c in cs.values()), "/", len(cs))
+
+
+# ---------- Stage 4: criterions tiles ----------
+def tiles():
+    res = run("tiles", "tiles", [(str(d["id"]), orb.body(P.TILES_SYS, sheet(d["id"]) + "\n\nWrite the 8 tiles.", P.TILES_SCHEMA, 5000)) for d in DX])
+    g = pick_grader(MODELS["tiles"]["slug"])
+    chk = orb.run_batch("tilecheck", g["slug"], [(k, orb.body(P.TILECHECK_SYS, P.tilecheck_user(BYID[int(k)]["name"], NAMES, v["tiles"]), P.TILECHECK_SCHEMA, 5000))
+                                               for k, v in res.items() if v], provider=g.get("provider"))
+    good = {}
+    for k, v in chk.items():
+        if not v:
+            continue
+        ok = [t["tile"] for t in v["tiles"] if t["fits"] and not t["giveaway"] and not t["confusable_with"].strip()]
+        if len(ok) >= 4:
+            good[k] = ok
+    save("tiles", good)
+    print(f"tiles: {len(good)}/{len(DX)} diagnoses with >=4 usable tiles, {sum(map(len, good.values()))} tiles")
+
+
+# ---------- Stage 5: duels ----------
+def duels():
+    facts_ = load("facts")
+    byname = {norm(d["name"]): d["id"] for d in DX}
+    pairs = []
+    for d in DX:
+        for diff in facts_[str(d["id"])]["differentials"]:
+            o = byname.get(norm(diff["name"]))
+            if o and o != d["id"]:
+                pairs.append((d["id"], o))
+    res = run("duel", "duel", [(f"{a}-{b}", orb.body(P.DUEL_SYS, P.duel_user(sheet(a), BYID[b]["name"]), P.DUEL_SCHEMA, 5000)) for a, b in pairs])
+    g = pick_grader(MODELS["duel"]["slug"])
+    items = []
+    for a, b in pairs:
+        v = res.get(f"{a}-{b}")
+        if not v:
+            continue
+        opts = sorted([BYID[a]["name"], BYID[b]["name"]])
+        items.append((f"{a}-{b}", orb.body(P.DUELCHECK_SYS, f"Options: {opts[0]} or {opts[1]}\n\nVignette: {v['vignette']}", P.DUELCHECK_SCHEMA, 3000)))
+    chk = orb.run_batch("duelcheck", g["slug"], items, provider=g.get("provider"))
+    out = []
+    for a, b in pairs:
+        k = f"{a}-{b}"
+        c = chk.get(k)
+        if c and res.get(k) and norm(c["choice"]) == norm(BYID[a]["name"]) and c["clear"]:
+            out.append({"answer": a, "other": b, **res[k]})
+    save("duels", out)
+    print(f"duels: {len(pairs)} pairs, {len(out)} passed")
+
+
+if __name__ == "__main__":
+    fn = globals()[sys.argv[1]]
+    fn(*[int(a) for a in sys.argv[2:]])
+
+
+# ---------- Build: assemble site/content.json ----------
+START = "2026-11-01"   # a month of back catalogue on day one
+
+
+def acronym(name):
+    words = [w for w in re.split(r"[\s/\-]+", name) if w and w.lower() not in ("and", "of", "due", "to", "the", "or", "other")]
+    return "".join(w[0] for w in words if w[0].isalpha()).upper() if len(words) >= 3 else ""
+
+
+def build():
+    rng = random.Random(20261130)
+    cs, tl, du = load("cases", {}), load("tiles", {}), load("duels", [])
+    case_list = [c for c in cs.values() if "explain" in c]
+    rng.shuffle(case_list)
+    # avoid the same chapter two days running
+    for i in range(1, len(case_list)):
+        if BYID[case_list[i]["dx"]]["category"] == BYID[case_list[i - 1]["dx"]]["category"]:
+            for j in range(i + 1, len(case_list)):
+                if BYID[case_list[j]["dx"]]["category"] != BYID[case_list[i - 1]["dx"]]["category"]:
+                    case_list[i], case_list[j] = case_list[j], case_list[i]
+                    break
+    rng.shuffle(du)
+    tile_dx = [int(k) for k in tl]
+    days = []
+    for n, c in enumerate(case_list):
+        # groups: 4 diagnoses, at most 2 from one chapter, none the day's case answer
+        pool = [d for d in tile_dx if d != c["dx"]]
+        rng.shuffle(pool)
+        chosen, cats = [], {}
+        for d in pool:
+            cat = BYID[d]["category"]
+            if cats.get(cat, 0) < 2:
+                chosen.append(d); cats[cat] = cats.get(cat, 0) + 1
+            if len(chosen) == 4:
+                break
+        groups = [{"dx": d, "tiles": rng.sample(tl[str(d)], 4)} for d in chosen]
+        duel = [du[(n * 5 + i) % len(du)] for i in range(5)] if du else []
+        days.append({
+            "case": {"dx": c["dx"], "clues": c["clues"], "why": c["explain"]["why"], "notes": c["explain"]["clues"], "key": c["explain"]["key"]},
+            "groups": groups,
+            "duel": [{"answer": x["answer"], "other": x["other"], "vignette": x["vignette"], "disc": x["discriminator"]} for x in duel],
+        })
+    content = {"start": START,
+               "dx": [{"id": d["id"], "name": d["name"], "cat": d["category"], "alt": acronym(d["name"])} for d in DX],
+               "days": days}
+    out = orb.ROOT / "site" / "content.json"
+    out.write_text(json.dumps(content, ensure_ascii=False, separators=(",", ":")))
+    print(f"built {len(days)} days -> {out} ({out.stat().st_size // 1024} KB)")
+
+
+def v0():
+    """Playable first version: one Haiku case per diagnosis, GLM grades. Run with INADLE_PROFILE=v0."""
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(3) as ex:
+        fs = [ex.submit(cases, 1), ex.submit(tiles), ex.submit(duels)]
+        [f.result() for f in fs]
+    explain()
+    build()

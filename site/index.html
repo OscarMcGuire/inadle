@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>inadle</title>
+<meta name="description" content="A daily DSM-5 diagnosis game.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16161a" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23c2410c'/><text x='16' y='23' font-family='Georgia' font-size='20' text-anchor='middle' fill='white'>i</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="mark" href="#case">inadle</a>
+  <nav>
+    <a href="#case" data-tab="case">Case</a>
+    <a href="#groups" data-tab="groups">Groups</a>
+    <a href="#duel" data-tab="duel">Duel</a>
+  </nav>
+  <div class="day">
+    <button id="prev" aria-label="Previous day">‹</button>
+    <span id="date"></span>
+    <button id="next" aria-label="Next day">›</button>
+  </div>
+</header>
+<main id="app"></main>
+<footer>AI-written practice cases. Not clinical advice.</footer>
+<script src="app.js"></script>
+</body>
+</html>

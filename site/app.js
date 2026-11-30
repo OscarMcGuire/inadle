@@ -1,0 +1,272 @@
+"use strict";
+const $ = (s, el = document) => el.querySelector(s);
+const h = (tag, attrs = {}, ...kids) => {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "class") el.className = v;
+    else if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
+    else if (v !== false && v != null) el.setAttribute(k, v === true ? "" : v);
+  }
+  for (const k of kids.flat()) if (k != null && k !== false) el.append(k.nodeType ? k : document.createTextNode(k));
+  return el;
+};
+
+const store = {
+  get(k, d) { try { return JSON.parse(localStorage.getItem("inadle:" + k)) ?? d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem("inadle:" + k, JSON.stringify(v)); } catch {} },
+};
+
+let C, DX, today, day;
+const DAY = 864e5;
+const dayNum = d => Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.parse(C.start + "T00:00:00Z")) / DAY);
+const fmt = n => new Date(Date.parse(C.start + "T00:00:00Z") + n * DAY).toLocaleDateString(undefined, { day: "numeric", month: "short", timeZone: "UTC" });
+const pick = (arr, n) => arr[((n % arr.length) + arr.length) % arr.length];
+
+async function boot() {
+  C = await (await fetch("content.json", { cache: "no-cache" })).json();
+  DX = Object.fromEntries(C.dx.map(d => [d.id, d]));
+  today = Math.min(dayNum(new Date()), C.days.length - 1);
+  const q = new URLSearchParams(location.search).get("d");
+  day = q != null && +q >= 0 && +q <= today ? +q : today;
+  $("#prev").onclick = () => go(day - 1);
+  $("#next").onclick = () => go(day + 1);
+  addEventListener("hashchange", render);
+  render();
+}
+function go(n) { day = Math.max(0, Math.min(today, n)); render(); }
+
+function render() {
+  const tab = (location.hash || "#case").slice(1);
+  document.querySelectorAll("nav a").forEach(a => a.classList.toggle("on", a.dataset.tab === tab));
+  $("#date").textContent = day === today ? "Today" : fmt(day);
+  $("#prev").disabled = day <= 0;
+  $("#next").disabled = day >= today;
+  const app = $("#app");
+  app.replaceChildren();
+  const D = C.days[day];
+  ({ case: renderCase, groups: renderGroups, duel: renderDuel }[tab] || renderCase)(app, D);
+  window.scrollTo(0, 0);
+}
+
+/* ---------------- Case ---------------- */
+function renderCase(app, D) {
+  const c = D.case, ans = DX[c.dx];
+  const key = "case:" + day;
+  const s = store.get(key, { tries: [], done: false, won: false });
+  const shown = s.done ? 6 : Math.min(6, s.tries.length + 1);
+
+  if (!s.tries.length) app.append(h("p", { class: "lede" }, "Name the diagnosis. Each wrong guess reveals another clue, up to six."));
+  const list = h("ol", { class: "clues" });
+  c.clues.forEach((txt, i) => {
+    if (i < shown) list.append(h("li", { class: "clue" + (i === shown - 1 && !s.done ? " new" : "") }, h("span", { class: "n" }, i + 1), h("span", {}, txt),
+      s.done && c.notes ? h("span", { class: "why" }, c.notes[i]) : null));
+  });
+  app.append(list);
+
+  if (s.tries.length) {
+    app.append(h("ul", { class: "tries" }, s.tries.filter(t => t !== c.dx).map(t => {
+      const near = DX[t].cat === ans.cat;
+      return h("li", { class: near ? "near" : "" }, h("span", {}, DX[t].name), h("span", {}, near ? "right chapter" : ""));
+    })));
+  }
+
+  if (!s.done) {
+    app.insertBefore(guessBox(s.tries, id => {
+      s.tries.push(id);
+      if (id === c.dx) { s.done = true; s.won = true; }
+      else if (s.tries.length >= 6) s.done = true;
+      store.set(key, s);
+      if (s.done) record("case", s.won, s.tries.length);
+      render();
+      setTimeout(() => $("#guess")?.focus(), 0);
+    }), app.querySelector(".tries"));
+    return;
+  }
+
+  const res = h("section", { class: "result" + (s.won ? " win" : "") },
+    h("h2", {}, ans.name),
+    h("div", { class: "sub" }, s.won ? `Got it in ${s.tries.length} of 6` : "Out of guesses", " · ", ans.cat),
+    h("p", {}, c.why),
+    c.key ? h("p", { class: "key" }, c.key) : null,
+    h("div", { class: "row" },
+      h("button", { class: "btn primary", onclick: e => share(e.target, caseShare(c, s)) }, "Copy result"),
+      h("a", { class: "btn", href: "#groups" }, "Groups →")),
+    statsLine("case"));
+  app.prepend(res);
+  app.querySelector(".tries")?.remove();
+}
+
+function caseShare(c, s) {
+  const squares = s.tries.map(t => t === c.dx ? "🟩" : DX[t].cat === DX[c.dx].cat ? "🟨" : "⬜").join("");
+  return `inadle ${fmt(day)} · case ${s.won ? s.tries.length : "X"}/6\n${squares}`;
+}
+
+function guessBox(used, onPick) {
+  const wrap = h("div", { class: "guess" });
+  const input = h("input", { id: "guess", placeholder: "Your diagnosis…", autocomplete: "off", autocapitalize: "off", spellcheck: "false", "aria-label": "Guess a diagnosis" });
+  const menu = h("ul", { role: "listbox" });
+  let opts = [], on = 0;
+  const all = C.dx.filter(d => !used.includes(d.id)).sort((a, b) => a.name.localeCompare(b.name));
+  const draw = () => {
+    menu.replaceChildren(...opts.map((d, i) => h("li", { class: i === on ? "on" : "", onmousedown: e => { e.preventDefault(); onPick(d.id); } }, d.name, h("small", {}, d.cat))));
+    menu.hidden = !opts.length;
+  };
+  input.addEventListener("input", () => {
+    const words = input.value.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+    opts = words.length ? all.filter(d => { const n = (d.name + " " + (d.alt || "")).toLowerCase(); return words.every(w => n.includes(w)); }).slice(0, 8) : [];
+    on = 0; draw();
+  });
+  input.addEventListener("keydown", e => {
+    if (e.key === "ArrowDown") { on = Math.min(on + 1, opts.length - 1); draw(); e.preventDefault(); }
+    else if (e.key === "ArrowUp") { on = Math.max(on - 1, 0); draw(); e.preventDefault(); }
+    else if (e.key === "Enter" && opts[on]) onPick(opts[on].id);
+    else if (e.key === "Escape") { opts = []; draw(); }
+  });
+  input.addEventListener("blur", () => setTimeout(() => { opts = []; draw(); }, 100));
+  menu.hidden = true;
+  wrap.append(input, menu);
+  return wrap;
+}
+
+/* ---------------- Groups ---------------- */
+function renderGroups(app, D) {
+  const g = D.groups;
+  const key = "groups:" + day;
+  const s = store.get(key, { found: [], miss: 0, sel: [], log: [] });
+  const done = s.found.length === 4 || s.miss >= 4;
+  const order = seededShuffle(g.flatMap((grp, gi) => grp.tiles.map(t => ({ t, gi }))), day * 7 + 1);
+  const colours = ["--g0", "--g1", "--g2", "--g3"];
+
+  app.append(h("p", { class: "lede" }, "Sort the 16 features into 4 diagnoses."));
+  const solved = h("div", { class: "solved" });
+  const showGroups = done ? [...s.found, ...[0, 1, 2, 3].filter(i => !s.found.includes(i))] : s.found;
+  showGroups.forEach(gi => solved.append(h("div", { class: "band", style: `background: var(${colours[gi]})` },
+    h("b", {}, DX[g[gi].dx].name), h("span", {}, g[gi].tiles.join(" · ")))));
+  app.append(solved);
+
+  if (!done) {
+    const grid = h("div", { class: "grid" });
+    const toast = h("div", { class: "toast" });
+    const submit = h("button", { class: "btn primary", disabled: s.sel.length !== 4 }, "Submit");
+    order.filter(o => !s.found.includes(o.gi)).forEach(o => {
+      const btn = h("button", { class: "tile" + (s.sel.includes(o.t) ? " sel" : "") }, o.t);
+      btn.onclick = () => {
+        const i = s.sel.indexOf(o.t);
+        if (i >= 0) s.sel.splice(i, 1); else if (s.sel.length < 4) s.sel.push(o.t);
+        btn.classList.toggle("sel", s.sel.includes(o.t));
+        submit.disabled = s.sel.length !== 4;
+        store.set(key, s);
+      };
+      grid.append(btn);
+    });
+    submit.onclick = () => {
+      const counts = [0, 0, 0, 0];
+      s.sel.forEach(t => counts[order.find(o => o.t === t).gi]++);
+      const best = counts.indexOf(Math.max(...counts));
+      s.log.push(s.sel.map(t => order.find(o => o.t === t).gi));
+      if (counts[best] === 4) { s.found.push(best); s.sel = []; }
+      else {
+        s.miss++;
+        toast.textContent = counts[best] === 3 ? "One away" : "Not a group";
+        grid.classList.add("shake"); setTimeout(() => grid.classList.remove("shake"), 400);
+      }
+      store.set(key, s);
+      if (s.found.length === 4 || s.miss >= 4) { record("groups", s.found.length === 4); render(); }
+      else if (counts[best] === 4) render();
+      else drawLives();
+    };
+    const lives = h("div", { class: "lives" });
+    const drawLives = () => lives.replaceChildren("Mistakes left", ...[0, 1, 2, 3].map(i => h("i", { class: i < 4 - s.miss ? "" : "gone" })));
+    drawLives();
+    app.append(grid, h("div", { class: "bar" }, lives,
+      h("div", { class: "row", style: "margin:0" },
+        h("button", { class: "btn", onclick: () => { s.sel = []; store.set(key, s); render(); } }, "Clear"), submit)), toast);
+  } else {
+    const won = s.found.length === 4;
+    const em = ["🟨", "🟦", "🟩", "🟪"];
+    app.append(h("section", { class: "result" + (won ? " win" : "") },
+      h("h2", {}, won ? "Solved" : "Out of mistakes"),
+      h("div", { class: "sub" }, won ? `${s.miss} mistake${s.miss === 1 ? "" : "s"}` : `${s.found.length} of 4 found`),
+      h("div", { class: "row" },
+        h("button", { class: "btn primary", onclick: e => share(e.target, `inadle ${fmt(day)} · groups\n` + s.log.map(r => r.map(i => em[i]).join("")).join("\n")) }, "Copy result"),
+        h("a", { class: "btn", href: "#duel" }, "Duel →")),
+      statsLine("groups")));
+  }
+}
+
+function seededShuffle(arr, seed) {
+  const a = arr.slice();
+  let x = seed * 9301 + 49297;
+  for (let i = a.length - 1; i > 0; i--) { x = (x * 9301 + 49297) % 233280; const j = Math.floor(x / 233280 * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+}
+
+/* ---------------- Duel ---------------- */
+function renderDuel(app, D) {
+  const rounds = D.duel;
+  const key = "duel:" + day;
+  const s = store.get(key, { picks: [], cur: 0 });
+  const done = s.cur >= rounds.length;
+  const r = Math.min(s.cur, rounds.length - 1);
+  const answered = s.picks.length > r;
+
+  app.append(h("div", { class: "progress" }, rounds.map((rd, i) =>
+    h("i", { class: i < s.picks.length ? (s.picks[i] === rd.answer ? "ok" : "no") : i === r ? "cur" : "" }))));
+
+  if (done) {
+    const score = s.picks.filter((p, i) => p === rounds[i].answer).length;
+    app.append(h("section", { class: "result" + (score >= 4 ? " win" : "") },
+      h("h2", {}, `${score} of ${rounds.length}`),
+      h("div", { class: "sub" }, "Differential duel"),
+      ...rounds.map((rd, i) => h("p", {}, h("b", {}, (s.picks[i] === rd.answer ? "✓ " : "✗ ") + DX[rd.answer].name), " over ", DX[rd.other].name, ". ", h("span", { style: "color:var(--muted)" }, rd.disc))),
+      h("div", { class: "row" },
+        h("button", { class: "btn primary", onclick: e => share(e.target, `inadle ${fmt(day)} · duel ${score}/${rounds.length}\n` + s.picks.map((p, i) => p === rounds[i].answer ? "🟩" : "🟥").join("")) }, "Copy result")),
+      statsLine("duel")));
+    return;
+  }
+
+  const rd = rounds[r];
+  const opts = seededShuffle([rd.answer, rd.other], day * 31 + r);
+  app.append(h("p", { class: "lede" }, "Which diagnosis fits better?"), h("div", { class: "vignette" }, rd.vignette));
+  app.append(h("div", { class: "choices" }, opts.map(id => {
+    let cls = "choice";
+    if (answered) cls += id === rd.answer ? " right" : s.picks[r] === id ? " wrong" : "";
+    return h("button", { class: cls, disabled: answered, onclick: () => {
+      s.picks[r] = id; store.set(key, s);
+      if (s.picks.length >= rounds.length) record("duel", s.picks.filter((p, i) => p === rounds[i].answer).length >= 4);
+      render();
+    } }, DX[id].name);
+  })));
+  if (answered) {
+    app.append(h("p", { class: "settle" }, h("b", {}, s.picks[r] === rd.answer ? "Right. " : "Not quite. "), rd.disc));
+    app.append(h("div", { class: "row" }, h("button", { class: "btn primary", onclick: () => { s.cur = r + 1; store.set(key, s); render(); } },
+      r + 1 < rounds.length ? "Next" : "See score")));
+  }
+}
+
+/* ---------------- shared ---------------- */
+function record(mode, won, n) {
+  const st = store.get("stats:" + mode, { played: 0, won: 0, streak: 0, best: 0, last: null, days: {} });
+  if (st.days[day]) return;
+  st.days[day] = won ? (n || 1) : 0;
+  st.played++; if (won) st.won++;
+  if (day === today) {
+    st.streak = won && st.last === today - 1 ? st.streak + 1 : won ? 1 : 0;
+    st.last = won ? today : st.last;
+    st.best = Math.max(st.best, st.streak);
+  }
+  store.set("stats:" + mode, st);
+}
+function statsLine(mode) {
+  const st = store.get("stats:" + mode, null);
+  if (!st || !st.played) return null;
+  return h("div", { class: "stats" }, `Played ${st.played} · won ${Math.round(100 * st.won / st.played)}% · streak ${st.streak}`);
+}
+async function share(btn, text) {
+  try {
+    if (navigator.share && matchMedia("(pointer: coarse)").matches) await navigator.share({ text });
+    else { await navigator.clipboard.writeText(text); btn.textContent = "Copied"; setTimeout(() => btn.textContent = "Copy result", 1500); }
+  } catch {}
+}
+
+boot();
