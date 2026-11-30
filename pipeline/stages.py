@@ -162,13 +162,24 @@ def bakeoff(round2=0):
 
 
 # ---------- Stage 1-2: cases ----------
+def case_drafts(role, variants, offset=0):
+    w = MODELS[role]
+    def mk(d, v):
+        b = orb.body(P.CASE_SYS, P.case_task(v + d["id"]), P.CASE_SCHEMA, 4000 if w.get("reasoning_off") else 8000, prefix=sheet(d["id"]))
+        if w.get("reasoning_off"):
+            b["reasoning"] = {"enabled": False}   # HY4 ignores effort caps; only "off" yields output
+        return b
+    items = [(f"{d['id']}-{v + offset}", mk(d, v)) for d in DX for v in range(variants)]
+    res = run("case" if role == "case" else "case-" + role, role, items)
+    cs = {cid: {"dx": int(cid.split("-")[0]), "writer": w["slug"], **c} for cid, c in res.items() if valid_case(c)}
+    return cs, grade_cases("case-grade" if role == "case" else "case-grade-" + role, w["slug"], cs)
+
+
 def cases(variants=3):
-    gen = MODELS["case"]
-    items = [(f"{d['id']}-{v}", orb.body(P.CASE_SYS, P.case_task(v + d["id"]), P.CASE_SCHEMA, 8000, prefix=sheet(d["id"])))
-             for d in DX for v in range(variants)]
-    res = run("case", "case", items)
-    cs = {cid: {"dx": int(cid.split("-")[0]), **c} for cid, c in res.items() if valid_case(c)}
-    gr = grade_cases("case-grade", gen["slug"], cs)
+    cs, gr = case_drafts("case", variants)
+    if MODELS.get("case2"):
+        cs2, gr2 = case_drafts("case2", 1, offset=10)   # ids dx-10: never collide with Haiku's dx-0..2
+        cs.update(cs2); gr.update(gr2)
     best = {}
     for cid, g in gr.items():
         dx = cs[cid]["dx"]
@@ -180,6 +191,7 @@ def cases(variants=3):
     save("cases", picked)
     import collections
     print("solve clue of picked cases:", sorted(collections.Counter(c["grade"]["solve_clue"] for c in picked.values()).items()))
+    print("picked by writer:", dict(collections.Counter(c["writer"] for c in picked.values())))
     print(f"cases: {len(cs)} generated, {sum(passes(g) for g in gr.values())} passed, {len(picked)}/{len(DX)} diagnoses covered")
 
 
@@ -292,7 +304,7 @@ def build():
         groups = [{"dx": d, "tiles": rng.sample(tl[str(d)], 4)} for d in chosen] if len(chosen) == 4 else []
         duel = [du[(n * 5 + i) % len(du)] for i in range(5)] if du else []
         days.append({
-            "case": {"id": c["id"], "model": MODELS["case"]["slug"] if MODELS.get("case") else "", "dx": c["dx"], "clues": c["clues"], "why": c["explain"]["why"], "notes": c["explain"]["clues"], "key": c["explain"]["key"]},
+            "case": {"id": c["id"], "model": c.get("writer", MODELS["case"]["slug"]), "dx": c["dx"], "clues": c["clues"], "why": c["explain"]["why"], "notes": c["explain"]["clues"], "key": c["explain"]["key"]},
             "groups": groups,
             "duel": [{"id": f"{x['answer']}-{x['other']}", "answer": x["answer"], "other": x["other"], "vignette": x["vignette"], "disc": x["discriminator"]} for x in duel],
         })
