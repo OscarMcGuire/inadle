@@ -24,7 +24,8 @@ const fmt = n => new Date(Date.parse(C.start + "T00:00:00Z") + n * DAY).toLocale
 const pick = (arr, n) => arr[((n % arr.length) + arr.length) % arr.length];
 
 async function boot() {
-  C = await (await fetch("content.json", { cache: "no-cache" })).json();
+  try { C = await (await fetch("content.json", { cache: "no-cache" })).json(); }
+  catch { $("#app").append(h("p", { class: "empty" }, "The first puzzles are still being written. Check back soon.")); return; }
   DX = Object.fromEntries(C.dx.map(d => [d.id, d]));
   today = Math.min(dayNum(new Date()), C.days.length - 1);
   const q = new URLSearchParams(location.search).get("d");
