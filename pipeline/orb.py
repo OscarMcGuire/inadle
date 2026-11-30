@@ -110,7 +110,7 @@ def run_batch(stage, model, items, sync=False, poll=20, provider=None):
             cid, b, p = t
             for attempt in range(3):
                 try:
-                    r = _req("POST", "/chat/completions", {"model": model, **b, "usage": {"include": True}})
+                    r = _req("POST", "/chat/completions", {"model": model, **b, **({"provider": {"only": provider}} if provider else {}), "usage": {"include": True}})
                     u = r.get("usage", {})
                     _log(stage, model, "sync", {k: u.get(k) for k in ("prompt_tokens", "completion_tokens", "cost")})
                     store(cid, p, r["choices"][0]["message"]["content"] or "", u)
@@ -118,8 +118,10 @@ def run_batch(stage, model, items, sync=False, poll=20, provider=None):
                 except Exception as e:
                     print("  retry", cid, e, file=sys.stderr)
                     time.sleep(3)
+        if todo:
+            one(todo[0])   # warm the provider's prefix cache before fanning out
         with ThreadPoolExecutor(8) as ex:
-            list(ex.map(one, todo))
+            list(ex.map(one, todo[1:]))
         return out
 
     # Resume a batch already submitted for exactly this set of requests.

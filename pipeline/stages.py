@@ -165,7 +165,7 @@ def bakeoff(round2=0):
 def case_drafts(role, variants, offset=0):
     w = MODELS[role]
     def mk(d, v):
-        b = orb.body(P.CASE_SYS, P.case_task(v + d["id"]), P.CASE_SCHEMA, 4000 if w.get("reasoning_off") else 8000, prefix=sheet(d["id"]))
+        b = orb.body(P.CASE_SYS, P.case_task(v + d["id"]), P.CASE_SCHEMA, w.get("max_tokens", 8000), prefix=sheet(d["id"]))
         if w.get("reasoning_off"):
             b["reasoning"] = {"enabled": False}   # HY4 ignores effort caps; only "off" yields output
         return b

@@ -142,3 +142,8 @@ cache_control. A follow-up (pin to Tencent, which costs half as much as Together
 because valid answers are 280-470 tokens and runaways burned most of HY4's spend, warm the cache before fanning
 out) is drafted but uncommitted and untested. HY4 contributes 21 of 122 live cases; every other stage's cache
 rate is in the tables above.
+
+**HY4 dropped (1 Dec, Oscar's call)**: case writing is Haiku-only again (3 drafts per diagnosis, batch,
+cache_control: 75% of input cached). Live: 114 cases, 126/134 diagnoses, rebuilt from cached drafts and
+grades with no new model calls. The drafted HY4 follow-up (provider pin, output cap) stays in the code for a
+future retry and is inactive while `case2` is unset.
