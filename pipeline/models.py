@@ -22,7 +22,8 @@ def family(slug):
 MODELS = {
     "candidates": [DS41, DS40, GLM, HAIKU, MIMO, HY4],
     "facts": HAIKU,
-    "factcheck": DS41,
+    "factcheck": GLM,
+    "factjudge": DS40,  # third family breaks ties on GLM's flags   # DS4.1 ran out of tokens on 80/134 checks even at low effort
     # cheapest first; pick_grader takes the first one from another family
     "grader_pool": [GLM, DS41, HAIKU],
     "case": HAIKU,    # bake-off winner 30 Nov 2026: fewest too-easy cases, joint-top pass rate (data/bakeoff.json)

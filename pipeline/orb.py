@@ -25,11 +25,18 @@ def _req(method, path, body=None):
     r = urllib.request.Request(
         "https://openrouter.ai/api/v1" + path, data=data, method=method,
         headers={"Authorization": f"Bearer {_key()}", "Content-Type": "application/json"})
-    try:
-        with urllib.request.urlopen(r, timeout=300, context=_CTX) as resp:
-            return json.loads(resp.read())
-    except urllib.error.HTTPError as e:
-        raise RuntimeError(f"{method} {path} -> {e.code}: {e.read()[:800]!r}")
+    for attempt in range(12):   # ride out network blips / sleep (about 20 min total)
+        try:
+            with urllib.request.urlopen(r, timeout=120, context=_CTX) as resp:
+                return json.loads(resp.read())
+        except urllib.error.HTTPError as e:
+            raise RuntimeError(f"{method} {path} -> {e.code}: {e.read()[:800]!r}")
+        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as e:
+            if method == "POST" and path == "/batches":
+                raise   # never risk submitting the same batch twice
+            print(f"  network error ({e}); retry {attempt + 1}", file=sys.stderr, flush=True)
+            time.sleep(min(10 * 2 ** attempt, 180))
+    raise RuntimeError(f"{method} {path}: network unavailable")
 
 
 def _h(model, body):

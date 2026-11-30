@@ -54,3 +54,10 @@ at once, solvers "guessed" the answer at clue 1 using later clues.
 
 **Gotchas:** reasoning tokens count against `max_tokens`, and an empty or truncated output must
 count as missing, not as "no problems found".
+
+**Fact-sheet re-check (30 Nov, later):** GLM checked all 134 sheets (none missing) and flagged 58
+possible errors on 44. GLM's flags include confident mistakes (e.g. adding an age-18 rule to
+exhibitionistic disorder), and Haiku will apply a wrong flag if told to. So a third family
+(DeepSeek v4-0731) votes on each flag; 42/58 were confirmed and only those went to Haiku, which is
+also told to reject flags it isn't sure of. 50 sheets changed; all 49 live cases built on them
+still pass a re-audit against the corrected sheets.

@@ -1,0 +1,613 @@
+{
+ "flagged": {
+  "22": [
+   {
+    "field": "Exclusions",
+    "problem": "Lists 'panic disorder without agoraphobic fears' as an exclusion, implying panic disorder generally rules out agoraphobia. DSM-5-TR instead excludes fears that occur only during panic attacks; agoraphobia can be diagnosed comorbidly with panic disorder.",
+    "fix": "Replace with: fears are not better explained by panic disorder when the agoraphobic fear occurs only during panic attacks (comorbid diagnosis is permitted)."
+   }
+  ],
+  "24": [
+   {
+    "field": "Core criteria > Onset before age 18",
+    "problem": "DSM-5-TR does not require onset before age 18 for separation anxiety disorder; this age-of-onset rule was removed in DSM-5, and the disorder can be diagnosed de novo in adulthood. It is also not classified as a childhood-onset-only disorder.",
+    "fix": "Delete the onset-before-age-18 criterion; note that the disorder may develop at any age, though it commonly begins in childhood."
+   }
+  ],
+  "12": [
+   {
+    "field": "Differentials — Substance or medication-induced bipolar disorder",
+    "problem": "The sheet states a substance cause is suggested when mania 'resolves within about a month of stopping it.' DSM-5-TR has no one-month resolution rule; the exclusion criterion requires only that the disturbance is attributable to the substance (i.e., started during/soon after intoxication or withdrawal or after medication use, and is better explained by the substance).",
+    "fix": "Delete the 'resolves within about a month' threshold; state that mania beginning during or soon after intoxication/withdrawal or after medication exposure, when better explained by the substance, suggests a substance/medication-induced condition."
+   },
+   {
+    "field": "Core criteria — Three or more manic symptoms",
+    "problem": "The symptom list merges two separate DSM-5-TR Criterion B items into one: 'goal-directed agitation.' The manual lists 'increase in goal-directed activity (either socially, at work or school, or sexually) or psychomotor agitation' as a single item, but the sheet's phrasing obscures that it can be met by goal-directed activity alone or agitation alone.",
+    "fix": "Rewrite as 'increase in goal-directed activity (social, work/school, or sexual) or psychomotor agitation.'"
+   }
+  ],
+  "16": [
+   {
+    "field": "Core criteria - No full major depressive episode",
+    "problem": "Persistent depressive disorder does NOT require the absence of a major depressive episode; a full MDE can occur during the two-year period (e.g., persistent major depressive episode). Only a full MDE is not required for diagnosis.",
+    "fix": "Rename this criterion to 'Major depressive episode permitted but not required' and state that criteria for MDD may be met currently or previously without invalidating the PDD diagnosis."
+   }
+  ],
+  "59": [
+   {
+    "field": "Differentials - Oppositional defiant disorder",
+    "problem": "The sheet states that if conduct disorder criteria are met, CD takes precedence over ODD. DSM-5-TR allows both diagnoses to be made concurrently when criteria for both are met; neither takes precedence.",
+    "fix": "State that ODD and CD can be diagnosed together when full criteria for each are met, rather than claiming CD supersedes ODD."
+   }
+  ],
+  "58": [
+   {
+    "field": "Exclusions: 'Criteria are not met if the pattern meets criteria for conduct disorder or, in adults, antisocial personality disorder'",
+    "problem": "Conduct disorder and antisocial personality disorder are not exclusions for ODD; DSM-5-TR does not bar an ODD diagnosis when conduct disorder criteria are met. The only diagnostic-override exclusion is disruptive mood dysregulation disorder.",
+    "fix": "Replace with: rule out disruptive mood dysregulation disorder (i.e., ODD criteria are not met if DMDD criteria are met), and note that symptoms must not occur exclusively during a psychotic, substance use, depressive, or bipolar episode."
+   }
+  ],
+  "36": [
+   {
+    "field": "Core criteria - Not better explained by other disorders",
+    "problem": "Lists dissociative fugue among the disorders that must be excluded; in DSM-5-TR criterion B, dissociative fugue is not an exclusion because it is a specifier of dissociative amnesia itself.",
+    "fix": "Criterion B exclusions should include dissociative identity disorder, PTSD, acute stress disorder, somatic symptom disorder, and neurocognitive disorders - not dissociative fugue."
+   }
+  ],
+  "120": [
+   {
+    "field": "Core criteria — Frontal, language, or behavioral predominance",
+    "problem": "Omits the DSM-5-TR criterion C structure: the diagnosis requires either (a) at least three of the five behavioral-variant features (disinhibition, apathy, loss of empathy, perseverative/compulsive behavior, hyperorality/dietary changes) or (b) a language variant with prominent decline in language ability or speech production (aphasia/apraxia of speech). A single frontal, behavioral, or language domain is insufficient.",
+    "fix": "State that the presentation must meet either the behavioral-variant pattern (three or more of the five behavioral features) or the language-variant pattern (prominent decline in language or speech production/apraxia of speech)."
+   }
+  ],
+  "118": [
+   {
+    "field": "Core criteria",
+    "problem": "'Insidious onset and gradual course' is listed as a core criterion for major neurocognitive disorder with Lewy bodies, but in DSM-5-TR it is a feature of major neurocognitive disorder due to Alzheimer disease, not an etiologic feature of DLB.",
+    "fix": "Remove the insidious onset/gradual course line from DLB core criteria; DLB classification rests on the four core features (fluctuating cognition, recurrent visual hallucinations, RBD, spontaneous parkinsonism) and indicative biomarkers."
+   }
+  ],
+  "119": [
+   {
+    "field": "Summary: coding",
+    "problem": "Sheet says unspecified subtype is coded as F03.92.",
+    "fix": "Unspecified neurocognitive disorder is F03.90 without behavioral disturbance and F03.91 with behavioral disturbance; F03.92 is not a valid code."
+   }
+  ],
+  "1": [
+   {
+    "field": "Differentials → Reactive attachment disorder",
+    "problem": "States that children with RAD 'are usually able to seek comfort from caregivers,' which is reversed; DSM-5-TR defines reactive attachment disorder by absent or minimal seeking of comfort when distressed.",
+    "fix": "Change to: children with RAD characteristically do NOT seek comfort, care, or nurturance from caregivers when distressed."
+   }
+  ],
+  "85": [
+   {
+    "field": "Thresholds",
+    "problem": "The reference sheet states symptoms must be present for at least 6 months; DSM-5-TR criteria for Developmental Coordination Disorder contain no 6-month duration requirement (Criterion D only specifies onset in the early developmental period).",
+    "fix": "Delete the 'at least 6 months' duration requirement; keep onset in the early developmental period and note that the diagnosis is typically not made before age 5 because of variable motor skill acquisition."
+   }
+  ],
+  "79": [
+   {
+    "field": "Core criteria - Clinically significant distress or impairment",
+    "problem": "DSM-5-TR criteria for persistent motor or vocal tic disorder do not include a distress/impairment criterion; this requirement was removed from tic disorder criteria in DSM-5 and remains absent in DSM-5-TR.",
+    "fix": "Remove the distress/impairment criterion; diagnosis is based on tics (motor or vocal but not both), duration >1 year without a tic-free period >3 months, onset before age 18, exclusion of substance/medical causes, and Tourette criteria never having been met."
+   }
+  ],
+  "83": [
+   {
+    "field": "Thresholds",
+    "problem": "The sheet specifies a numeric cutoff, 'roughly 1.5 or more standard deviations below the mean,' as the operationalization of substantially below-average achievement.",
+    "fix": "Remove the 1.5 SD cutoff; DSM-5-TR requires skills to be 'substantially below' age expectations on individually administered standardized achievement measures, without endorsing any specific standard-deviation threshold."
+   }
+  ],
+  "3": [
+   {
+    "field": "Thresholds: 1.5 standard deviations",
+    "problem": "DSM-5-TR does not operationalize 'substantially below' with a specific numerical cutoff; the text explicitly declines to specify standardized-deviation thresholds, leaving the determination to clinical judgment.",
+    "fix": "Remove the 'roughly 1.5 SD or more below the age mean' figure and state only that reading skills are substantially below age expectations on individually administered, culturally and linguistically appropriate standardized measures."
+   }
+  ],
+  "78": [
+   {
+    "field": "Exclusions",
+    "problem": "The sheet lists intellectual disability or global developmental delay as an exclusion. DSM-5-TR does not exclude Speech Sound Disorder on this basis; the diagnosis can be made in intellectual developmental disorder, and DSM text notes speech sound skills are typically impaired only relative to the child's overall level, with possible comorbidity rather than exclusion.",
+    "fix": "Remove intellectual disability/global developmental delay from the exclusions; note that the disorder can be diagnosed alongside intellectual developmental disorder if sound-production errors exceed those expected for the child's mental age."
+   },
+   {
+    "field": "Core criteria (Not due to limited language exposure)",
+    "problem": "Limited language exposure, dialect, or bilingualism is not a formal DSM-5-TR criterion for this disorder; the only formal exclusionary criterion (D) is that the difficulty is not due to a congenital or acquired condition (e.g., cerebral palsy, cleft palate, deafness/hearing loss, traumatic brain injury, or another medical/neurological condition). Dialect variation and limited exposure are addressed in the DSM text, not as a criterion.",
+    "fix": "Restructure so the single formal criterion reads 'not due to a congenital or acquired condition (e.g., cerebral palsy, cleft palate, deafness, hearing loss, traumatic brain injury, or other neurological/medical condition),' and move limited language exposure and dialect/accent variation into the differentials/descriptive text section."
+   }
+  ],
+  "26": [
+   {
+    "field": "Differentials: Psychotic disorder",
+    "problem": "States OCD thoughts are always recognized as unwanted/ego-dystonic, implying insight is required to diagnose OCD. DSM-5-TR includes a specifier 'with absent insight/delusional beliefs,' so OCD obsessions can be held with delusional conviction.",
+    "fix": "Note that insight is a specifier (good/fair, poor, absent/delusional); OCD can be diagnosed even when beliefs have delusional conviction, so distinction from psychosis rests on the overall symptom content and course, not insight alone."
+   }
+  ],
+  "29": [
+   {
+    "field": "Core criteria",
+    "problem": "The DSM-5-TR criterion requiring repeated attempts to decrease or stop the hair pulling is missing from the criteria list.",
+    "fix": "Add: 'Repeated attempts to decrease or stop the hair pulling.'"
+   }
+  ],
+  "105": [
+   {
+    "field": "Clinically significant impairment or distress (listed as a separate core criterion)",
+    "problem": "The sheet lists clinically significant distress or impairment as an additional required criterion on top of 'acted on urges or distress.' Under DSM-5-TR, distress/impairment is only one alternative of Criterion B: it is required only if the urges have not been acted on. A person who has acted on the urges with a nonconsenting person meets Criterion B without any distress or impairment, so requiring both is a factual error.",
+    "fix": "Remove the standalone impairment/distress criterion or rewrite it to state that distress or impairment is required only when the urges have not been acted on; satisfaction of either alternative (acting on the urges with a nonconsenting person, or clinically significant distress/impairment) suffices."
+   }
+  ],
+  "109": [
+   {
+    "field": "Core criteria / 'Persistent intense arousal to focus'",
+    "problem": "Sheet allows arousal tied to a 'nongenital or genital body part.' DSM-5-TR Criterion A specifies nonliving objects OR nongenital body parts (e.g., feet); genital body parts are excluded.",
+    "fix": "Delete 'or genital'; the specific body-part focus must be nongenital."
+   },
+   {
+    "field": "Core criteria / 'Clinically significant distress or impairment'",
+    "problem": "Criterion C is incomplete: DSM-5-TR also counts having acted on the urges with a nonconsenting person, not only distress or impairment.",
+    "fix": "Add 'or has acted on these urges with a nonconsenting person' to the distress/impairment criterion and to the threshold note."
+   }
+  ],
+  "110": [
+   {
+    "field": "Summary / Core criteria — 'Heterosexual male context'",
+    "problem": "The sheet states the diagnosis is framed only for heterosexual males, but DSM-5-TR Criterion A applies to males whose cross-dressing arouses them sexually; the disorder is most common in heterosexual men, but exclusive heterosexuality is not a diagnostic requirement, and homosexual or bisexual men can meet criteria.",
+    "fix": "Reword to say the diagnosis applies to males (typically heterosexual) with recurrent sexual arousal from cross-dressing; heterosexuality is a typical feature, not a required criterion."
+   },
+   {
+    "field": "Exclusions — gender dysphoria",
+    "problem": "The sheet says if gender dysphoria is present it is 'diagnosed instead' of transvestic disorder. DSM-5-TR does not make these mutually exclusive; transvestic disorder can coexist with gender dysphoria. The exclusion applies only when the distress/impairment is attributable to the gender incongruence rather than to the cross-dressing arousal pattern itself.",
+    "fix": "Change the exclusion to state that the diagnosis is not made when distress/impairment is due to gender dysphoria alone, while noting the two diagnoses can be comorbid."
+   }
+  ],
+  "65": [
+   {
+    "field": "Thresholds",
+    "problem": "Onset described as 'typically in adolescence or early adulthood', but DSM-5-TR states the pattern begins by early adulthood; adolescence is not the onset window for diagnosis.",
+    "fix": "State that onset occurs by early adulthood and that the pattern is not diagnosed before then."
+   },
+   {
+    "field": "Typical presentation",
+    "problem": "Lists adolescents as a typical presentation/population; histrionic personality disorder cannot be diagnosed before early adulthood per DSM-5-TR.",
+    "fix": "Remove adolescents; restrict typical presentation to adults (early adulthood and onward)."
+   }
+  ],
+  "69": [
+   {
+    "field": "Thresholds",
+    "problem": "Sheet states diagnosis requires at least four of the eight criteria; DSM-5-TR requires at least five.",
+    "fix": "Change to 'at least five of the eight criteria must be met.'"
+   }
+  ],
+  "9": [
+   {
+    "field": "Core criteria - Persistent non-bizarre delusion",
+    "problem": "DSM-5-TR no longer requires delusions to be non-bizarre. Bizarre delusions are allowed in delusional disorder as long as criterion A for schizophrenia is never met (a solely bizarre delusion no longer counts toward criterion A).",
+    "fix": "Change to: one or more delusions lasting at least 1 month; the delusion may be bizarre provided criterion A for schizophrenia has never been met."
+   }
+  ],
+  "8": [
+   {
+    "field": "Specify bipolar or depressive type: Code the bipolar type (F25.0) if a manic or mixed episode occurs",
+    "problem": "DSM-5-TR does not use 'mixed episode' for the schizoaffective bipolar-type specifier; bipolar type is specified if a manic episode occurs (a major depressive episode may also occur). The 'mixed' descriptor was removed in DSM-5.",
+    "fix": "State that bipolar type is coded (F25.0) if a manic episode occurs, and depressive type (F25.1) if only major depressive episodes have occurred."
+   }
+  ],
+  "77": [
+   {
+    "field": "Core criteria: Causes clinically significant distress",
+    "problem": "Criterion B requires clinically significant distress in the woman herself; distress experienced only by the partner does not satisfy the criterion.",
+    "fix": "State that the difficulty causes clinically significant distress in the individual (the woman); partner distress alone is not sufficient for diagnosis."
+   }
+  ],
+  "76": [
+   {
+    "field": "Thresholds: Onset and context specifiers",
+    "problem": "The sheet states that the clinician specifies lifelong vs. acquired onset and generalized vs. situational context, but DSM-5-TR removed the onset (lifelong/acquired) and context (generalized/situational) subtypes for all sexual dysfunctions, including Female Sexual Interest/Arousal Disorder. Only the severity specifier remains.",
+    "fix": "Delete the lifelong/acquired and generalized/situational specification requirement; state that DSM-5-TR specifies only severity (mild, moderate, severe)."
+   }
+  ],
+  "75": [
+   {
+    "field": "Core criteria - Multiple symptom domains present",
+    "problem": "The 'at least three of six features' requirement is not part of the DSM-5-TR criteria for male hypoactive sexual desire disorder; it comes from a proposed ICD/ISSM-style criterion set, not the DSM diagnosis.",
+    "fix": "Remove the three-of-six domains requirement. DSM-5-TR criteria are: absent/reduced sexual thoughts, fantasy, and desire for sexual activity; marked distress or interpersonal difficulty; duration of approximately 6 months; and not better explained by another disorder, relationship distress, stressor, substance/medication, or medical condition."
+   },
+   {
+    "field": "Core criteria - Reduced response to sexual cues",
+    "problem": "Absent or diminished response to visual, verbal, or written sexual cues is not a DSM-5-TR criterion for this disorder.",
+    "fix": "Remove this as a listed core criterion; it is not part of the DSM-5-TR diagnostic criteria for male hypoactive sexual desire disorder."
+   }
+  ],
+  "99": [
+   {
+    "field": "Thresholds",
+    "problem": "The DSM-5-TR criterion requires five or more central apneas per hour of sleep; it does not include central hypopneas as part of the diagnostic threshold.",
+    "fix": "Change to: 'Diagnosis requires polysomnographic evidence of five or more central apneas per hour of sleep.' Remove the reference to central hypopneas."
+   }
+  ],
+  "48": [
+   {
+    "field": "Core criteria / Thresholds",
+    "problem": "The sheet states a qualifying main sleep period is 'about nine or more hours' / 'roughly nine or more hours.' DSM-5-TR Criterion B specifies a main sleep period of at least 10 hours per day (or daily recurrent naps/sleep lapses).",
+    "fix": "Change the duration threshold to at least 10 hours per 24 hours for the main sleep period; note that the nap/lapse alternative must occur daily (every day), not merely recurrently within the same day."
+   }
+  ],
+  "49": [
+   {
+    "field": "Core criteria - Frequency and duration of symptoms / Thresholds",
+    "problem": "The sheet states daytime sleep episodes occur 'at least three times per month'; DSM-5-TR Criterion A requires episodes at least three times per week over at least three months.",
+    "fix": "Change 'three times per month' to 'at least three times per week' for the occurrence of lapses into sleep or naps, keeping the three-month duration requirement."
+   }
+  ],
+  "52": [
+   {
+    "field": "Thresholds",
+    "problem": "States that REM sleep without atonia may be 'consistent with a clear history' instead of documented on polysomnography. In DSM-5-TR, polysomnographic documentation of REM sleep without atonia is a required criterion (Criterion C); history alone suffices only for Criterion B (linking behaviors to REM sleep), never for the atonia finding.",
+    "fix": "Change to: 'REM sleep without atonia must be documented on polysomnography; the history criterion applies only to establishing that the behaviors occur during REM sleep.'"
+   }
+  ],
+  "132": [
+   {
+    "field": "Thresholds",
+    "problem": "The PaCO2 >45 mmHg threshold is given, but DSM-5-TR also allows diagnosis when PaCO2 rises by more than 10 mmHg above the awake, supine value during sleep; this alternative criterion is not stated.",
+    "fix": "Add that sleep-related hypoventilation is diagnosed with PaCO2 >45 mmHg during sleep OR a PaCO2 increase of >10 mmHg compared with the awake supine value."
+   }
+  ],
+  "40": [
+   {
+    "field": "Specify symptom type",
+    "problem": "Lists specifiers as motor, seizures, sensory, or mixed, plus psychological stressor present/absent; DSM-5-TR does not use a psychological-stressor specifier, and the actual symptom subtype specifiers are different.",
+    "fix": "Replace with the DSM-5-TR subtypes: with weakness or paralysis, with abnormal movement, with swallowing symptoms, with speech symptom, with attacks or seizures, with attacks with altered sensory function, with mixed symptoms, and with unspecified symptoms."
+   }
+  ],
+  "53": [
+   {
+    "field": "Core criteria: Tolerance or withdrawal",
+    "problem": "Tolerance and withdrawal are two separate criteria in DSM-5-TR, not one combined criterion. The 11 criteria include tolerance and withdrawal as distinct items.",
+    "fix": "Split into 'Tolerance: needing markedly more alcohol for the same effect or markedly less effect with the same amount' and 'Withdrawal: characteristic withdrawal syndrome or drinking (or using a related substance) to relieve or avoid withdrawal symptoms.'"
+   },
+   {
+    "field": "Exclusions: criteria during medically supervised use",
+    "problem": "The 'use of a medication solely as prescribed under medical supervision' exception applies to sedative/hypnotic/anxiolytic, opioid, and stimulant use disorders, not to alcohol use disorder.",
+    "fix": "Remove the medically supervised medication clause from the AUD exclusions."
+   },
+   {
+    "field": "Exclusions: better explained by intoxication/withdrawal alone",
+    "problem": "AUD is not excluded when symptoms are explained by intoxication or withdrawal; that phrasing is not a DSM-5-TR criterion for AUD. The impairment/distress and criterion-pattern requirements suffice.",
+    "fix": "Delete the intoxication/withdrawal-alone exclusion and keep the standard requirement of a problematic pattern with clinically significant impairment or distress."
+   }
+  ],
+  "56": [
+   {
+    "field": "Thresholds.remission",
+    "problem": "Early remission is defined as 3-12 months with no criteria met except craving - this is correct per DSM-5-TR, but the sheet implies the craving exception applies to both early and sustained remission categories; the exception (craving not counting) does apply to both, so actually the statement is fine. The real error: nothing here.",
+    "fix": "No fix needed"
+   },
+   {
+    "field": "Core criteria.tolerance",
+    "problem": "Tolerance criterion as stated is accurate (marked effect with same amount or markedly increased amounts needed).",
+    "fix": "No fix needed"
+   },
+   {
+    "field": "Thresholds.severity",
+    "problem": "Severity grading (2-3 mild, 4-5 moderate, 6+ severe) is correct per DSM-5-TR.",
+    "fix": "No fix needed"
+   }
+  ],
+  "125": [
+   {
+    "field": "Core criteria: Tolerance and withdrawal",
+    "problem": "The sheet lists withdrawal as a criterion for Inhalant Use Disorder. In DSM-5-TR, withdrawal is not an established criterion for inhalants; the disorder is diagnosed using the standard 11 substance use disorder criteria minus the withdrawal criterion, i.e., 10 criteria (tolerance alone is included).",
+    "fix": "Remove withdrawal as a criterion. Keep tolerance as a criterion and state that a distinct inhalant withdrawal syndrome is not established in DSM-5-TR."
+   },
+   {
+    "field": "Thresholds",
+    "problem": "The sheet states 'at least two of the eleven criteria.' Because withdrawal is not a criterion for inhalants, DSM-5-TR defines Inhalant Use Disorder by 10 criteria, not 11.",
+    "fix": "Change to 'at least two of the ten criteria' within a 12-month period, keeping the severity grading (2–3 mild, 4–5 moderate, 6+ severe)."
+   }
+  ],
+  "126": [
+   {
+    "field": "Core criteria",
+    "problem": "The sheet lists only 8 criteria but states the diagnosis uses an 11-criterion framework; 'giving up or reducing important social, occupational, or recreational activities' and 'continued use despite recurrent physical or psychological problems' are missing.",
+    "fix": "Add the two missing criteria: (1) important activities are given up or reduced because of hallucinogen use; (2) use is continued despite knowledge of recurrent physical or psychological problems caused or worsened by the hallucinogen."
+   },
+   {
+    "field": "Core criteria - Tolerance or withdrawal-type change",
+    "problem": "DSM-5-TR has tolerance as a criterion but no withdrawal criterion for other hallucinogen use disorder; hallucinogens do not produce a recognized withdrawal syndrome, so a 'withdrawal-type change' is not a criterion.",
+    "fix": "List the criterion as tolerance only (need for markedly increased amounts or markedly diminished effect with continued use), and note separately that no hallucinogen withdrawal disorder exists."
+   }
+  ],
+  "115": [
+   {
+    "field": "Exclusions",
+    "problem": "The sheet states withdrawal delirium is captured by a 'delirium specifier' rather than treated as a separate diagnosis; in DSM-5-TR, sedative/hypnotic/anxiolytic-induced withdrawal delirium is coded as a separate substance-induced delirium diagnosis, not a specifier.",
+    "fix": "State that withdrawal delirium is diagnosed separately as sedative-, hypnotic-, or anxiolytic-induced delirium when delirium develops during or shortly after withdrawal."
+   }
+  ],
+  "113": [
+   {
+    "field": "Core criteria.tolerance_withdrawal",
+    "problem": "The sheet says withdrawal symptoms must cause distress or impairment to count toward Tobacco Use Disorder criteria. This is incorrect for the SUD criterion: for criterion 11 (tolerance or withdrawal), withdrawal simply needs to meet the characteristic tobacco withdrawal syndrome (e.g., 4 or more typical symptoms). The distress/impairment requirement belongs to the separate Tobacco Withdrawal diagnosis, not to counting withdrawal as a use-disorder criterion.",
+    "fix": "State that tolerance or withdrawal characteristic of tobacco/nicotine counts as a use-disorder criterion based on meeting the symptom pattern (4 or more symptoms for withdrawal); save the distress/impairment requirement for the Tobacco Withdrawal diagnosis itself."
+   }
+  ],
+  "33": [
+   {
+    "field": "Core criteria – Specify subtype and course",
+    "problem": "Subtype list is wrong: 'mixed emotions' is not a DSM-5-TR subtype; the subtype is 'mixed anxiety and depressed mood'. The list also omits 'unspecified'.",
+    "fix": "List subtypes as: depressed mood, anxiety, mixed anxiety and depressed mood, disturbance of conduct, mixed disturbance of emotions and conduct, and unspecified."
+   },
+   {
+    "field": "Thresholds – persistent specifier",
+    "problem": "The persistent specifier is defined as symptoms persisting MORE than 6 months once the stressor (or its consequences) has terminated; it is not tied to an ongoing chronic stressor and is not triggered at exactly 6 months.",
+    "fix": "State: specify 'persistent' when symptoms persist more than 6 months after the stressor or its consequences have ended."
+   }
+  ],
+  "89": [
+   {
+    "field": "Exclusions",
+    "problem": "The sheet says DSED and reactive attachment disorder can both be diagnosed in the same child with clinical judgment; DSM-5-TR treats the inhibited (RAD) and disinhibited (DSED) patterns as mutually exclusive, so the two diagnoses cannot be made concurrently in the same child.",
+    "fix": "Replace with: DSED and RAD are mutually exclusive; if the child meets criteria for one, the other is not diagnosed."
+   }
+  ],
+  "31": [
+   {
+    "field": "Negative cognitions and mood",
+    "problem": "Sheet says 'at least two of seven possible symptoms,' but Criterion D in DSM-5-TR has six symptoms, not seven; the listed items (blame, negative beliefs, negative emotional state, diminished interest, detachment, reduced positive affect) are only six.",
+    "fix": "Change 'two of seven' to 'two of six' for negative alterations in cognitions and mood."
+   }
+  ],
+  "34": [
+   {
+    "field": "Core criteria - Markedly disturbed social relatedness",
+    "problem": "Criterion A is misstated: it is a consistent pattern of inhibited, emotionally withdrawn behavior toward caregivers, in which the child rarely or minimally seeks comfort when distressed and rarely or minimally responds to comfort when offered. It is not defined as failing to initiate/respond in 'most social interactions' generally, and hypervigilance/ambivalence are descriptive features, not the criterion itself.",
+    "fix": "Rewrite to state: a consistent pattern of inhibited, emotionally withdrawn behavior toward caregivers, manifesting as rarely/minimally seeking comfort when distressed and rarely/minimally responding to comfort offered."
+   },
+   {
+    "field": "Thresholds - 'present in most contexts'",
+    "problem": "The DSM-5-TR requirement is that the emotionally withdrawn/inhibited pattern is a consistent pattern in the child's behavior toward caregivers and that the social/emotional disturbance is persistent, not that both features occur in 'most contexts'. The disturbance must also have been evident before age 5 (which the sheet phrases as onset, an acceptable approximation).",
+    "fix": "Phrase the requirement as: a consistent pattern of inhibited/withdrawn behavior toward caregivers plus a persistent social and emotional disturbance, evident before age 5."
+   }
+  ]
+ },
+ "votes": {
+  "22_f0": {
+   "correct": true,
+   "why": "The DSM-5-TR does not list 'panic disorder without agoraphobic fears' as an exclusion for agoraphobia. According to DSM-5-TR, agoraphobia can be diagnosed comorbidly with panic disorder; the key is that the agoraphobic fear is not better explained by panic disorder—i.e., if the fear occurs only during panic attacks, agoraphobia is not separately diagnosed. The proposed fix correctly reflects this, allowing comorbid diagnosis when fears extend beyond panic attacks."
+  },
+  "24_f0": {
+   "correct": true,
+   "why": "DSM-5-TR does not require onset before age 18 for separation anxiety disorder. The age-of-onset criterion was removed in DSM-5, allowing diagnosis in adults. The disorder is not classified as childhood-onset-only, and onset can occur at any age."
+  },
+  "12_f0": {
+   "correct": true,
+   "why": "The DSM-5-TR criteria for substance/medication-induced bipolar disorder do not specify a one-month resolution threshold. The key is that the manic episode is judged to be directly attributable to the physiological effects of a substance (i.e., onset during or soon after intoxication/withdrawal or medication use) and is better explained by the substance than by a primary bipolar disorder. The flagged sheet statement introducing a 'resolves within about a month' rule is inaccurate and should be revised as proposed."
+  },
+  "12_f1": {
+   "correct": true,
+   "why": "The flag correctly identifies that the reference sheet's phrasing 'goal-directed agitation' inaccurately conflates two mutually exclusive alternatives within a single DSM-5-TR Criterion B item. The manual lists 'increase in goal-directed activity (either socially, at work or school, or sexually) or psychomotor agitation' as one symptom, where either component alone suffices. The proposed fix aligns exactly with the manual and clarifies that the symptom can be met by either goal-directed activity or psychomotor agitation. Although the reviewer's description 'two separate items' is technically imprecise (it is one item with two alternatives), the core problem—that the sheet's wording obscures the either/or nature—is valid and warrants correction."
+  },
+  "16_f0": {
+   "correct": true,
+   "why": "The DSM-5-TR allows a major depressive episode (MDE) to occur during the 2-year period of Persistent Depressive Disorder, including continuously (as in 'with persistent major depressive episode' specifier). The core criteria do not require absence of an MDE; they only specify that the depressed mood and associated symptoms are present for at least 2 years without a symptom-free period exceeding 2 months. Therefore, the claim that the diagnosis requires no full MDE is incorrect, and the proposed fix accurately reflects the criteria."
+  },
+  "59_f0": {
+   "correct": true,
+   "why": "DSM-5-TR explicitly states that oppositional defiant disorder and conduct disorder are not mutually exclusive; both diagnoses can be given concurrently when full criteria for each are met. There is no rule that conduct disorder takes precedence over oppositional defiant disorder."
+  },
+  "58_f0": {
+   "correct": false,
+   "why": "DSM-5-TR explicitly states that oppositional defiant disorder should not be diagnosed if the individual meets criteria for conduct disorder or, in adults, antisocial personality disorder. This exclusion is part of the diagnostic guidelines, not DMDD alone. The flagged field is accurate."
+  },
+  "36_f0": {
+   "correct": true,
+   "why": "In DSM-5-TR, the diagnostic criteria for dissociative amnesia (300.12) specify in criterion D that the disturbance is not better explained by dissociative identity disorder, posttraumatic stress disorder, acute stress disorder, somatic symptom disorder, or major or mild neurocognitive disorder. Dissociative fugue is not listed as an exclusion because it is a specifier of dissociative amnesia, not a separate disorder to be excluded. Therefore, the reviewer is correct that the reference sheet erroneously includes dissociative fugue among the exclusions."
+  },
+  "120_f0": {
+   "correct": true,
+   "why": "DSM-5-TR criterion C for Major Neurocognitive Disorder Due to Frontotemporal Lobar Degeneration explicitly requires either three or more of the five behavioral-variant features or a language-variant presentation with prominent decline in language or speech production (apraxia of speech). A single frontal, behavioral, or language domain does not meet this threshold."
+  },
+  "118_f0": {
+   "correct": false,
+   "why": "The DSM-5-TR criteria for Major or Mild Neurocognitive Disorder with Lewy Bodies explicitly include 'insidious onset and gradual decline' as part of the diagnostic criteria (criterion B). It is not exclusive to Alzheimer's disease, and it is listed as a required general criterion for DLB, not as one of the four core clinical features. Therefore, removing it from the reference sheet would be incorrect."
+  },
+  "119_f0": {
+   "correct": true,
+   "why": "In DSM-5-TR, unspecified neurocognitive disorder is coded as F03.90 (without behavioral disturbance) or F03.91 (with behavioral disturbance); F03.92 is not a valid code. Additionally, major vascular neurocognitive disorder uses F01.50/F01.51, not F03 codes, so the sheet's reference to F03.92 is incorrect."
+  },
+  "1_f0": {
+   "correct": true,
+   "why": "The flag is correct. DSM-5-TR defines reactive attachment disorder (RAD) as a pattern where the child rarely or minimally seeks comfort, support, or nurturance from caregivers when distressed, and may not respond to comfort when offered. The referenced statement that children with RAD 'are usually able to seek comfort from caregivers' is reversed and erroneous."
+  },
+  "85_f0": {
+   "correct": true,
+   "why": "DSM-5-TR criteria for Developmental Coordination Disorder do not include a 6-month duration requirement; Criterion C specifies onset in the early developmental period, and the manual notes that diagnosis is typically not made before age 5."
+  },
+  "79_f0": {
+   "correct": true,
+   "why": "DSM-5-TR criteria for persistent motor or vocal tic disorder do not include a criterion for clinically significant distress or impairment. This requirement was removed in DSM-5 and is absent in DSM-5-TR. The diagnosis is based on the presence of motor or vocal tics (not both), duration >1 year without a tic-free period >3 months, onset before age 18, exclusion of substance/medical causes, and never meeting Tourette's disorder criteria."
+  },
+  "83_f0": {
+   "correct": true,
+   "why": "DSM-5-TR diagnostic criteria for Specific Learning Disorder require that academic skills be 'substantially and quantifiably below' age expectations, as confirmed by individually administered standardized measures, but the manual does not endorse or require any specific standard-deviation threshold (e.g., 1.5 SD). The flag correctly notes that specifying a numeric cutoff as the operationalization is not supported by DSM-5-TR and that such thresholds are commonly used as guidelines but are not formal criteria."
+  },
+  "3_f0": {
+   "correct": false,
+   "why": "The DSM-5-TR does operationalize 'substantially below' for Specific Learning Disorder with a specific numerical guideline of at least 1.5 standard deviations below the age mean. While it emphasizes clinical judgment, it explicitly provides this threshold in the text. Therefore, the flag's claim that DSM-5-TR does not specify a numerical cutoff is incorrect."
+  },
+  "78_f0": {
+   "correct": true,
+   "why": "DSM-5-TR does not list intellectual disability or global developmental delay as exclusions for Speech Sound Disorder. The diagnosis can be made in individuals with intellectual developmental disorder if speech sound difficulties exceed those expected for mental age. The DSM-5-TR text explicitly notes that speech sound skills may be impaired relative to overall level and that comorbidity is possible, not exclusionary."
+  },
+  "78_f1": {
+   "correct": true,
+   "why": "The flag is correct. In DSM-5-TR, Speech Sound Disorder's diagnostic criteria do not include limited language exposure as an exclusionary criterion. The only formal exclusion criterion (Criterion D) states that the difficulties are not attributable to congenital or acquired conditions (e.g., cerebral palsy, cleft palate, deafness/hearing loss, traumatic brain injury). Limited language exposure and dialect/bilingualism are discussed in the text as considerations for differential diagnosis, not as a criterion."
+  },
+  "26_f0": {
+   "correct": true,
+   "why": "The DSM-5-TR includes insight specifiers for OCD (good/fair, poor, absent/delusional), allowing diagnosis even when obsessions are held with delusional conviction. Therefore, stating that OCD thoughts are always recognized as ego-dystonic is inaccurate; insight is not required for diagnosis."
+  },
+  "29_f0": {
+   "correct": true,
+   "why": "DSM-5-TR criteria for Trichotillomania explicitly include Criterion B: 'Repeated attempts to decrease or stop hair pulling.' Omitting this from the core criteria list is an error."
+  },
+  "105_f0": {
+   "correct": true,
+   "why": "In DSM-5-TR, Criterion B for Exhibitionistic Disorder requires either acting on the sexual urges with a nonconsenting person OR experiencing clinically significant distress or impairment. It does not require both. Therefore, listing distress/impairment as a separate mandatory criterion is a factual error."
+  },
+  "109_f0": {
+   "correct": true,
+   "why": "DSM-5-TR Criterion A for Fetishistic Disorder specifies recurrent intense sexual arousal from either nonliving objects or a focus on nongenital body parts. Genital parts are explicitly excluded; arousal to genitalia is not part of fetishistic disorder."
+  },
+  "109_f1": {
+   "correct": false,
+   "why": "DSM-5-TR does not include a criterion about acting with a nonconsenting person for Fetishistic Disorder; the only Criterion C (distress/impairment) requires clinically significant distress or impairment. The nonconsenting-person clause applies only to certain other paraphilic disorders, not fetishistic disorder."
+  },
+  "110_f0": {
+   "correct": true,
+   "why": "The DSM-5-TR diagnostic criteria for Transvestic Disorder apply to males without requiring exclusive heterosexuality. Criterion A specifies 'in a male' recurrent sexual arousal from cross-dressing, and the disorder is most common in heterosexual men but can occur in homosexual or bisexual men. The sheet's implication that it is exclusively for heterosexual males is inaccurate."
+  },
+  "110_f1": {
+   "correct": true,
+   "why": "The flag is correct. DSM-5-TR does not make transvestic disorder and gender dysphoria mutually exclusive. The presence of gender dysphoria does not preclude the diagnosis of transvestic disorder; instead, the clinician should diagnose both if criteria are met. The exclusion applies only when distress/impairment is solely due to gender dysphoria and not to the cross-dressing arousal pattern itself. The proposed fix accurately reflects that comorbidity is possible."
+  },
+  "65_f0": {
+   "correct": false,
+   "why": "The DSM-5-TR criterion for HPD states the pattern 'beginning by early adulthood,' which does not exclude onset in adolescence; indeed, the general DSM-5 description of personality disorders notes onset in adolescence or early adulthood. Thus, stating 'typically in adolescence or early adulthood' is not inaccurate, and the claim that adolescence is not an onset window is incorrect."
+  },
+  "65_f1": {
+   "correct": false,
+   "why": "The flag is incorrect because DSM-5-TR permits the diagnosis of personality disorders, including histrionic personality disorder, in adolescents if the symptoms are pervasive, persistent, and not better explained by a developmental stage. While onset is typically in early adulthood, the manual does not prohibit diagnosis before early adulthood; it requires that the pattern be present for at least one year and be maladaptive. Thus, listing adolescents as a potential presentation is not necessarily erroneous, and the proposed fix to restrict to adults is not supported by DSM-5-TR."
+  },
+  "69_f0": {
+   "correct": false,
+   "why": "DSM-5-TR requires at least 4 of the 8 criteria for Obsessive-Compulsive Personality Disorder, not 5. Therefore, the flagged error is not correct."
+  },
+  "9_f0": {
+   "correct": true,
+   "why": "DSM-5-TR removed the requirement that delusions be non-bizarre for delusional disorder. Bizarre delusions are permitted as long as criteria for schizophrenia are not met (i.e., criterion A for schizophrenia is never satisfied solely by bizarre delusions). The stated fix aligns with DSM-5-TR."
+  },
+  "8_f0": {
+   "correct": true,
+   "why": "DSM-5-TR no longer uses the term 'mixed episode' as a diagnostic episode type; the bipolar type specifier for schizoaffective disorder is coded when a manic episode has occurred, and the depressive type is coded when only major depressive episodes have occurred. The flag correctly identifies this error."
+  },
+  "77_f0": {
+   "correct": true,
+   "why": "DSM-5-TR Criterion C for Female Orgasmic Disorder explicitly states that the symptoms cause 'clinically significant distress in the individual,' meaning the woman herself. Distress experienced solely by the partner does not satisfy this criterion; the distress must be experienced by the diagnosed individual."
+  },
+  "76_f0": {
+   "correct": true,
+   "why": "In DSM-5-TR, the specifiers for sexual dysfunctions, including Female Sexual Interest/Arousal Disorder, were revised. The lifelong vs. acquired and generalized vs. situational specifiers were removed; only severity (mild, moderate, severe) is retained. The proposed fix aligns with this update."
+  },
+  "75_f0": {
+   "correct": true,
+   "why": "The DSM-5-TR criteria for male hypoactive sexual desire disorder do not require 'at least three of six features'; this requirement is not part of the DSM diagnosis. The actual criteria are: (A) persistently or recurrently deficient (or absent) sexual/erotic thoughts or fantasies and desire for sexual activity, (B) duration of approximately 6 months, (C) marked distress or interpersonal difficulty, and (D) not better explained by another disorder, relationship distress, stressor, substance/medication, or medical condition."
+  },
+  "75_f1": {
+   "correct": true,
+   "why": "The DSM-5-TR criteria for male hypoactive sexual desire disorder require persistently deficient sexual/erotic thoughts or fantasies and desire for sexual activity, plus duration, distress, and exclusion rules. There is no explicit criterion about reduced response to visual, verbal, or written sexual cues. Therefore, the reviewer's flag is correct."
+  },
+  "99_f0": {
+   "correct": false,
+   "why": "DSM-5-TR criteria for central sleep apnea require polysomnographic evidence of five or more central apneas OR central hypopneas per hour of sleep, not apneas alone. Thus, the flag is incorrect and the original reference including hypopneas is accurate."
+  },
+  "48_f0": {
+   "correct": false,
+   "why": "The DSM-5-TR criterion for Hypersomnolence Disorder specifies a main sleep period of more than 9 hours per day (Criterion A2), not at least 10 hours. The alternative involving recurrent naps or sleep lapses must occur within the same day but does not require daily occurrence; the frequency criterion (Criterion B) mandates at least three times per week for 3 months. The flag's proposed threshold of 10 hours is incorrect."
+  },
+  "49_f0": {
+   "correct": true,
+   "why": "DSM-5-TR Criterion A for narcolepsy requires recurrent periods of an irresistible need to sleep, lapsing into sleep, or napping occurring at least three times per week over the last 3 months, not three times per month."
+  },
+  "52_f0": {
+   "correct": true,
+   "why": "In DSM-5-TR, Criterion C for REM Sleep Behavior Disorder explicitly requires polysomnographic demonstration of REM sleep without atonia. The history-based presumption applies only to Criterion B (linking behaviors to REM sleep), not to the atonia finding."
+  },
+  "132_f0": {
+   "correct": true,
+   "why": "DSM-5-TR criteria for sleep-related hypoventilation include both an absolute PaCO2 threshold (>55 mmHg) and an alternative criterion of an increase of >10 mmHg above awake supine values during sleep. The reference sheet omitted the alternative increase criterion, so the flag is correct."
+  },
+  "40_f0": {
+   "correct": false,
+   "why": "The claim that DSM-5-TR does not use a psychological-stressor specifier is false; it includes 'with psychological stressor' and 'without psychological stressor' as course specifiers. Also, the symptom subtype specifiers are the same as in DSM-5: with weakness/paralysis, with abnormal movement, with swallowing symptoms, with speech symptom, with attacks or seizures, with anesthesia or sensory loss, with special sensory symptoms, and with mixed symptoms. The proposed fix incorrectly replaces 'anesthesia or sensory loss' and 'special sensory symptoms' with 'attacks with altered sensory function' and adds 'unspecified symptoms', which is not a specifier."
+  },
+  "53_f0": {
+   "correct": true,
+   "why": "In DSM-5-TR, tolerance and withdrawal are listed as separate criteria (#10 and #11) among the 11 criteria for substance use disorders, including alcohol use disorder. Combining them into a single criterion is inaccurate."
+  },
+  "53_f1": {
+   "correct": true,
+   "why": "In DSM-5-TR, the exclusion for using a medication solely as prescribed under medical supervision is specified for sedative/hypnotic/anxiolytic, opioid, and stimulant use disorders, but not for alcohol use disorder. The flag correctly identifies this and the proposed fix to remove the clause from AUD exclusions is appropriate."
+  },
+  "53_f2": {
+   "correct": true,
+   "why": "The DSM-5-TR diagnostic criteria for Alcohol Use Disorder do not include an exclusion stating that the disorder is not diagnosed when symptoms are better explained by intoxication or withdrawal alone. In fact, tolerance and withdrawal are among the 11 criteria used to diagnose AUD, so these symptoms are integral to the pattern of use, not an automatic exclusion. The diagnosis instead requires a problematic pattern of use with at least two criteria met within 12 months and clinically significant impairment or distress, as stated in the criteria and text. Thus, the flagged exclusion is not a DSM-5-TR criterion, and the proposed fix to remove it aligns with the manual."
+  },
+  "56_f0": {
+   "correct": false,
+   "why": "The DSM-5-TR explicitly states that the craving exception applies to both early and sustained remission specifiers for substance use disorders. The sheet's instruction, as described, aligns with this, so there is no error to flag."
+  },
+  "56_f1": {
+   "correct": false,
+   "why": "The tolerance criterion in DSM-5-TR requires either a need for markedly increased amounts to achieve intoxication/desired effect OR a markedly diminished effect with continued use of the same amount. The flagged statement incorrectly says 'marked effect' instead of 'markedly diminished effect.'"
+  },
+  "56_f2": {
+   "correct": false,
+   "why": "The severity grading for Cannabis Use Disorder per DSM-5-TR is indeed 2–3 symptoms for mild, 4–5 for moderate, and 6 or more for severe. The flagged field is correct, so the reviewer's proposed error is invalid; no fix is needed."
+  },
+  "125_f0": {
+   "correct": true,
+   "why": "According to DSM-5-TR, withdrawal is not a diagnostic criterion for inhalant use disorder because a distinct withdrawal syndrome has not been established. The disorder includes tolerance as a pharmacological criterion but excludes withdrawal, so the description on the sheet is inaccurate."
+  },
+  "125_f1": {
+   "correct": true,
+   "why": "DSM-5-TR specifies 10 criteria for Inhalant Use Disorder because a withdrawal criterion is not included for this substance class. The threshold remains at least 2 criteria within 12 months, with severity grading unchanged."
+  },
+  "126_f0": {
+   "correct": true,
+   "why": "The DSM-5-TR criteria for Hallucinogen Use Disorder (including Other Hallucinogen Use Disorder) include 10 criteria (the standard 11 minus withdrawal). The two criteria highlighted—'important social, occupational, or recreational activities given up or reduced' and 'continued use despite knowledge of recurrent physical or psychological problems'—are indeed part of the diagnostic set and were missing from the sheet. Therefore, the flag is correct."
+  },
+  "126_f1": {
+   "correct": true,
+   "why": "DSM-5-TR includes tolerance as a criterion for hallucinogen use disorder but does not include withdrawal, because hallucinogens do not produce a recognized withdrawal syndrome. The reference sheet incorrectly listed 'tolerance or withdrawal-type change' as a core criterion; it should list tolerance only and note the absence of withdrawal."
+  },
+  "115_f0": {
+   "correct": true,
+   "why": "In DSM-5-TR, sedative, hypnotic, or anxiolytic withdrawal has specifiers for perceptual disturbances, but delirium is not a specifier. When delirium develops during withdrawal, it is diagnosed separately as a substance-induced delirium (e.g., sedative-, hypnotic-, or anxiolytic-induced delirium). Thus, the sheet's statement is incorrect, and the proposed fix aligns with DSM-5-TR."
+  },
+  "113_f0": {
+   "correct": false,
+   "why": "The DSM-5-TR specifies that the characteristic withdrawal syndrome for tobacco includes both the symptom criteria (A) and the distress/impairment requirement (B). For Tobacco Use Disorder criterion (withdrawal), it explicitly refers to Criteria A and B of Tobacco Withdrawal. Therefore, withdrawal must cause clinically significant distress or impairment to count toward the use disorder diagnosis."
+  },
+  "33_f0": {
+   "correct": true,
+   "why": "The DSM-5-TR lists six specifiers for Adjustment Disorder: With depressed mood, With anxiety, With mixed anxiety and depressed mood, With disturbance of conduct, With mixed disturbance of emotions and conduct, and Unspecified. The flagged subtype 'mixed emotions' is not correct; the proper term is 'mixed anxiety and depressed mood', and 'unspecified' is a valid specifier that is missing from the list."
+  },
+  "33_f1": null,
+  "89_f0": {
+   "correct": true,
+   "why": "DSM-5-TR explicitly states that Disinhibited Social Engagement Disorder should not be diagnosed if the individual meets criteria for Reactive Attachment Disorder, and vice versa. Thus, they are mutually exclusive and cannot be concurrently diagnosed in the same child."
+  },
+  "31_f0": {
+   "correct": false,
+   "why": "DSM-5-TR Criterion D for PTSD includes 7 symptoms, not 6. The sheet's statement of 'at least two of seven' is accurate, so the flag is incorrect."
+  },
+  "34_f0": {
+   "correct": true,
+   "why": "The DSM-5-TR criterion A for Reactive Attachment Disorder specifies a consistent pattern of inhibited, emotionally withdrawn behavior toward caregivers, manifested by rarely/minimally seeking comfort when distressed and rarely/minimally responding to comfort when offered. It does not describe a general failure to initiate or respond in most social interactions. Hypervigilance and ambivalence are not part of the criterion but may be associated features."
+  },
+  "34_f1": {
+   "correct": true,
+   "why": "DSM-5-TR requires a consistent pattern of inhibited/withdrawn behavior toward caregivers (Criterion A) and a persistent social/emotional disturbance (Criterion B), with the disturbance evident before age 5 (Criterion F). The flag correctly notes that 'most contexts' is not the specified threshold, and the proposed fix aligns with the diagnostic criteria."
+  }
+ }
+}

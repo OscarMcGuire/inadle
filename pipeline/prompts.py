@@ -52,6 +52,16 @@ Return JSON only."""
 FACT_CHECK_SCHEMA = obj({"errors": arr(obj({"field": S, "problem": S, "fix": S})), "ok": B})
 
 
+FLAG_SYS = """A reviewer flagged a possible error in a quiz-game reference sheet on a DSM-5-TR diagnosis.
+Decide if the flag is correct according to DSM-5-TR. Reviewers are often wrong; say correct only if you are confident.
+Return JSON only."""
+FLAG_SCHEMA = obj({"correct": B, "why": S})
+
+
+def flag_user(dxname, err):
+    return f"""Diagnosis: {dxname}\nFlagged field: {err['field']}\nClaimed problem: {err['problem']}\nProposed fix: {err['fix']}"""
+
+
 def sheet_text(dx, sheet):
     crit = "\n".join(f"- {c['label']}: {c['detail']}" for c in sheet["core_criteria"])
     diffs = "\n".join(f"- {d['name']}: {d['discriminator']}" for d in sheet["differentials"])

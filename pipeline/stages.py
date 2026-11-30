@@ -38,9 +38,20 @@ def facts():
         gen.update(run("facts-retry", "facts", [(str(d["id"]), orb.body(P.FACT_SYS, P.fact_user(d), P.FACT_SCHEMA, 8000)) for d in miss]))
     chk = run("factcheck", "factcheck", [(k, orb.body(P.FACT_CHECK_SYS, P.sheet_text(BYID[int(k)], v), P.FACT_CHECK_SCHEMA, 8000, reasoning="low"))
                                         for k, v in gen.items() if v])
-    bad = {k: v["errors"] for k, v in chk.items() if v and v["errors"]}
-    print(f"fact check: {len(bad)}/{len(chk)} sheets flagged, {sum(v is None for v in chk.values())} checker outputs missing")
-    fixes = run("factfix", "facts", [(k, orb.body(P.FACT_SYS, P.fact_user(BYID[int(k)]) + "\n\nA reviewer flagged these errors in an earlier draft; avoid them:\n" +
+    flagged = {k: v["errors"] for k, v in chk.items() if v and v["errors"]}
+    print(f"fact check: {len(flagged)}/{len(chk)} sheets flagged, {sum(v is None for v in chk.values())} checker outputs missing")
+    # a third family votes on each flag; only agreed flags are fixed
+    votes = run("factjudge", "factjudge", [(f"{k}_f{i}", orb.body(P.FLAG_SYS, P.flag_user(BYID[int(k)]["name"], e), P.FLAG_SCHEMA, 4000, reasoning="low"))
+                                            for k, errs in flagged.items() for i, e in enumerate(errs)])
+    bad = {}
+    for k, errs in flagged.items():
+        ok = [e for i, e in enumerate(errs) if (votes.get(f"{k}_f{i}") or {}).get("correct")]
+        if ok:
+            bad[k] = ok
+    n_flags = sum(map(len, flagged.values()))
+    print(f"flags confirmed by second checker: {sum(map(len, bad.values()))}/{n_flags}, sheets to fix: {len(bad)}")
+    save("factflags", {"flagged": flagged, "votes": votes})
+    fixes = run("factfix", "facts", [(k, orb.body(P.FACT_SYS, P.fact_user(BYID[int(k)]) + "\n\nA second reviewer flagged possible errors in an earlier draft. Reviewers are sometimes wrong. For each flag, apply it only if you are confident it is correct per DSM-5-TR; otherwise keep the original wording:\n" +
                                                   "\n".join(f"- {e['field']}: {e['problem']} -> {e['fix']}" for e in errs), P.FACT_SCHEMA, 3000))
                                        for k, errs in bad.items()])
     sheets = {k: (fixes.get(k) or v) for k, v in gen.items() if v}
@@ -306,6 +317,36 @@ def v0():
             try: f.result()
             except Exception as e: print("stage failed:", e, flush=True)
     build(); publish("v0: cases, groups, duel")
+
+
+def recheck():
+    """Re-check fact sheets with GLM, fix flagged ones, then re-audit or rewrite cases whose sheet changed."""
+    import shutil
+    old = load("facts")
+    shutil.copy(D / "facts.json", D / "facts_before_recheck.json")
+    facts()
+    new = load("facts")
+    changed = [k for k in new if new[k] != old.get(k)]
+    print("sheets changed:", len(changed), flush=True)
+    cs = load("cases")
+    hit = {k: c for k, c in cs.items() if k in changed}
+    gr = grade_cases("recheck-grade", MODELS["case"]["slug"], {c["id"]: c for c in hit.values()}) if hit else {}
+    bad = [k for k, c in hit.items() if c["id"] not in gr or not passes(gr[c["id"]])]
+    print(f"cases on changed sheets: {len(hit)}, now failing: {len(bad)}", flush=True)
+    if bad:
+        # rewrite those diagnoses from the corrected sheet; cases() keeps the best passing draft
+        keep = {k: c for k, c in cs.items() if k not in bad}
+        global DX
+        all_dx = DX
+        DX = [d for d in all_dx if str(d["id"]) in bad]
+        cases(3)
+        fresh = load("cases")
+        DX = all_dx
+        keep.update(fresh)
+        save("cases", keep)
+        explain()
+    build()
+    publish("fact sheets re-checked")
 
 
 def full():
