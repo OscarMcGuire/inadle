@@ -1,0 +1,418 @@
+{"t": 1796003980.438462, "stage": "smoke", "model": "deepseek/deepseek-v4.1-flash", "mode": "batch", "batch": "batch-1796003922-ZtMPlp9FHt6nVjvJ3Irq", "n": 1, "cost": null}
+{"t": 1796003995.040708, "stage": "smoke", "model": "deepseek/deepseek-v4.1-flash", "mode": "batch", "batch": "batch-1796003921-QxkhSD24nWVIodjCxiBc", "n": 1, "cost": null}
+{"t": 1796004239.4041972, "stage": "smoke", "model": "anthropic/claude-haiku-5.5", "mode": "batch", "batch": "batch-1796003922-dbx8THl76vMNXruts1Wk", "n": 1, "cost": null}
+{"t": 1796004255.5209322, "stage": "smoke", "model": "deepseek/deepseek-v4-flash-0731", "mode": "batch", "batch": "batch-1796003922-6o9opKSShkAqLFTp9dQ5", "n": 1, "cost": null}
+{"t": 1796004331.131831, "stage": "smoke", "model": "anthropic/claude-haiku-5.5", "mode": "batch", "batch": "batch-1796003922-XVraBiIIG0Axb8H46Z4B", "n": 1, "cost": null}
+{"t": 1796004376.913017, "stage": "smoke", "model": "deepseek/deepseek-v4-flash-0731", "mode": "batch", "batch": "batch-1796003921-ixhYbfDXfAte2JBADwb8", "n": 1, "cost": null}
+{"t": 1796004462.476609, "stage": "smoke", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796004389-sWyjKujh5r3h0yKv8PuC", "n": 1, "cost": null}
+{"t": 1796004782.884835, "stage": "smoke", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796004389-ITPZxVtMqphn6NxhMpR6", "n": 1, "cost": null}
+{"t": 1796005345.897013, "stage": "facts", "model": "anthropic/claude-haiku-5.5", "mode": "batch", "batch": "batch-1796005088-rKgj8AA4a8Y47ATUN1H5", "n": 134, "cost": null}
+{"t": 1796005421.92462, "stage": "factcheck", "model": "deepseek/deepseek-v4.1-flash", "mode": "batch", "batch": "batch-1796005346-cdcMbKfdiEcAO6VINDpT", "n": 127, "cost": null}
+{"t": 1796005857.913101, "stage": "facts-retry", "model": "anthropic/claude-haiku-5.5", "mode": "batch", "batch": "batch-1796005439-HXCXLMAXr1bl8yEeoADp", "n": 7, "cost": 0.00535805, "prompt_tokens": 5886, "completion_tokens": 20255}
+{"t": 1796006360.9490461, "stage": "factcheck", "model": "deepseek/deepseek-v4.1-flash", "mode": "batch", "batch": "batch-1796005858-X5hx53lfCJXyXkdslF4g", "n": 134, "cost": 0.157515302, "prompt_tokens": 121169, "completion_tokens": 1044868}
+{"t": 1796006780.075393, "stage": "factfix", "model": "anthropic/claude-haiku-5.5", "mode": "batch", "batch": "batch-1796006361-yFrdxi5w1PQXtyhZqwln", "n": 16, "cost": 0.01111305, "prompt_tokens": 20026, "completion_tokens": 40447}
+{"t": 1796006790.5362098, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1020, "completion_tokens": 762, "cost": 0.00035616}
+{"t": 1796006791.287231, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1028, "completion_tokens": 890, "cost": 0.00039312}
+{"t": 1796006792.109047, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1105, "completion_tokens": 1377, "cost": 0.00054026}
+{"t": 1796006793.525747, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1023, "completion_tokens": 1230, "cost": 0.00048762}
+{"t": 1796006793.6830919, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1025, "completion_tokens": 1707, "cost": 0.00062146}
+{"t": 1796006794.099526, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1102, "completion_tokens": 1299, "cost": 0.000518}
+{"t": 1796006794.474527, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1105, "completion_tokens": 1027, "cost": 0.00044226}
+{"t": 1796006795.4779441, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1102, "completion_tokens": 2167, "cost": 0.00076104}
+{"t": 1796006796.9736362, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1046, "completion_tokens": 1283, "cost": 0.00050568}
+{"t": 1796006801.547622, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1110, "completion_tokens": 1860, "cost": 0.0006762}
+{"t": 1796006801.845387, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1049, "completion_tokens": 1776, "cost": 0.00064414}
+{"t": 1796006803.64195, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 933, "completion_tokens": 1468, "cost": 0.00054166}
+{"t": 1796006804.170605, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1074, "completion_tokens": 931, "cost": 0.00041104}
+{"t": 1796006804.698381, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1150, "completion_tokens": 1989, "cost": 0.00071792}
+{"t": 1796006806.7955148, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 936, "completion_tokens": 1979, "cost": 0.00068516}
+{"t": 1796006809.138751, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1153, "completion_tokens": 2939, "cost": 0.00098434}
+{"t": 1796006810.726377, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1107, "completion_tokens": 1937, "cost": 0.00069734}
+{"t": 1796006812.032195, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 985, "completion_tokens": 1231, "cost": 0.00048258}
+{"t": 1796006812.765661, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1071, "completion_tokens": 1981, "cost": 0.00070462}
+{"t": 1796006813.283844, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1142, "completion_tokens": 1568, "cost": 0.00059892}
+{"t": 1796006819.910718, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1015, "completion_tokens": 2318, "cost": 0.00079114}
+{"t": 1796006820.425615, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 988, "completion_tokens": 3467, "cost": 0.00110908}
+{"t": 1796006820.56242, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1139, "completion_tokens": 1998, "cost": 0.0006837768}
+{"t": 1796006836.186651, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1012, "completion_tokens": 5918, "cost": 0.00179872}
+{"t": 1796006873.382654, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 1086, "completion_tokens": 8000, "cost": 0.020913724}
+{"t": 1796006877.3956952, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 1089, "completion_tokens": 8000, "cost": 0.010458113}
+{"t": 1796006880.957488, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 1099, "completion_tokens": 8000, "cost": 0.010462283}
+{"t": 1796006885.643094, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 1096, "completion_tokens": 8000, "cost": 0.020922064}
+{"t": 1796006885.663579, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 1028, "completion_tokens": 8000, "cost": 0.020865352}
+{"t": 1796006890.723758, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 998, "completion_tokens": 8000, "cost": 0.020840332}
+{"t": 1796006909.88955, "stage": "bake-grade-blind", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796006836-4zgdDtUXYG4H99mkvT62", "n": 23, "cost": 0.00089667, "prompt_tokens": 30833, "completion_tokens": 1423}
+{"t": 1796006958.3171551, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 1031, "completion_tokens": 8000, "cost": 0.020867854}
+{"t": 1796006968.596289, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 1001, "completion_tokens": 8000, "cost": 0.020842834}
+{"t": 1796006969.5639098, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 1051, "completion_tokens": 8000, "cost": 0.010442267}
+{"t": 1796006973.748448, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 1054, "completion_tokens": 8000, "cost": 0.020887036}
+{"t": 1796006979.806925, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 1155, "completion_tokens": 8000, "cost": 0.02097127}
+{"t": 1796006984.014843, "stage": "bake-grade-audit", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796006910-LucLLDdBDrLWi1J2i0L2", "n": 23, "cost": 0.0012785, "prompt_tokens": 27512, "completion_tokens": 2305}
+{"t": 1796006985.2536588, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 933, "completion_tokens": 8000, "cost": 0.010393061}
+{"t": 1796006988.927387, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 1152, "completion_tokens": 8000, "cost": 0.020360512}
+{"t": 1796007048.5665128, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 1083, "completion_tokens": 8000, "cost": 0.010455611}
+{"t": 1796007064.391825, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 1080, "completion_tokens": 8000, "cost": 0.02090872}
+{"t": 1796007067.0689468, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 1085, "completion_tokens": 8000, "cost": 0.02091289}
+{"t": 1796007067.447784, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 1082, "completion_tokens": 8000, "cost": 0.010455194}
+{"t": 1796007067.660724, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 936, "completion_tokens": 8000, "cost": 0.020585872}
+{"t": 1796007070.25481, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 982, "completion_tokens": 8000, "cost": 0.010413494}
+{"t": 1796007070.379578, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 985, "completion_tokens": 8000, "cost": 0.010414745}
+{"t": 1796007082.849557, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 1128, "completion_tokens": 8000, "cost": 0.020948752}
+{"t": 1796007085.5467231, "stage": "bake-case", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796006787-ky2EyqS7sBmoZ1Yh4FQ4", "n": 24, "cost": 0.02896702, "prompt_tokens": 28758, "completion_tokens": 156296}
+{"t": 1796007105.464548, "stage": "bake-case", "model": "anthropic/claude-haiku-5.5", "mode": "batch", "batch": "batch-1796006787-JkNxvXBUVudAhU1jr7tx", "n": 24, "cost": 0.0204591, "prompt_tokens": 48532, "completion_tokens": 72130}
+{"t": 1796007128.559277, "stage": "case", "model": "anthropic/claude-haiku-5.5", "mode": "batch", "batch": "batch-1796006830-Cx5LS3MbE6cI3CoEo1Vt", "n": 134, "cost": 0.1158722, "prompt_tokens": 265344, "completion_tokens": 410420}
+{"t": 1796007144.106247, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 1125, "completion_tokens": 8000, "cost": 0.02094625}
+{"t": 1796007149.27907, "stage": "duel", "model": "anthropic/claude-haiku-5.5", "mode": "batch", "batch": "batch-1796006830-6DlyE6EvuuBiHXD2jYG0", "n": 232, "cost": 0.10144695, "prompt_tokens": 377094, "completion_tokens": 330369}
+{"t": 1796007159.860926, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 1019, "completion_tokens": 8000, "cost": 0.020857846}
+{"t": 1796007162.5471628, "stage": "bake-case", "model": "tencent/hy4", "mode": "sync", "prompt_tokens": 1016, "completion_tokens": 8000, "cost": 0.010427672}
+{"t": 1796007166.4604092, "stage": "bake-case", "model": "deepseek/deepseek-v4.1-flash", "mode": "batch", "batch": "batch-1796006787-EbeBsVLRvXDWsbs4ABPl", "n": 24, "cost": 0.019054938, "prompt_tokens": 28018, "completion_tokens": 122561}
+{"t": 1796007179.766913, "stage": "bake-grade-blind", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796007105-Url315sTeEjgnoFh4wwO", "n": 24, "cost": 0.00092778, "prompt_tokens": 31848, "completion_tokens": 1769}
+{"t": 1796007204.017483, "stage": "case-grade-blind", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796007129-aoNTNDJj5Zjdh6m05Njt", "n": 131, "cost": 0.00484838, "prompt_tokens": 173546, "completion_tokens": 8538}
+{"t": 1796007223.910142, "stage": "duelcheck", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796007150-5lpccf71lPLsTlhr0VcT", "n": 232, "cost": 0.00386747, "prompt_tokens": 58489, "completion_tokens": 5239}
+{"t": 1796007249.4277499, "stage": "tiles", "model": "anthropic/claude-haiku-5.5", "mode": "batch", "batch": "batch-1796006829-fFwguTo69YO3ic1dwbJv", "n": 134, "cost": 0.0341866, "prompt_tokens": 216752, "completion_tokens": 93396}
+{"t": 1796007260.5438552, "stage": "bake-grade-blind", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796007166-Tn0El37ddcZ52AgTxCtJ", "n": 23, "cost": 0.00084625, "prompt_tokens": 30687, "completion_tokens": 1411}
+{"t": 1796007273.599075, "stage": "bake-grade-audit", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796007180-PQNSx6FNmbS2JjKrugk8", "n": 24, "cost": 0.00108648, "prompt_tokens": 28338, "completion_tokens": 2943}
+{"t": 1796007287.106584, "stage": "bake-case", "model": "deepseek/deepseek-v4-flash-0731", "mode": "batch", "batch": "batch-1796006787-WyL02dH331CKzk9QmO6O", "n": 24, "cost": 0.012475056, "prompt_tokens": 27634, "completion_tokens": 79277}
+{"t": 1796007299.523863, "stage": "case-grade-audit", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796007204-J3dGNic17AVGN9rCDsws", "n": 131, "cost": 0.00864615, "prompt_tokens": 149239, "completion_tokens": 15738}
+{"t": 1796007313.979743, "stage": "bake-grade-audit", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796007261-EWgaqfXqEOCpYGYuP0gT", "n": 23, "cost": 0.00106397, "prompt_tokens": 27313, "completion_tokens": 2932}
+{"t": 1796007324.477377, "stage": "tilecheck", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796007250-HyTkzBwvavuUt44otKKs", "n": 134, "cost": 0.01509745, "prompt_tokens": 165393, "completion_tokens": 38046}
+{"t": 1796007360.774821, "stage": "bake-grade-blind", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796007287-rw8mOyVH2svLlGUPavIb", "n": 24, "cost": 0.00084161, "prompt_tokens": 31543, "completion_tokens": 1375}
+{"t": 1796007413.7719092, "stage": "bake-grade-audit", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796007361-dHFcTFxFv2HNaFOY2Twv", "n": 24, "cost": 0.00105899, "prompt_tokens": 28033, "completion_tokens": 2875}
+{"t": 1796007484.0434299, "stage": "bake-grade-blind", "model": "deepseek/deepseek-v4.1-flash", "mode": "batch", "batch": "batch-1796007086-V1Kc8tYCq57U1tMLxUMf", "n": 14, "cost": 0.005206698, "prompt_tokens": 18422, "completion_tokens": 32653}
+{"t": 1796007559.312459, "stage": "bake-grade-audit", "model": "deepseek/deepseek-v4.1-flash", "mode": "batch", "batch": "batch-1796007484-5KPwuE2fHlBGbB1QyCl1", "n": 14, "cost": 0.00831605, "prompt_tokens": 16122, "completion_tokens": 52029}
+{"t": 1796007619.614805, "stage": "explain", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796007300-slbSclNsSIL39fkcZy9E", "n": 119, "cost": 0.03533787, "prompt_tokens": 138893, "completion_tokens": 164453}
+{"t": 1796007816.9915679, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1195, "completion_tokens": 105, "cost": 0.00023175}
+{"t": 1796007817.103551, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1205, "completion_tokens": 81, "cost": 9.7765e-05}
+{"t": 1796007817.118304, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1187, "completion_tokens": 83, "cost": 6.4102e-05}
+{"t": 1796007817.153495, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1174, "completion_tokens": 41, "cost": 0.00017625}
+{"t": 1796007817.2055411, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1179, "completion_tokens": 75, "cost": 0.00016998}
+{"t": 1796007817.2379332, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1205, "completion_tokens": 86, "cost": 0.00016024}
+{"t": 1796007817.746306, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1182, "completion_tokens": 109, "cost": 0.00013908}
+{"t": 1796007817.936088, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1187, "completion_tokens": 60, "cost": 0.00018358}
+{"t": 1796007818.1532748, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1188, "completion_tokens": 137, "cost": 0.0002467}
+{"t": 1796007818.220001, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1194, "completion_tokens": 81, "cost": 6.4028e-05}
+{"t": 1796007818.285058, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1168, "completion_tokens": 72, "cost": 6.128e-05}
+{"t": 1796007818.4247198, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1185, "completion_tokens": 104, "cost": 6.7882e-05}
+{"t": 1796007818.500298, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1194, "completion_tokens": 47, "cost": 0.00012156}
+{"t": 1796007819.7146828, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1195, "completion_tokens": 105, "cost": 0.0001749}
+{"t": 1796007819.714805, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1179, "completion_tokens": 74, "cost": 6.211e-05}
+{"t": 1796007819.73311, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1205, "completion_tokens": 52, "cost": 0.0001602}
+{"t": 1796007819.833739, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1188, "completion_tokens": 118, "cost": 7.0584e-05}
+{"t": 1796007819.866654, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1182, "completion_tokens": 105, "cost": 0.00017334}
+{"t": 1796007820.0135381, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1187, "completion_tokens": 138, "cost": 7.4222e-05}
+{"t": 1796007820.0577111, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1205, "completion_tokens": 165, "cost": 0.000116901}
+{"t": 1796007820.572903, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1174, "completion_tokens": 105, "cost": 0.00017238}
+{"t": 1796007820.767061, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1194, "completion_tokens": 54, "cost": 0.00015948}
+{"t": 1796007820.800514, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1168, "completion_tokens": 66, "cost": 9.0736e-05}
+{"t": 1796007820.860524, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1187, "completion_tokens": 101, "cost": 0.00017274}
+{"t": 1796007821.467856, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1194, "completion_tokens": 119, "cost": 0.00019088}
+{"t": 1796007821.505898, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1185, "completion_tokens": 281, "cost": 0.000219965}
+{"t": 1796007822.5510159, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1179, "completion_tokens": 69, "cost": 6.119e-05}
+{"t": 1796007822.672298, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1182, "completion_tokens": 90, "cost": 6.518e-05}
+{"t": 1796007822.732179, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1187, "completion_tokens": 93, "cost": 0.00017034}
+{"t": 1796007822.8957, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1205, "completion_tokens": 77, "cost": 0.000152705}
+{"t": 1796007822.977998, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1188, "completion_tokens": 104, "cost": 0.00018416}
+{"t": 1796007823.530328, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1187, "completion_tokens": 82, "cost": 9.5811e-05}
+{"t": 1796007823.575996, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1194, "completion_tokens": 75, "cost": 9.4586e-05}
+{"t": 1796007823.793163, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1174, "completion_tokens": 281, "cost": 0.00021881}
+{"t": 1796007823.912097, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1195, "completion_tokens": 76, "cost": 0.00010486}
+{"t": 1796007824.193674, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1205, "completion_tokens": 418, "cost": 0.000268645}
+{"t": 1796007824.2587311, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1168, "completion_tokens": 137, "cost": 7.324e-05}
+{"t": 1796007824.503592, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1194, "completion_tokens": 315, "cost": 0.00023247}
+{"t": 1796007824.7316842, "stage": "calibrate", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1185, "completion_tokens": 79, "cost": 0.00021725}
+{"t": 1796007832.364359, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1170, "completion_tokens": 1076, "cost": 0.0009872}
+{"t": 1796007832.575246, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1176, "completion_tokens": 1108, "cost": 0.0010108}
+{"t": 1796007832.7264, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1182, "completion_tokens": 1117, "cost": 0.0010183}
+{"t": 1796007832.8213902, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1179, "completion_tokens": 1602, "cost": 0.00218088}
+{"t": 1796007833.948298, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1193, "completion_tokens": 3398, "cost": 0.005544375}
+{"t": 1796007838.0638442, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1180, "completion_tokens": 2682, "cost": 0.0019675}
+{"t": 1796007838.770441, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1183, "completion_tokens": 1048, "cost": 0.000653369}
+{"t": 1796007839.147827, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1199, "completion_tokens": 2921, "cost": 0.002161665}
+{"t": 1796007840.68996, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1280, "completion_tokens": 1995, "cost": 0.0011511}
+{"t": 1796007850.004545, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1160, "completion_tokens": 2582, "cost": 0.0015714}
+{"t": 1796007850.565988, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1287, "completion_tokens": 4495, "cost": 0.00240194}
+{"t": 1796007855.541685, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1165, "completion_tokens": 5000, "cost": 0.003119995}
+{"t": 1796007856.267092, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1186, "completion_tokens": 5000, "cost": 0.003293068}
+{"t": 1796007860.215561, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1170, "completion_tokens": 872, "cost": 0.0010641392}
+{"t": 1796007861.6571798, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1179, "completion_tokens": 1409, "cost": 0.000957588}
+{"t": 1796007864.904159, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1180, "completion_tokens": 2046, "cost": 0.001349044}
+{"t": 1796007864.9865978, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1193, "completion_tokens": 2143, "cost": 0.001242132}
+{"t": 1796007865.680322, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1176, "completion_tokens": 1567, "cost": 0.000964048}
+{"t": 1796007866.80979, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1294, "completion_tokens": 1101, "cost": 0.000615924}
+{"t": 1796007871.752671, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1199, "completion_tokens": 2429, "cost": 0.001483617}
+{"t": 1796007876.3477309, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1260, "completion_tokens": 2069, "cost": 0.0028608}
+{"t": 1796007876.539259, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1160, "completion_tokens": 2378, "cost": 0.001583828}
+{"t": 1796007878.598778, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1165, "completion_tokens": 5000, "cost": 0.002860623}
+{"t": 1796007883.339467, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1169, "completion_tokens": 4836, "cost": 0.003223107}
+{"t": 1796007885.160772, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1186, "completion_tokens": 3181, "cost": 0.001933478}
+{"t": 1796007888.1637619, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1182, "completion_tokens": 5000, "cost": 0.003024466}
+{"t": 1796007892.16875, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1281, "completion_tokens": 942, "cost": 0.000534864}
+{"t": 1796007893.7484539, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1179, "completion_tokens": 1294, "cost": 0.000755811}
+{"t": 1796007895.549037, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1176, "completion_tokens": 1750, "cost": 0.001178668}
+{"t": 1796007895.564051, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1193, "completion_tokens": 1183, "cost": 0.000735399}
+{"t": 1796007901.8539698, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1294, "completion_tokens": 2124, "cost": 0.001097472}
+{"t": 1796007902.815097, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1199, "completion_tokens": 2354, "cost": 0.001426457}
+{"t": 1796007903.602356, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1169, "completion_tokens": 2196, "cost": 0.00119436}
+{"t": 1796007907.674995, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1180, "completion_tokens": 4294, "cost": 0.002456862}
+{"t": 1796007910.41793, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1271, "completion_tokens": 1789, "cost": 0.000957164}
+{"t": 1796007910.4180832, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1182, "completion_tokens": 5000, "cost": 0.003292308}
+{"t": 1796007911.2702138, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1176, "completion_tokens": 2289, "cost": 0.001397248}
+{"t": 1796007919.339046, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1165, "completion_tokens": 5000, "cost": 0.003010555}
+{"t": 1796007921.7823098, "stage": "calibrate", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1186, "completion_tokens": 5000, "cost": 0.003334662}
+{"t": 1796007943.976991, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1038, "completion_tokens": 33, "cost": 4.9668e-05}
+{"t": 1796007944.127831, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1101, "completion_tokens": 26, "cost": 5.0002e-05}
+{"t": 1796007944.2902122, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1033, "completion_tokens": 119, "cost": 6.5282e-05}
+{"t": 1796007944.364439, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1077, "completion_tokens": 61, "cost": 0.00019205}
+{"t": 1796007944.495409, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1122, "completion_tokens": 37, "cost": 0.00016781}
+{"t": 1796007944.4955, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1054, "completion_tokens": 23, "cost": 0.00015423}
+{"t": 1796007944.495589, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1013, "completion_tokens": 23, "cost": 0.00014849}
+{"t": 1796007944.535545, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1011, "completion_tokens": 20, "cost": 9.102e-05}
+{"t": 1796007945.236091, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1066, "completion_tokens": 134, "cost": 6.8404e-05}
+{"t": 1796007945.2361448, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1124, "completion_tokens": 53, "cost": 0.00013604}
+{"t": 1796007945.306586, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1153, "completion_tokens": 41, "cost": 5.4946e-05}
+{"t": 1796007945.401071, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1041, "completion_tokens": 51, "cost": 5.2338e-05}
+{"t": 1796007945.437479, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1091, "completion_tokens": 40, "cost": 0.00014692}
+{"t": 1796007945.661035, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1064, "completion_tokens": 45, "cost": 5.1944e-05}
+{"t": 1796007945.750746, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1014, "completion_tokens": 30, "cost": 9.434e-05}
+{"t": 1796007945.970269, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1135, "completion_tokens": 29, "cost": 7.9711e-05}
+{"t": 1796007946.147865, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1110, "completion_tokens": 33, "cost": 0.000183}
+{"t": 1796007946.1531389, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1038, "completion_tokens": 25, "cost": 7.2702e-05}
+{"t": 1796007946.200777, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1087, "completion_tokens": 27, "cost": 4.41375e-05}
+{"t": 1796007946.386255, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1084, "completion_tokens": 18, "cost": 4.7816e-05}
+{"t": 1796007946.5978491, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1061, "completion_tokens": 41, "cost": 0.00013962}
+{"t": 1796007946.597918, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1105, "completion_tokens": 30, "cost": 0.00012984}
+{"t": 1796007946.957013, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1012, "completion_tokens": 30, "cost": 4.7256e-05}
+{"t": 1796007947.120557, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1035, "completion_tokens": 26, "cost": 0.00015244}
+{"t": 1796007947.14676, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1083, "completion_tokens": 32, "cost": 5.0606e-05}
+{"t": 1796007947.406573, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1130, "completion_tokens": 98, "cost": 0.000165}
+{"t": 1796007947.69594, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1107, "completion_tokens": 66, "cost": 5.1635e-05}
+{"t": 1796007947.846405, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1059, "completion_tokens": 220, "cost": 0.000185995}
+{"t": 1796007947.877134, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1038, "completion_tokens": 38, "cost": 7.5822e-05}
+{"t": 1796007948.040663, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1013, "completion_tokens": 53, "cost": 5.153e-05}
+{"t": 1796007948.073409, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1136, "completion_tokens": 75, "cost": 0.0002079}
+{"t": 1796007948.189604, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1015, "completion_tokens": 29, "cost": 4.7198e-05}
+{"t": 1796007948.1896791, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1063, "completion_tokens": 45, "cost": 5.1902e-05}
+{"t": 1796007948.310124, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1087, "completion_tokens": 36, "cost": 0.00014124}
+{"t": 1796007948.528044, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1117, "completion_tokens": 35, "cost": 0.00014454}
+{"t": 1796007948.7422972, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1143, "completion_tokens": 39, "cost": 8.2631e-05}
+{"t": 1796007948.7694001, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1036, "completion_tokens": 30, "cost": 7.3772e-05}
+{"t": 1796007948.860727, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1029, "completion_tokens": 28, "cost": 5.2234e-05}
+{"t": 1796007948.996063, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1058, "completion_tokens": 31, "cost": 0.00013626}
+{"t": 1796007949.275718, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1081, "completion_tokens": 31, "cost": 0.00017765}
+{"t": 1796007949.344563, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1127, "completion_tokens": 31, "cost": 0.00014764}
+{"t": 1796007949.481351, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1065, "completion_tokens": 21, "cost": 7.3497e-05}
+{"t": 1796007949.591936, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1041, "completion_tokens": 36, "cost": 0.00017415}
+{"t": 1796007949.741714, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1103, "completion_tokens": 50, "cost": 0.00015236}
+{"t": 1796007949.8220742, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1015, "completion_tokens": 37, "cost": 0.0001366}
+{"t": 1796007949.904214, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1099, "completion_tokens": 58, "cost": 5.5806e-05}
+{"t": 1796007949.985845, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1153, "completion_tokens": 23, "cost": 5.1634e-05}
+{"t": 1796007950.06806, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1124, "completion_tokens": 25, "cost": 0.00016461}
+{"t": 1796007950.4367218, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1059, "completion_tokens": 61, "cost": 5.4934e-05}
+{"t": 1796007950.594177, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1010, "completion_tokens": 47, "cost": 6.6272e-05}
+{"t": 1796007950.626462, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1083, "completion_tokens": 46, "cost": 5.2926e-05}
+{"t": 1796007950.668233, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1108, "completion_tokens": 37, "cost": 0.0001847}
+{"t": 1796007950.794996, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1135, "completion_tokens": 41, "cost": 5.419e-05}
+{"t": 1796007951.023214, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1039, "completion_tokens": 68, "cost": 5.5382e-05}
+{"t": 1796007951.099205, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1035, "completion_tokens": 30, "cost": 0.0001332}
+{"t": 1796007951.177438, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1017, "completion_tokens": 50, "cost": 6.8312e-05}
+{"t": 1796007951.596618, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1142, "completion_tokens": 37, "cost": 0.00014814}
+{"t": 1796007951.865352, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1066, "completion_tokens": 30, "cost": 7.5466e-05}
+{"t": 1796007951.899164, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1087, "completion_tokens": 112, "cost": 6.5238e-05}
+{"t": 1796007951.955051, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1039, "completion_tokens": 51, "cost": 7.9007e-05}
+{"t": 1796007952.212401, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1089, "completion_tokens": 69, "cost": 8.6321e-05}
+{"t": 1796007952.220893, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1016, "completion_tokens": 125, "cost": 6.4904e-05}
+{"t": 1796007952.3608162, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1117, "completion_tokens": 21, "cost": 7.6621e-05}
+{"t": 1796007952.692992, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1018, "completion_tokens": 34, "cost": 7.3562e-05}
+{"t": 1796007952.7281191, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1114, "completion_tokens": 39, "cost": 0.0001866}
+{"t": 1796007952.91914, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1041, "completion_tokens": 58, "cost": 0.000132728}
+{"t": 1796007953.049223, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1087, "completion_tokens": 29, "cost": 0.00013914}
+{"t": 1796007953.075857, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1142, "completion_tokens": 92, "cost": 6.3868e-05}
+{"t": 1796007953.225983, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1063, "completion_tokens": 50, "cost": 0.00014256}
+{"t": 1796007953.292198, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1108, "completion_tokens": 53, "cost": 5.552e-05}
+{"t": 1796007953.4864519, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1133, "completion_tokens": 28, "cost": 7.9341e-05}
+{"t": 1796007953.487241, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1012, "completion_tokens": 19, "cost": 4.5232e-05}
+{"t": 1796007953.790785, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1073, "completion_tokens": 26, "cost": 7.4961e-05}
+{"t": 1796007953.840599, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1050, "completion_tokens": 26, "cost": 4.8116e-05}
+{"t": 1796007953.940254, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1030, "completion_tokens": 48, "cost": 0.000138}
+{"t": 1796007953.9521, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1060, "completion_tokens": 24, "cost": 0.00015536}
+{"t": 1796007954.308487, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1116, "completion_tokens": 22, "cost": 7.6796e-05}
+{"t": 1796007954.3147058, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1094, "completion_tokens": 30, "cost": 0.00014028}
+{"t": 1796007954.659874, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1015, "completion_tokens": 50, "cost": 0.00017725}
+{"t": 1796007954.734325, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1129, "completion_tokens": 31, "cost": 0.00014478}
+{"t": 1796007954.802048, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1038, "completion_tokens": 127, "cost": 9.7182e-05}
+{"t": 1796007954.803828, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1078, "completion_tokens": 38, "cost": 0.00014076}
+{"t": 1796007955.008235, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1104, "completion_tokens": 89, "cost": 6.172e-05}
+{"t": 1796007955.508513, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1098, "completion_tokens": 24, "cost": 4.9764e-05}
+{"t": 1796007955.681228, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1137, "completion_tokens": 42, "cost": 0.00014904}
+{"t": 1796007955.703464, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1044, "completion_tokens": 89, "cost": 0.00013988}
+{"t": 1796007955.889241, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1167, "completion_tokens": 77, "cost": 6.2158e-05}
+{"t": 1796007956.029771, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1017, "completion_tokens": 77, "cost": 5.6114e-05}
+{"t": 1796007956.0562618, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1019, "completion_tokens": 291, "cost": 0.000205935}
+{"t": 1796007956.218464, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1076, "completion_tokens": 34, "cost": 3.75e-05}
+{"t": 1796007956.360748, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1060, "completion_tokens": 77, "cost": 0.0001233}
+{"t": 1796007956.563212, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1040, "completion_tokens": 57, "cost": 0.0001419}
+{"t": 1796007957.084609, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1091, "completion_tokens": 60, "cost": 0.00019365}
+{"t": 1796007957.161535, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1065, "completion_tokens": 77, "cost": 8.4872e-05}
+{"t": 1796007957.8207822, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1145, "completion_tokens": 70, "cost": 0.00012405}
+{"t": 1796007957.975017, "stage": "calibrate2", "model": "z-ai/glm-5.3-flash", "mode": "sync", "prompt_tokens": 1119, "completion_tokens": 63, "cost": 0.0001495125}
+{"t": 1796007960.766795, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1027, "completion_tokens": 597, "cost": 0.00058318}
+{"t": 1796007962.356134, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1112, "completion_tokens": 678, "cost": 0.00066432}
+{"t": 1796007963.691369, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1152, "completion_tokens": 478, "cost": 0.00037724}
+{"t": 1796007964.108314, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1067, "completion_tokens": 1045, "cost": 0.0009449}
+{"t": 1796007965.041665, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1143, "completion_tokens": 359, "cost": 0.0007737}
+{"t": 1796007966.5169358, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1140, "completion_tokens": 501, "cost": 0.000359978}
+{"t": 1796007966.952621, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1002, "completion_tokens": 1997, "cost": 0.001153833}
+{"t": 1796007967.4671512, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1108, "completion_tokens": 2290, "cost": 0.0030804}
+{"t": 1796007967.790304, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1110, "completion_tokens": 679, "cost": 0.000492558}
+{"t": 1796007971.769928, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1100, "completion_tokens": 3000, "cost": 0.001632}
+{"t": 1796007971.818356, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1190, "completion_tokens": 3000, "cost": 0.0016428}
+{"t": 1796007972.535435, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1102, "completion_tokens": 591, "cost": 0.000370826}
+{"t": 1796007973.24299, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1032, "completion_tokens": 1207, "cost": 0.000707433}
+{"t": 1796007974.408823, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1031, "completion_tokens": 405, "cost": 0.000299652}
+{"t": 1796007974.467652, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1079, "completion_tokens": 885, "cost": 0.000642137}
+{"t": 1796007975.588964, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1055, "completion_tokens": 1422, "cost": 0.001517175}
+{"t": 1796007975.753345, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1008, "completion_tokens": 555, "cost": 0.000351704}
+{"t": 1796007976.244041, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1127, "completion_tokens": 798, "cost": 0.000550558}
+{"t": 1796007977.164106, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1056, "completion_tokens": 533, "cost": 0.000343448}
+{"t": 1796007977.770365, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1080, "completion_tokens": 492, "cost": 0.00030916}
+{"t": 1796007977.871357, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1101, "completion_tokens": 456, "cost": 0.000323318}
+{"t": 1796007978.268229, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1022, "completion_tokens": 3000, "cost": 0.00204264}
+{"t": 1796007978.445817, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1126, "completion_tokens": 357, "cost": 0.000232898}
+{"t": 1796007979.2566662, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1104, "completion_tokens": 3000, "cost": 0.001542624}
+{"t": 1796007981.080011, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1196, "completion_tokens": 266, "cost": 0.000227895}
+{"t": 1796007981.6229398, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1172, "completion_tokens": 262, "cost": 0.000224055}
+{"t": 1796007982.8404539, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1027, "completion_tokens": 913, "cost": 0.0008445}
+{"t": 1796007983.344821, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1053, "completion_tokens": 592, "cost": 0.001282875}
+{"t": 1796007983.98086, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1123, "completion_tokens": 758, "cost": 0.00057088}
+{"t": 1796007985.23804, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1050, "completion_tokens": 1399, "cost": 0.000956058}
+{"t": 1796007986.171504, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1101, "completion_tokens": 178, "cost": 0.000169395}
+{"t": 1796007987.255808, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1049, "completion_tokens": 217, "cost": 0.000389595}
+{"t": 1796007988.2036312, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1027, "completion_tokens": 405, "cost": 0.0004889}
+{"t": 1796007989.1381261, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1076, "completion_tokens": 1030, "cost": 0.000643708}
+{"t": 1796007989.5894332, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1171, "completion_tokens": 333, "cost": 0.000217164}
+{"t": 1796007990.490428, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1129, "completion_tokens": 1018, "cost": 0.000629807}
+{"t": 1796007991.7860749, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1094, "completion_tokens": 411, "cost": 0.000315522}
+{"t": 1796007992.250701, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1103, "completion_tokens": 1237, "cost": 0.000823688}
+{"t": 1796007993.639132, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1117, "completion_tokens": 598, "cost": 0.000388731}
+{"t": 1796007993.689076, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1132, "completion_tokens": 168, "cost": 0.000165255}
+{"t": 1796007993.912128, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1057, "completion_tokens": 258, "cost": 0.000178551}
+{"t": 1796007994.63278, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1030, "completion_tokens": 2943, "cost": 0.001691643}
+{"t": 1796007995.223722, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1091, "completion_tokens": 589, "cost": 0.00046922}
+{"t": 1796007995.388895, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1003, "completion_tokens": 3000, "cost": 0.001818189}
+{"t": 1796007995.583127, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1146, "completion_tokens": 300, "cost": 0.000198978}
+{"t": 1796007995.693365, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1005, "completion_tokens": 3000, "cost": 0.002728557}
+{"t": 1796007997.230083, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1116, "completion_tokens": 508, "cost": 0.000322468}
+{"t": 1796007997.452959, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1091, "completion_tokens": 326, "cost": 0.000259702}
+{"t": 1796007998.6556869, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1167, "completion_tokens": 285, "cost": 0.000219635}
+{"t": 1796007998.697782, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1116, "completion_tokens": 439, "cost": 0.000293228}
+{"t": 1796007999.928069, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1029, "completion_tokens": 330, "cost": 0.000210021}
+{"t": 1796008000.997966, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1077, "completion_tokens": 387, "cost": 0.000273908}
+{"t": 1796008001.122292, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1008, "completion_tokens": 533, "cost": 0.00041342}
+{"t": 1796008001.266171, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1111, "completion_tokens": 868, "cost": 0.001074868}
+{"t": 1796008001.309078, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1050, "completion_tokens": 368, "cost": 0.00024383}
+{"t": 1796008002.266977, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1026, "completion_tokens": 837, "cost": 0.000558448}
+{"t": 1796008003.872274, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1104, "completion_tokens": 637, "cost": 0.000383691}
+{"t": 1796008004.788318, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1130, "completion_tokens": 511, "cost": 0.00032571}
+{"t": 1796008005.5551271, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1007, "completion_tokens": 3000, "cost": 0.001722789}
+{"t": 1796008008.087689, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1108, "completion_tokens": 729, "cost": 0.000502098}
+{"t": 1796008008.361907, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1007, "completion_tokens": 1433, "cost": 0.000963292}
+{"t": 1796008008.723778, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1057, "completion_tokens": 956, "cost": 0.00073868}
+{"t": 1796008009.8997009, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1078, "completion_tokens": 281, "cost": 0.000397176}
+{"t": 1796008010.0324638, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1080, "completion_tokens": 1442, "cost": 0.000838902}
+{"t": 1796008010.6178272, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1133, "completion_tokens": 1121, "cost": 0.000659598}
+{"t": 1796008011.974905, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1119, "completion_tokens": 706, "cost": 0.000882868}
+{"t": 1796008012.408169, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1008, "completion_tokens": 1050, "cost": 0.00077532}
+{"t": 1796008012.676883, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1123, "completion_tokens": 347, "cost": 0.000238749}
+{"t": 1796008012.70863, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1099, "completion_tokens": 385, "cost": 0.000277928}
+{"t": 1796008013.704292, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1031, "completion_tokens": 1048, "cost": 0.00077852}
+{"t": 1796008014.650924, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1064, "completion_tokens": 281, "cost": 0.000220908}
+{"t": 1796008015.278677, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1085, "completion_tokens": 376, "cost": 0.00031892}
+{"t": 1796008015.2878048, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1140, "completion_tokens": 175, "cost": 0.000169935}
+{"t": 1796008015.802366, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1206, "completion_tokens": 304, "cost": 0.00029672}
+{"t": 1796008015.802461, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1001, "completion_tokens": 3000, "cost": 0.001939768}
+{"t": 1796008015.883778, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1003, "completion_tokens": 1087, "cost": 0.000737632}
+{"t": 1796008015.9230049, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1030, "completion_tokens": 3000, "cost": 0.001723962}
+{"t": 1796008018.1636548, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1193, "completion_tokens": 231, "cost": 0.000206715}
+{"t": 1796008019.1066701, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1069, "completion_tokens": 923, "cost": 0.0014283}
+{"t": 1796008019.610741, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1118, "completion_tokens": 428, "cost": 0.00040808}
+{"t": 1796008020.679904, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1128, "completion_tokens": 1112, "cost": 0.000601504}
+{"t": 1796008021.409524, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1165, "completion_tokens": 358, "cost": 0.000228944}
+{"t": 1796008022.312196, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1006, "completion_tokens": 1369, "cost": 0.000927678}
+{"t": 1796008024.605364, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1035, "completion_tokens": 1245, "cost": 0.001155807}
+{"t": 1796008024.610147, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1051, "completion_tokens": 1609, "cost": 0.001094853}
+{"t": 1796008026.6338649, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1031, "completion_tokens": 552, "cost": 0.000885345}
+{"t": 1796008027.3687859, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1222, "completion_tokens": 876, "cost": 0.000577535}
+{"t": 1796008027.529089, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1008, "completion_tokens": 1055, "cost": 0.00077882}
+{"t": 1796008027.587301, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1154, "completion_tokens": 1094, "cost": 0.000649584}
+{"t": 1796008029.228943, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1132, "completion_tokens": 197, "cost": 0.000137516}
+{"t": 1796008029.56144, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1056, "completion_tokens": 595, "cost": 0.000407168}
+{"t": 1796008031.047366, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1106, "completion_tokens": 490, "cost": 0.000322798}
+{"t": 1796008031.533854, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1089, "completion_tokens": 1748, "cost": 0.001075847}
+{"t": 1796008032.351338, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1010, "completion_tokens": 3000, "cost": 0.002004918}
+{"t": 1796008033.800181, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1081, "completion_tokens": 857, "cost": 0.000563512}
+{"t": 1796008037.5650518, "stage": "calibrate2", "model": "deepseek/deepseek-v4.1-flash", "mode": "sync", "prompt_tokens": 1021, "completion_tokens": 2875, "cost": 0.001862168}
+{"t": 1796008098.78912, "stage": "factcheck", "model": "deepseek/deepseek-v4.1-flash", "mode": "batch", "batch": "batch-1796007711-1M3eRn1rBBUQZhVKHUej", "n": 134, "cost": 0.1492789, "prompt_tokens": 121169, "completion_tokens": 954803}
+{"t": 1796010060.9980748, "stage": "factfix", "model": "anthropic/claude-haiku-5.5", "mode": "batch", "batch": "batch-1796008099-4fdDTYTmzqFkWapPedso", "n": 49, "cost": 0.03439585, "prompt_tokens": 57082, "completion_tokens": 126167}
+{"t": 1796010137.7266188, "stage": "tiles", "model": "deepseek/deepseek-v4.1-flash", "mode": "batch", "batch": "batch-1796010062-L6jCNS9cDffK8LMHECtL", "n": 134, "cost": 0.086333, "prompt_tokens": 121249, "completion_tokens": 535137}
+{"t": 1796010213.026885, "stage": "tilecheck", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796010138-shhZOtB14gLCcGHSHRh3", "n": 94, "cost": 0.00634488, "prompt_tokens": 115796, "completion_tokens": 24474}
+{"t": 1796010401.448838, "stage": "duel", "model": "deepseek/deepseek-v4.1-flash", "mode": "batch", "batch": "batch-1796010062-mK5ilZuuXIc7T8iFXMyA", "n": 240, "cost": 0.070315396, "prompt_tokens": 223746, "completion_tokens": 425904}
+{"t": 1796010476.527989, "stage": "duelcheck", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796010402-V4GOpakwngLDpZnlSxpd", "n": 240, "cost": 0.00377503, "prompt_tokens": 56759, "completion_tokens": 5206}
+{"t": 1796011538.493382, "stage": "case", "model": "anthropic/claude-haiku-5.5", "mode": "batch", "batch": "batch-1796010062-0EjcxF9N4dElxRGXYCri", "n": 402, "cost": 0.4168722, "prompt_tokens": 858639, "completion_tokens": 1495761}
+{"t": 1796011738.558045, "stage": "explain", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796011542-bqfm6yAgZruHrkBVrC6y", "n": 39, "cost": 0.01120991, "prompt_tokens": 44903, "completion_tokens": 51966}
+{"t": 1796012426.8719869, "stage": "tiles", "model": "anthropic/claude-haiku-5.5", "mode": "batch", "batch": "batch-1796011355-vLpRECgrPLR1uy2OeqsU", "n": 134, "cost": 0.01555195, "prompt_tokens": 217519, "completion_tokens": 18704}
+{"t": 1796012483.1690009, "stage": "tilecheck", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796012427-jJmwCQlAKNruE0usnKRd", "n": 134, "cost": 0.01101009, "prompt_tokens": 165075, "completion_tokens": 36817}
+{"t": 1796012504.179832, "stage": "case-grade-solve", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796012097-PVubETR86PilJaMcGmng", "n": 2388, "cost": 0.07193563, "prompt_tokens": 2881593, "completion_tokens": 142371}
+{"t": 1796012581.221725, "stage": "case-grade-audit", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796012505-1FbPwUvBesC51h37oKi6", "n": 398, "cost": 0.02517781, "prompt_tokens": 461419, "completion_tokens": 69447}
+{"t": 1796013042.507815, "stage": "explain", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796012581-ld9HiXzWSNTwY9eY3in7", "n": 128, "cost": 0.04794075, "prompt_tokens": 152213, "completion_tokens": 235889}
+{"t": 1796014050.97121, "stage": "factcheck", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796013955-TPhdEs2QiTkiS8T4RAQC", "n": 134, "cost": 0.01124033, "prompt_tokens": 123679, "completion_tokens": 28091}
+{"t": 1796014571.591964, "stage": "factfix", "model": "anthropic/claude-haiku-5.5", "mode": "batch", "batch": "batch-1796014071-BDXxoixssDRihoE7UtSD", "n": 44, "cost": 0.03371705, "prompt_tokens": 49416, "completion_tokens": 124985}
+{"t": 1796020215.207351, "stage": "factjudge", "model": "deepseek/deepseek-v4-flash-0731", "mode": "batch", "batch": "batch-1796014597-Mo87qI2vlQPsi3IKAa6N", "n": 58, "cost": 0.00827064, "prompt_tokens": 14460, "completion_tokens": 52615}
+{"t": 1796021415.15554, "stage": "factfix", "model": "anthropic/claude-haiku-5.5", "mode": "batch", "batch": "batch-1796020216-3zMYZSWe5pnWyXefhXwK", "n": 2, "cost": 0.0012901, "prompt_tokens": 2087, "completion_tokens": 4743}
+{"t": 1796033056.026345, "stage": "recheck-grade-audit", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796028688-v21wXTIqtwGcu0KWxFQT", "n": 49, "cost": 0.00375904, "prompt_tokens": 54782, "completion_tokens": 8397}
+{"t": 1796042845.0001862, "stage": "cachetest", "model": "anthropic/claude-haiku-5.5", "mode": "batch", "batch": "batch-1796042317-6rTYhtNufKgcxV7uJp33", "n": 6, "cost": 0.005439772, "prompt_tokens": 13054, "completion_tokens": 20653}
+{"t": 1796054803.179252, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1136, "completion_tokens": 1326, "cost": 0.0004776352}
+{"t": 1796054805.901392, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1134, "completion_tokens": 2069, "cost": 0.0006853952}
+{"t": 1796054809.9352021, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1213, "completion_tokens": 2290, "cost": 0.00081102}
+{"t": 1796054812.69453, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1215, "completion_tokens": 2216, "cost": 0.00079058}
+{"t": 1796054813.939924, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1216, "completion_tokens": 2604, "cost": 0.00089936}
+{"t": 1796054818.7565958, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1138, "completion_tokens": 1923, "cost": 0.00069776}
+{"t": 1796054823.490568, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1130, "completion_tokens": 2547, "cost": 0.00087136}
+{"t": 1796054824.1935492, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1213, "completion_tokens": 3727, "cost": 0.0010509352}
+{"t": 1796057144.791331, "stage": "bake-case", "model": "deepseek/deepseek-v4-flash-0731", "mode": "batch", "batch": "batch-1796054784-pbVgPosaQDDrTR7Bqgtm", "n": 24, "cost": 0.015431952, "prompt_tokens": 30154, "completion_tokens": 99419}
+{"t": 1796061018.1166751, "stage": "case", "model": "anthropic/claude-haiku-5.5", "mode": "batch", "batch": "batch-1796054662-9Z4pe3wPu96aFeenb467", "n": 402, "cost": 0.390078475, "prompt_tokens": 854877, "completion_tokens": 1501560}
+{"t": 1796062612.836256, "stage": "bake-grade-solve", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796057146-wvaL8VHIRTE7vmC1T8xW", "n": 132, "cost": 0.00340893, "prompt_tokens": 148001, "completion_tokens": 7616}
+{"t": 1796062614.378198, "stage": "case-grade-solve", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796061020-ph6e3M60SK7g9aWBPE1J", "n": 2382, "cost": 0.06885365, "prompt_tokens": 2817673, "completion_tokens": 141620}
+{"t": 1796065302.233195, "stage": "bake-case", "model": "deepseek/deepseek-v4.1-flash", "mode": "batch", "batch": "batch-1796054784-GEPcrm6ifzxtiLV28BnD", "n": 24, "cost": 0.022887496, "prompt_tokens": 30538, "completion_tokens": 148606}
+{"t": 1796065302.25031, "stage": "bake-case", "model": "anthropic/claude-haiku-5.5", "mode": "batch", "batch": "batch-1796054784-oCQzbhAkJwd0xtXSJRuw", "n": 24, "cost": 0.022168805, "prompt_tokens": 52094, "completion_tokens": 87088}
+{"t": 1796065303.131298, "stage": "case", "model": "anthropic/claude-haiku-5.5", "mode": "batch", "batch": "batch-1796054662-9Z4pe3wPu96aFeenb467", "n": 402, "cost": 0.390078475, "prompt_tokens": 854877, "completion_tokens": 1501560}
+{"t": 1796065330.146667, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1264, "completion_tokens": 1617, "cost": 0.00062972}
+{"t": 1796065335.649674, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1261, "completion_tokens": 1466, "cost": 0.00058702}
+{"t": 1796065345.596986, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1043, "completion_tokens": 1932, "cost": 0.00068698}
+{"t": 1796065349.5005891, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1047, "completion_tokens": 1639, "cost": 0.0005528152}
+{"t": 1796065353.340323, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1155, "completion_tokens": 1291, "cost": 0.00052318}
+{"t": 1796065370.216977, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1153, "completion_tokens": 4312, "cost": 0.00136878}
+{"t": 1796065372.702794, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1218, "completion_tokens": 3597, "cost": 0.0011249952}
+{"t": 1796065375.180938, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1182, "completion_tokens": 2681, "cost": 0.0008634752}
+{"t": 1796065377.244076, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1099, "completion_tokens": 2268, "cost": 0.0007362152}
+{"t": 1796065380.345509, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1220, "completion_tokens": 4025, "cost": 0.0012978}
+{"t": 1796065383.548028, "stage": "bake-grade-audit", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796065309-2HH2DtmX7Hbi8YsTHCvm", "n": 22, "cost": 0.00150321, "prompt_tokens": 24757, "completion_tokens": 4148}
+{"t": 1796065383.575532, "stage": "bake-grade-solve", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796065308-EyV2vOQCHJ8lrArxtbmz", "n": 102, "cost": 0.00256285, "prompt_tokens": 120649, "completion_tokens": 6316}
+{"t": 1796065383.688181, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1096, "completion_tokens": 1955, "cost": 0.0006481552}
+{"t": 1796065387.939144, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1185, "completion_tokens": 2838, "cost": 0.0009078552}
+{"t": 1796065393.159702, "stage": "bake-grade-solve", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796065303-wlfEsGsPgZ2p8NJsg5Ic", "n": 126, "cost": 0.0037676, "prompt_tokens": 149774, "completion_tokens": 7769}
+{"t": 1796065394.359152, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1253, "completion_tokens": 2873, "cost": 0.0009271752}
+{"t": 1796065409.736882, "stage": "case-grade-audit", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796065313-Cb9zCEj8zKMxKdu9vbdI", "n": 397, "cost": 0.02316791, "prompt_tokens": 432903, "completion_tokens": 68618}
+{"t": 1796065424.0662332, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1126, "completion_tokens": 2475, "cost": 0.0007979552}
+{"t": 1796065448.110044, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1123, "completion_tokens": 4779, "cost": 0.0014426552}
+{"t": 1796065457.484452, "stage": "bake-grade-audit", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796065384-s4WFDnti0cijP3ofeUu7", "n": 22, "cost": 0.00098315, "prompt_tokens": 24379, "completion_tokens": 3340}
+{"t": 1796067888.897714, "stage": "bake-grade-audit", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796065393-fUHYWtod24Bhj81n9GYL", "n": 21, "cost": 0.00092108, "prompt_tokens": 23472, "completion_tokens": 2750}
+{"t": 1796067890.8296168, "stage": "bake-case", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796065309-vSqj8cYLDdzh0O1LDf6t", "n": 24, "cost": 0.03363368, "prompt_tokens": 29828, "completion_tokens": 182852}
+{"t": 1796070063.765194, "stage": "bake-grade-solve", "model": "deepseek/deepseek-v4.1-flash", "mode": "batch", "batch": "batch-1796069559-HAxT6x9FeVAQwRJPqKR8", "n": 36, "cost": 0.011397656, "prompt_tokens": 42076, "completion_tokens": 73264}
+{"t": 1796070158.567276, "stage": "bake-grade-audit", "model": "deepseek/deepseek-v4.1-flash", "mode": "batch", "batch": "batch-1796070064-M0ET5nS6ld7cj21F0APD", "n": 6, "cost": 0.004465742, "prompt_tokens": 6929, "completion_tokens": 28090}
+{"t": 1796070161.766787, "stage": "bake-case", "model": "xiaomi/mimo-v2.6-flash", "mode": "sync", "prompt_tokens": 1249, "completion_tokens": 3931, "cost": 0.00127554}
+{"t": 1796070236.846217, "stage": "bake-grade-solve", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796070162-gMs3tPco4d0kMfnPaHcJ", "n": 132, "cost": 0.00332331, "prompt_tokens": 145587, "completion_tokens": 7970}
+{"t": 1796070310.7744799, "stage": "bake-grade-audit", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796070237-bLuXX9q73Xwkzdvk1JGr", "n": 22, "cost": 0.0013767, "prompt_tokens": 25894, "completion_tokens": 3300}
+{"t": 1796070369.810761, "stage": "explain", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796070071-kvJlLodoK2F8UctlurDM", "n": 53, "cost": 0.02018379, "prompt_tokens": 60195, "completion_tokens": 99678}
+{"t": 1796070844.9646442, "stage": "bake-case", "model": "deepseek/deepseek-v4.1-flash-1017", "mode": "batch", "batch": "batch-1796070425-r4INSlLxFhXMVpVKWAyM", "n": 24, "cost": 0.018810044, "prompt_tokens": 30538, "completion_tokens": 121580}
+{"t": 1796070899.682869, "stage": "bake-grade-solve", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796070845-91BnfEBz8abBKrYKw3gF", "n": 126, "cost": 0.00327091, "prompt_tokens": 140989, "completion_tokens": 7655}
+{"t": 1796070993.583325, "stage": "bake-grade-audit", "model": "z-ai/glm-5.3-flash", "mode": "batch", "batch": "batch-1796070900-pzLOw7pZILUD7oP7vB05", "n": 21, "cost": 0.00096738, "prompt_tokens": 24340, "completion_tokens": 2823}

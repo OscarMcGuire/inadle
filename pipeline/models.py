@@ -8,6 +8,7 @@ Tiering:
 """
 
 DS41 = {"slug": "deepseek/deepseek-v4.1-flash"}                      # $0.05 / $0.15 batch
+DS41_1017 = {"slug": "deepseek/deepseek-v4.1-flash-1017", "provider": ["sail-research"]}           # what ~deepseek/deepseek-flash-latest serves
 DS40 = {"slug": "deepseek/deepseek-v4-flash-0731"}                   # $0.048 / $0.144 batch
 GLM = {"slug": "z-ai/glm-5.3-flash", "provider": ["deepinfra", "sail-research"]}  # $0.023 / $0.068 batch
 HAIKU = {"slug": "anthropic/claude-haiku-5.5"}                       # $0.05 / $0.25 batch
@@ -21,6 +22,8 @@ def family(slug):
 
 MODELS = {
     "candidates": [DS41, DS40, GLM, HAIKU, MIMO, HY4],
+    # round 2 (1 Dec): adds flash-latest; drops HY4 (empty output on 24/24 at full price in round 1)
+    "candidates2": [DS41_1017, DS41, DS40, GLM, HAIKU, MIMO],
     "facts": HAIKU,
     "factcheck": GLM,
     "factjudge": DS40,  # third family breaks ties on GLM's flags   # DS4.1 ran out of tokens on 80/134 checks even at low effort

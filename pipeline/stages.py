@@ -132,16 +132,16 @@ def valid_case(c):
 BAKE_DX = [20, 15, 74, 42, 12, 35, 59, 120, 82, 92, 46, 13]
 
 
-def bakeoff():
+def bakeoff(round2=0):
     rows = []
     def one(cand):
-        items = [(f"{d}-{v}", orb.body(P.CASE_SYS, P.case_user(sheet(d), v), P.CASE_SCHEMA, 8000)) for d in BAKE_DX for v in (0, 1)]
+        items = [(f"{d}-{v}", orb.body(P.CASE_SYS, P.case_task(v), P.CASE_SCHEMA, 8000, prefix=sheet(d))) for d in BAKE_DX for v in (0, 1)]
         res = orb.run_batch("bake-case", cand["slug"], items, sync=cand.get("sync", False), provider=cand.get("provider"))
         cases = {cid: {"dx": int(cid.split("-")[0]), **c} for cid, c in res.items() if valid_case(c)}
         gr = grade_cases("bake-grade", cand["slug"], cases)
         return cand["slug"], res, gr
     with ThreadPoolExecutor(8) as ex:
-        results = list(ex.map(one, MODELS["candidates"]))
+        results = list(ex.map(one, MODELS["candidates2" if round2 else "candidates"]))
     report = []
     for slug, res, gr in results:
         n = len(BAKE_DX) * 2
@@ -149,12 +149,14 @@ def bakeoff():
         report.append({
             "model": slug, "valid": len(vals), "of": n,
             "solved": sum(v["solved"] for v in vals), "too_easy": sum(v["too_easy"] for v in vals),
+            "solve_clue_median": sorted(v["solve_clue"] for v in vals)[len(vals) // 2] if vals else None,
+            "in_target_4_6": sum(4 <= v["solve_clue"] <= 6 for v in vals),
             "ambiguous": sum(v["ambiguous"] for v in vals), "pass": sum(passes(v) for v in vals),
             "mean_score": round(sum(score(v) for v in vals) / max(1, len(vals)), 2),
             "accuracy": round(sum(v["accuracy"] for v in vals) / max(1, len(vals)), 2),
             "grader": vals[0]["grader"] if vals else None,
         })
-    save("bakeoff", {"report": report, "detail": {slug: {"cases": res, "grades": gr} for slug, res, gr in results}})
+    save("bakeoff2" if round2 else "bakeoff", {"report": report, "detail": {slug: {"cases": res, "grades": gr} for slug, res, gr in results}})
     for r in sorted(report, key=lambda r: -r["mean_score"]):
         print(r)
 

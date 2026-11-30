@@ -32,8 +32,9 @@ def _req(method, path, body=None):
         except urllib.error.HTTPError as e:
             raise RuntimeError(f"{method} {path} -> {e.code}: {e.read()[:800]!r}")
         except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as e:
-            if method == "POST" and path == "/batches":
-                raise   # never risk submitting the same batch twice
+            dns = "nodename nor servname" in str(e) or "Name or service not known" in str(e)
+            if method == "POST" and path == "/batches" and not dns:
+                raise   # may have reached the server: never risk submitting the same batch twice
             print(f"  network error ({e}); retry {attempt + 1}", file=sys.stderr, flush=True)
             time.sleep(min(10 * 2 ** attempt, 180))
     raise RuntimeError(f"{method} {path}: network unavailable")
@@ -85,9 +86,9 @@ def run_batch(stage, model, items, sync=False, poll=20, provider=None):
     out, todo = {}, []
     for cid, b in items:
         p = CACHE / f"{_h(model, b)}.json"
-        if p.exists():
+        try:
             out[cid] = json.loads(p.read_text())["parsed"]
-        else:
+        except (FileNotFoundError, json.JSONDecodeError):   # missing, or half-written by a killed run
             todo.append((cid, b, p))
     if not todo:
         return out
@@ -98,7 +99,9 @@ def run_batch(stage, model, items, sync=False, poll=20, provider=None):
             parsed = _parse(content)
         except Exception:
             parsed = None
-        p.write_text(json.dumps({"parsed": parsed, "raw": content, "usage": usage}))
+        tmp = p.with_suffix(".tmp")
+        tmp.write_text(json.dumps({"parsed": parsed, "raw": content, "usage": usage}))
+        tmp.replace(p)   # atomic: a killed run never leaves a half-written cache file
         out[cid] = parsed
 
     if sync:
@@ -152,6 +155,7 @@ def run_batch(stage, model, items, sync=False, poll=20, provider=None):
         print(f"  {st['status']} {rc.get('completed', 0)}/{rc.get('total', '?')}", flush=True)
         time.sleep(poll)
     if st["status"] != "completed":
+        pend.unlink(missing_ok=True)   # so a re-run submits afresh instead of resuming a dead batch
         raise RuntimeError(f"batch {bid} {st['status']}: {st.get('error')}")
     results = st.get("results")
     if results is None:

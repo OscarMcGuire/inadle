@@ -77,3 +77,25 @@ then the 134-name diagnosis list or the fact sheet) is enough. Anthropic needs e
 `cache_control` breakpoints: `orb.body(..., prefix=sheet)` puts them on the system prompt and the fact
 sheet, and Anthropic's batch endpoint honours them (`pipeline/cachetest.py`). The live cases were written
 before this change; any regeneration from now on gets the cached rate.
+
+**Bake-off round 2 (1 Dec, `data/bakeoff2.json`)**: current dsmdle-style prompt, prefix-only solver,
+cache_control on. Adds `~deepseek/deepseek-flash-latest`, which OpenRouter serves as
+`deepseek/deepseek-v4.1-flash-1017` (a newer snapshot than the `v4.1-flash` tested in round 1; batch only
+works pinned to Sail Research, as Together rejects batches). HY4 not re-run (empty output on 24/24 in round 1).
+
+| model | valid | solved at clue 4-6 | median solve clue | ambiguous | pass |
+|---|---|---|---|---|---|
+| anthropic/claude-haiku-5.5 | 22 | **8** | **3** | 7 | 14 |
+| deepseek/deepseek-v4.1-flash-1017 (flash-latest) | 21 | 7 | 2 | **0** | **20** |
+| deepseek/deepseek-v4.1-flash | 21 | 6 | 2 | 2 | 19 |
+| deepseek/deepseek-v4-flash-0731 | 22 | 5 | 2 | 2 | 18 |
+| xiaomi/mimo-v2.6-flash | 22 | 4 | 2 | 3 | 19 |
+| z-ai/glm-5.3-flash | 1 | 0 | - | - | 1 |
+
+Haiku stays the case writer: it writes the most dsmdle-like difficulty, and drafting 3 per diagnosis and
+keeping the best absorbs its higher ambiguity (production median solve clue: 4). flash-latest is the
+cheaper fallback with the cleanest output.
+
+**Shipped content (1 Dec)**: all live cases were regenerated with cache_control prompts and the corrected
+fact sheets: 402 Haiku drafts for $0.39, 307 passed, 126/134 diagnoses, picked median solve clue 4;
+clue-1 solves dropped, 114 cases live.
