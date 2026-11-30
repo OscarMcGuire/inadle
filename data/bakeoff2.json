@@ -83,6 +83,24 @@
    "mean_score": 21.36,
    "accuracy": 4.86,
    "grader": "z-ai/glm-5.3-flash"
+  },
+  {
+   "model": "tencent/hy4 (reasoning low, sync)",
+   "valid": 0,
+   "of": 24,
+   "in_target_4_6": 0,
+   "solve_clue_median": null,
+   "ambiguous": 0,
+   "pass": 0
+  },
+  {
+   "model": "tencent/hy4 (reasoning off, sync)",
+   "valid": 22,
+   "of": 24,
+   "in_target_4_6": 8,
+   "solve_clue_median": 3,
+   "ambiguous": 1,
+   "pass": 21
   }
  ],
  "detail": {
@@ -3984,6 +4002,766 @@
      "problems": [
       "Clue 3's opioid analgesic (co-codamol) and daily alcohol use could muddy the substance-exclusion picture, though clue 6's negative drug screen partly mitigates this"
      ]
+    }
+   }
+  },
+  "tencent/hy4": {
+   "cases": {
+    "74-0": {
+     "clues": [
+      "\"I just feel wiped out and foggy today,\" 58-year-old male warehouse night-shift supervisor, rubbing temples.",
+      "Wife reports two days of 'not himself'; forgetful, drowsy at breakfast, restless and confused after dark.",
+      "Recent knee injection, opioid tablets, poor sleep; urine burning; no prior memory complaints; demanding overtime week.",
+      "Bedside: drowsy but opens eyes; cannot repeat five digits; loses track mid-sentence; unsure of hospital room.",
+      "Evening reassessment: oriented to person only; misidentifies wife as sister; picks at blanket; attention waxes minute-to-minute.",
+      "Urinalysis and labs show infection, hyponatremia; EEG non-epileptiform; CT normal; opioid level high; alert, not comatose."
+     ],
+     "clue_criteria": [
+      "context",
+      "Acute onset with fluctuation",
+      "Evidence of a causal factor",
+      "Reduced attention and awareness",
+      "Additional cognitive disturbance",
+      "Evidence of a causal factor"
+     ],
+     "ruled_out": "Nonconvulsive status epilepticus; major neurocognitive disorder; coma or profound obtundation"
+    },
+    "20-0": {
+     "clues": [
+      "\"I just feel off lately, like my body keeps overreacting,\" 29-year-old female supermarket shift supervisor, vague complaint.",
+      "Partner reports three abrupt episodes over six weeks; once stocking shelves, once asleep, once during a quiet break.",
+      "Recently promoted; overtime, afternoon energy drinks, unresolved grief after grandmother's death; no conflict at work or feared presentations.",
+      "During clinic interview, sudden intense discomfort peaks in four minutes: palpitations, sweating, trembling, breathlessness, chest tightness, fear dying.",
+      "For two months, checks pulse repeatedly, stops cycling, avoids driving alone, carries partner's old scarf, worries about heart and 'going mad'.",
+      "ECG, Holter, TSH, glucose, urine drug screen normal; episodes also without caffeine or exertion, including waking from sleep."
+     ],
+     "clue_criteria": [
+      "context",
+      "Recurrent unexpected panic attacks",
+      "context",
+      "Abrupt surge with prominent symptoms",
+      "Persistent concern about future attacks; Maladaptive behavior change",
+      "Not due to a substance or condition; Not better explained by another disorder"
+     ],
+     "ruled_out": "Substance or medication-induced anxiety; medical cause such as arrhythmia or hyperthyroidism; cued attacks in social anxiety or specific phobia"
+    },
+    "15-1": {
+     "clue_criteria": [
+      "context",
+      "context",
+      "context",
+      "Depressed mood or anhedonia",
+      "Five or more total symptoms",
+      "Not attributable to substances or illness"
+     ],
+     "clues": [
+      "\"I just don't feel like myself lately,\" 72-year-old widowed man, retired bus mechanic, church usher.",
+      "Daughter reports six weeks of withdrawn behavior, unopened mail, missed lunches; initially after moving her family abroad.",
+      "Recent knee injections, new dentures, winter darkness; stopped choir, pawned violin, assumes grandchildren no longer need him.",
+      "At interview, tearful nearly daily; says pleasure gone from gardening, radio repairs, Sunday services, even coffee.",
+      "Observed slowed speech; early awakening, 7 kg loss, poor concentration on medication list, repeated \"I'm a burden.\"",
+      "Symptoms continuous eight weeks; normal TSH, B12, CBC, MRI; no steroids, alcohol escalation, psychosis, or past elevated periods."
+     ],
+     "ruled_out": "Bipolar I/II disorder, persistent depressive disorder, adjustment disorder with depressed mood, substance/medication-induced depressive disorder, medical causes, psychotic disorders"
+    },
+    "74-1": {
+     "clues": [
+      "\"I just feel worn out today\"; 78-year-old retired Yoruba church organist, postoperative day two after hip fixation.",
+      "Niece reports 'not herself' since last evening; drowsy by day, awake picking at blanket overnight; staff note variable alertness.",
+      "Recent poor intake, constipated, urinary catheter in place; widowhood grief discussed last month; no prior memory complaints; new nightly pain medication.",
+      "At bedside, opens eyes to voice; loses track mid-sentence; cannot repeat five digits forward or name the month.",
+      "Digit span improves at noon, worsens after dusk; disoriented to hospital; misidentifies curtain as 'the chapel door'; no sustained posturing.",
+      "Chart: baseline independence intact; CT, EEG, oxygenation, glucose, electrolytes unremarkable; opioid dose doubled yesterday; resolves after dose reduction and hydration."
+     ],
+     "clue_criteria": [
+      "context",
+      "Acute onset with fluctuation",
+      "context",
+      "Reduced attention and awareness",
+      "Additional cognitive disturbance; Acute onset with fluctuation; Not only severely reduced arousal; Not explained by a preexisting disorder; Exclusions: catatonia",
+      "Evidence of a causal factor; Not explained by a preexisting disorder; Exclusions: structural or acute neurologic causes, nonconvulsive status epilepticus, hypoxia, glucose or electrolyte derangements"
+     ],
+     "ruled_out": "preexisting or evolving dementia; nonconvulsive status epilepticus; structural neurologic causes; catatonia; coma or profound obtundation; depression or psychosis"
+    },
+    "20-1": {
+     "clues": [
+      "\"I just haven't felt right lately\"; 62-year-old widowed male, retired bus mechanic, UrgenCare visit.",
+      "Daughter reports three episodes over five months; canceled fishing trips, keeps phone charged, asks her to drive.",
+      "Recent influenza, new evening antihistamine; stopped church coffee after palpitations; roof repairs financially stressful; sleeps poorly.",
+      "During interview, suddenly grips chair; within minutes: racing heart, sweating, tremor, chest tightness, breathlessness, dizziness, fear dying.",
+      "Ambulance ECG showed sinus tachycardia only; afebrile; symptoms resolved spontaneously; later episode occurred while quietly watching television at home.",
+      "For six months, checks pulse repeatedly, avoids stairs and solo driving, carries nitroglycerin; normal TSH, glucose, troponin, Holter, vestibular exam; no stimulant or withdrawal pattern."
+     ],
+     "clue_criteria": [
+      "context",
+      "context",
+      "context",
+      "Abrupt surge with prominent symptoms; Recurrent unexpected panic attacks",
+      "Recurrent unexpected panic attacks; Not due to a substance or condition",
+      "Persistent concern about future attacks; Maladaptive behavior change; Not due to a substance or condition; Not better explained by another disorder"
+     ],
+     "ruled_out": "Medical causes, substance or medication effects, and cued attacks from phobic or social situations"
+    },
+    "42-0": {
+     "clue_criteria": [
+      "context",
+      "context",
+      "context",
+      "Significantly low body weight",
+      "Intense fear of weight gain; Disturbed body weight or shape perception",
+      "Restricted energy intake; Exclusions; Binge-purge subtype specifier"
+     ],
+     "clues": [
+      "\"I just feel tired and foggy lately,\" 28-year-old female hospital pharmacist; asks about vitamins before shift.",
+      "Coworker reports skipped breaks, lunch untouched, increasing layers, dizziness near medication cart; noticed over four months.",
+      "Recently promoted; runs half-marathons; mother's thyroid disease mentioned; denies low mood, appetite loss, or financial strain.",
+      "Vitals: BMI 15.4, pulse 46, orthostatic drop; thin hair, cold hands; layered sweaters despite warm ward.",
+      "Before weigh-in drinks three waters; says, \"My thighs still look huge; gaining would ruin everything.\"",
+      "Food logs show 700 kcal/day for months; normal TSH, CBC, celiac screen, HbA1c; no vomiting, laxatives, or large-episode eating."
+     ],
+     "ruled_out": "Medical causes of weight loss; depressive appetite loss; ARFID; bulimia nervosa; binge-purge subtype"
+    },
+    "15-0": {
+     "clue_criteria": [
+      "context",
+      "context",
+      "context",
+      "Depressed mood or anhedonia; Clinically significant distress or impairment",
+      "Five or more total symptoms; Psychomotor change and poor concentration; Worthlessness, guilt, or death thoughts",
+      "Not attributable to substances or illness; Five or more total symptoms; Sleep, appetite, energy changes; Core criteria duration/change; Rule out bipolar-spectrum, persistent, adjustment, psychotic, substance/medical differentials"
+     ],
+     "clues": [
+      "\"I just can't get going lately,\" 42-year-old female warehouse shift supervisor; vague tiredness.",
+      "Partner reports missed shifts, withdrawn evenings, unopened mail; worsening over past six weeks; irritable at home.",
+      "Recently passed over for promotion; father died last year; occasional wine; chronic knee pain; strained finances.",
+      "Bedside: tearful, flat affect; says pleasure from gardening, music, cooking \"all gone\" for weeks.",
+      "Delayed responses, slowed walking; cannot finish inventory forms; \"useless\" guilt; passive wish not to wake.",
+      "Symptoms daily for seven weeks; TSH, CBC, metabolic panel normal; no meds changes, intoxication, withdrawal, psychosis, prior highs, or two-year continuous low mood."
+     ],
+     "ruled_out": "Bipolar I/II, persistent depressive disorder, adjustment disorder, substance/medication-induced mood disorder, medical thyroid/hematologic/metabolic causes, and schizophrenia-spectrum or other psychotic disorders."
+    },
+    "12-1": {
+     "clues": [
+      "\"I just haven't felt like myself lately,\" 68-year-old retired widower; former bus dispatcher; vague fatigue complaint.",
+      "Daughter reports three months of variable sleep, renewed socializing, irritability at cards; concerns about grief, stress, or medication changes.",
+      "Recently sold late wife's ceramic collection; started coffee meetups; cataract surgery, new eyeglasses; stopped refillable blood-pressure pill briefly last spring.",
+      "Clinician sees nine days of persistently expansive mood and heightened energy; sleeping two hours nightly, still brisk, cheerful, tirelessly rearranging kitchen.",
+      "Rapid, hard-to-interrupt speech; jumps from routes to inventions to poetry; writes checks for electric scooters, cancels appointments, plans regional dispatch empire.",
+      "Hospitalized after leasing six kiosks and driving through red lights; TSH, MRI, toxicology, steroid review negative; no psychosis outside mood period; prior depression fully remitted."
+     ],
+     "clue_criteria": [
+      "context",
+      "context",
+      "Not due to substances or medical illness",
+      "Distinct elevated or irritable period",
+      "Three or more manic symptoms",
+      "Marked functional impairment; Psychotic features if present; Not due to substances or medical illness; Episode is not only depressive"
+     ],
+     "ruled_out": "substance or medication-induced bipolar disorder, bipolar II disorder, schizoaffective disorder, schizophrenia, schizophreniform disorder, delusional disorder, bipolar symptoms due to a general medical condition, borderline personality disorder"
+    },
+    "120-0": {
+     "clues": [
+      "\"I just feel off, less sharp, and tired of all the meetings,\" 56-year-old male union electrician, site safety lead.",
+      "Wife reports 18 months of blunt remarks, impulsive tool purchases, skipped paperwork; foreman notes declining judgment on permits.",
+      "Recently treated for low mood after seasonal layoff; no prior episodes; hypertension controlled; drinks two beers most weekends.",
+      "Bedside: bland affect, intrusive jokes about examiner's accent, repeatedly interrupts; recalls recent union dues and lunch details.",
+      "Testing: poor set-shifting, disinhibited word generation, impaired naming of low-frequency tools; intact delayed recall of word list.",
+      "MRI: frontal and anterior temporal atrophy; no infarcts, mass, hydrocephalus, or delirium; genetic panel negative; mother had ALS-like wasting."
+     ],
+     "clue_criteria": [
+      "context",
+      "Significant decline from prior baseline; Insidious, progressive course; Frontal, language, or behavioral predominance; Functional impairment in daily life",
+      "context; Insidious, progressive course; Not better explained by another disorder",
+      "Frontal, language, or behavioral predominance; Not only during delirium",
+      "Significant decline from prior baseline; Frontal, language, or behavioral predominance",
+      "Insidious, progressive course; Not only during delirium; Not better explained by another disorder; Probable versus possible specifier"
+     ],
+     "ruled_out": "Alzheimer disease, mood disorder, Lewy body disease, vascular disease, delirium, substance or medication effects, metabolic or toxic causes, infection, structural lesions, normal pressure hydrocephalus"
+    },
+    "35-1": {
+     "clue_criteria": [
+      "context",
+      "context",
+      "context",
+      "Two or more identity states",
+      "Recurrent memory gaps",
+      "Not due to substances or medical illness"
+     ],
+     "clues": [
+      "\"I just feel worn out and foggy lately,\" 68-year-old retired female bus dispatcher, widowed, outpatient clinic.",
+      "Partner reports months of missed appointments, unfamiliar grocery bags, voicemails answered by someone else; increasing concern over past year.",
+      "Early foster-home neglect, recent insomnia after cataract surgery, occasional wine; grief, depression, medication changes all considered possible contributors.",
+      "At interview, suddenly calls self \"the night girl,\" insists she drives buses, refuses own wedding ring; later no recall.",
+      "Desk calendar shows three handwritten styles; cannot recall preparing meals, withdrawing cash, or sending texts from those periods.",
+      "Normal EEG during captured episodes, negative toxicology, no seizure history; symptoms persist sober, impairing finances and relationships; not congregational possession ritual."
+     ],
+     "ruled_out": "Complex partial seizures, substance effects, and culturally sanctioned possession practices"
+    },
+    "59-0": {
+     "clue_criteria": [
+      "context",
+      "context",
+      "context",
+      "Aggression toward people or animals",
+      "Deceitfulness or theft",
+      "Persistent pattern across contexts; Clinically significant functional impairment; Deliberate destruction of property; Serious violations of rules"
+     ],
+     "clues": [
+      "\"I just keep getting blamed for other people's messes,\" 15-year-old male, stockroom helper at uncle's market.",
+      "Uncle reports three months of missing cash, late-night absences, angry exchanges; family argues about school, friends, temper.",
+      "Recently failed math, suspended twice, smoked cannabis at parties; grandmother's death last winter; cousin says peers dare him.",
+      "Clinician observes bruised coworker after confrontation; witnessed shoving, threats, taking phone from delivery driver's hand.",
+      "Security video shows forced entry into office cabinet; later lied to police about keys; pawned donated tools.",
+      "Records show fire damage to shed at 12, truancy from 11, two overnight disappearances; no mood episodes, intoxication-linked acts, or adult-onset pattern."
+     ],
+     "ruled_out": "Antisocial personality disorder, ODD, ADHD, mood disorder, substance-related disorder, culturally or context-driven isolated behavior"
+    },
+    "12-0": {
+     "clue_criteria": [
+      "context",
+      "context",
+      "context",
+      "Distinct elevated or irritable period; Three or more manic symptoms",
+      "Marked functional impairment; Psychotic features if present",
+      "Not due to substances or medical illness; Episode is not only depressive; Thresholds; Exclusions"
+     ],
+     "clues": [
+      "\"I just need something for stress,\" 34-year-old female warehouse shift supervisor; vague complaint, no details.",
+      "Partner reports 9 days of near-constant activity; irritated when questioned; coworker mentions missed deadlines, nonstop jokes, sudden confidence.",
+      "Recent breakup; overtime after staffing cuts; energy drinks nightly; father treated for mood episodes; no fever, headache, or substance binge.",
+      "Bedside: bright, expansive, pressured speech; sleeps 2 hours, appears rested; ideas jump from inventory software to exporting a fleet.",
+      "Escalated: charged $14,000 for equipment, sent all-caps merger proposals; says security cameras confirm special assignment; removed from site after near collision.",
+      "Hospitalized on day 10; symptoms persisted 3 more days; thyroid, imaging, toxicology, steroids negative; prior depression, no psychosis between episodes."
+     ],
+     "ruled_out": "Schizoaffective disorder, substance or medication-induced bipolar disorder, medical-condition mania, bipolar II disorder, borderline personality disorder, major depressive disorder alone"
+    },
+    "35-0": {
+     "clue_criteria": [
+      "context",
+      "clinically significant distress or impairment",
+      "context",
+      "two or more identity states",
+      "recurrent memory gaps",
+      "not due to substances or medical illness; not a normal cultural or religious practice"
+     ],
+     "clues": [
+      "\"I just feel scattered lately,\" 34-year-old female hospital billing auditor; vague fatigue, low mood, missed deadlines.",
+      "Partner reports six months of erratic evenings, unfamiliar phone calls, sudden childcare decisions; supervisor documents absenteeism, errors, two disciplinary warnings.",
+      "Raised in foster homes after repeated childhood removals; recently started insomnia medication; church attendance irregular; no alcohol binges, no head injury recalled.",
+      "Interview: posture, vocabulary, handwriting shift abruptly; calmly says, \"I am nine; she left me to handle the forms.\"",
+      "Asked about yesterday, cannot recall grocery trip, staff meeting, or texts; recognizes unfamiliar scarf and annotated spreadsheet in her bag.",
+      "Urine toxicology negative; EEG, MRI, sleep study unremarkable; symptoms persist off sedative; experiences rejected by congregation as illness, not ritual."
+     ],
+     "ruled_out": "Substance/medication effects, neurologic seizure disorder, and normative religious possession practice"
+    },
+    "59-1": {
+     "clue_criteria": [
+      "context",
+      "context",
+      "context",
+      "Aggression toward people or animals",
+      "Serious violations of rules",
+      "Persistent pattern across contexts; Clinically significant functional impairment; Deceitfulness or theft; Deliberate destruction of property; rule out antisocial personality disorder; rule out substance-related disorder; rule out mood disorder; rule out psychotic disorder"
+     ],
+     "clues": [
+      "\"I keep getting blamed for other people's messes,\" 15-year-old male, vocational-track student, part-time mosque grounds helper.",
+      "Uncle reports escalating problems over 18 months; employers, teachers, cousins all complain; moods variable, concentration poor; recent family eviction.",
+      "Raised by grandmother after father's imprisonment; crowded apartment; occasional cannabis offered by older cousins; denies hallucinations, elated spells, withdrawal symptoms.",
+      "Clinician reviews school incident reports: threatened smaller boy with box cutter, shoved him down stairs, laughed when he cried.",
+      "Attendance record: truancy since age 11; two overnight disappearances; repeated curfew breaches despite grandmother's locks and pleading.",
+      "Juvenile records across home, school, neighborhood: stole phone, lied to obtain money, smashed neighbor's scooter, suspensions; behavior present sober, euthymic; age under 18."
+     ],
+     "ruled_out": "antisocial personality disorder; substance-induced behavior; bipolar disorder; psychotic disorder; oppositional defiant disorder; ADHD; culturally normative or context-driven conduct"
+    },
+    "82-1": {
+     "clues": [
+      "\"I just never feel settled in my own skin,\" 68-year-old retired bus driver, assigned male at birth; vague unease.",
+      "Spouse reports decades of private衣柜 distress, avoided reunions, altered wills; worsening since retirement fifteen months ago; sleep also poor.",
+      "Raised in Orthodox Jewish household; prostate cancer treated five years ago; no flashing lights, voices, or suspicious beliefs; low mood documented.",
+      "Clinician notes persistent request to be called she and described as daughter; visibly distressed correcting intake forms and pronouns.",
+      "She asks for chest contouring information, calls facial hair and adam's apple intolerable; says she has always reacted as a woman.",
+      "Chart documents congruent wishes for over forty years; normal karyotype, no hallucinations or delusional beliefs, no pervasive appearance-flaw preoccupation; work retirement impaired."
+     ],
+     "clue_criteria": [
+      "context",
+      "context",
+      "context",
+      "Marked incongruence between experienced and assigned gender",
+      "Distress about sex characteristics or social role; Desire for the other gender's characteristics",
+      "Duration of at least six months; Clinically significant distress or impairment; Exclusions: psychotic disorders, body dysmorphic disorder, disorder of sex development/intersex condition"
+     ],
+     "ruled_out": "Psychotic disorder with gender-related delusions; body dysmorphic disorder; disorder of sex development/intersex condition"
+    },
+    "92-0": {
+     "clues": [
+      "\"I keep needing fresh clothes at naptime,\" 7-year-old boy, rural boarding-school student, vague recurring embarrassment.",
+      "Dorm parent reports damp pajamas, hidden sheets, skipped weekend sleepovers; escalating since joining school four months ago.",
+      "New sibling at home; late toilet training; teacher notes inattention; cafeteria mentions large evening drinks; no fever reported.",
+      "Three-month chart: urine in bed or underwear at least three nights weekly; daytime underwear usually dry.",
+      "Child old enough for expected dryness; avoids camp, refuses shared rooms, tearful when peers notice laundry bundle.",
+      "Urinalysis, glucose, lumbosacral exam, medication review, sleep and bowel screens normal; no daytime dribbling; overnight-only pattern."
+     ],
+     "clue_criteria": [
+      "context; Repeated voiding into bed or clothes",
+      "Repeated voiding into bed or clothes; Specify nocturnal, diurnal, or both; Frequency or distress threshold met",
+      "context; Minimum age reached",
+      "Repeated voiding into bed or clothes; Frequency or distress threshold met; Specify nocturnal, diurnal, or both",
+      "Minimum age reached; Frequency or distress threshold met",
+      "No substance or medical cause; Specify nocturnal, diurnal, or both"
+     ],
+     "ruled_out": "No dysuria, fever, culture abnormality, glucosuria, hyperglycemia, neurologic stigmata, constant dribbling, diuretic exposure, sleep-disordered breathing, or retained stool with soiling; wetting not fully explained by urinary tract infection, diabetes, neurogenic bladder, nocturnal seizures, medication effect, or encopresis."
+    },
+    "92-1": {
+     "clues": [
+      "\"I just don't sleep well and my laundry keeps piling up,\" 7-year-old boy; second-grade student; vague tiredness.",
+      "Grandmother reports damp pajamas and sheets most mornings since starting school 5 months ago; avoids cousins' sleepovers; sometimes irritable.",
+      "Parents' recent separation; new baby at father's apartment; late toilet training; occasional hard stools; uncle wet bed until age nine.",
+      "Child shifts in chair, embarrassed; confirms urine soaked into bedding or underwear during sleep; denies daytime clothing wetting.",
+      "Calendar and laundry log document four to five wet nights weekly for sixteen consecutive weeks; declined school camping trip, tearful.",
+      "Afebrile; normal gait, lumbosacral skin, reflexes; urinalysis, culture, glucose, HbA1c normal; renal ultrasound normal; no diuretics or seizures."
+     ],
+     "clue_criteria": [
+      "context",
+      "Repeated voiding into bed or clothes; Specify nocturnal, diurnal, or both",
+      "context",
+      "Repeated voiding into bed or clothes; Specify nocturnal, diurnal, or both",
+      "Frequency or distress threshold met; Minimum age reached; Specify nocturnal, diurnal, or both",
+      "No substance or medical cause; Minimum age reached"
+     ],
+     "ruled_out": "Urinary tract infection, diabetes mellitus, neurogenic bladder from spinal dysraphism, seizure disorder, anatomic urinary tract abnormality, diuretic or other medication effects; constipation noted but not fully explanatory."
+    },
+    "120-1": {
+     "clues": [
+      "\"I just feel off lately; maybe I'm getting old,\" says a 58-year-old male mosque treasurer.",
+      "Wife reports 18 months of blunt remarks, impulsive purchases, dwindling warmth; boss cites missed deadlines and disorganized committees.",
+      "Recently treated for low mood after bereavement; sleeps regularly, no appetite change; hypertension controlled; occasional wine; memory for appointments intact.",
+      "Bedside: indifferent to errors, jokes about stranger's bereavement, repeats a stock phrase; attentive, awake, oriented, no fluctuating alertness.",
+      "Testing: poor naming, slowed word generation, impaired set-shifting; recalls a short story and appointment details surprisingly well.",
+      "MRI: frontal and anterior temporal atrophy, no infarcts, mass, hydrocephalus, or stepwise lesions; labs normal; father had similar decline."
+     ],
+     "clue_criteria": [
+      "context",
+      "Significant decline from prior baseline; Insidious, progressive course; Frontal, language, or behavioral predominance; Functional impairment in daily life",
+      "Not better explained by another disorder; context",
+      "Frontal, language, or behavioral predominance; Not only during delirium; Not better explained by another disorder",
+      "Frontal, language, or behavioral predominance; Significant decline from prior baseline",
+      "Not better explained by another disorder; Insidious, progressive course; Probable versus possible specifier"
+     ],
+     "ruled_out": "Alzheimer disease; vascular disease; delirium; depression; Lewy body disease; structural lesions; metabolic or toxic causes"
+    },
+    "82-0": {
+     "clue_criteria": [
+      "context",
+      "clinically significant distress or impairment",
+      "marked incongruence between experienced and assigned gender",
+      "distress about sex characteristics or social role",
+      "desire for the other gender's characteristics",
+      "duration of at least six months"
+     ],
+     "clues": [
+      "\"I just feel worn down and distracted lately,\" 32-year-old male warehouse supervisor; vague fatigue, no clear medical complaint.",
+      "Regional manager reports eight months of declining shift coverage, avoided staff photos, errors after payroll Pronoun Update; concerns about burnout, depression, conflict.",
+      "Recently divorced; moved from rural Punjabi-speaking household to city; enjoys motorcycle repair and women's cricket; occasional insomnia after mandatory locker-room renovation.",
+      "At interview, flinches when called \"sir\"; asks forms be changed to \"she\"; describes distress at beard, voice, being grouped with men.",
+      "Structured interview: persistent wish for breasts and female social role; rejects culturally nonconforming clothing explanation; says \"this is who I am,\" not arousal-linked dressing.",
+      "Records show same wishes documented 14 months prior; no hallucinations, disorganization, or delusional beliefs; normal karyotype, endocrine panel; genital exam unremarkable; impairment persists."
+     ],
+     "ruled_out": "psychotic disorder with gender-related delusions; disorder of sex development; transvestic disorder; body dysmorphic disorder; simple gender nonconformity without distress or impairment"
+    },
+    "46-0": {
+     "clue_criteria": [
+      "context",
+      "context; marked functional interference",
+      "context; not explained by other causes",
+      "persistent disturbed eating pattern; driven by sensory or fear factors",
+      "serious weight or growth consequences; nutritional deficiency",
+      "not explained by other causes"
+     ],
+     "clues": [
+      "\"I just never feel like eating much anymore,\" says a 29-year-old male night-shift pharmacy technician.",
+      "Partner reports six months of skipped dinners, declined staff lunches, fatigue, irritability; symptoms began after a restaurant incident.",
+      "Recently promoted; Malay-Muslim household; no dieting talk; one coworker had norovirus; ample food access, no fasting change.",
+      "At interview, gags describing minced meat, avoids mixed textures repeatedly; says solids might \"get stuck again.\"",
+      "Chart shows 9 kg loss; iron deficiency, low B12; accepts only smooth supplements, otherwise no oral intake.",
+      "Endoscopy, swallow study, celiac serologies, inflammatory markers unremarkable; no thinness concerns, no rituals, no overeating episodes."
+     ],
+     "ruled_out": "anorexia nervosa, bulimia nervosa, binge-eating disorder, OCD, gastrointestinal/medical causes, food insecurity, culturally sanctioned restriction"
+    },
+    "46-1": {
+     "clue_criteria": [
+      "context",
+      "Persistent disturbed eating pattern",
+      "Driven by sensory or fear factors",
+      "Serious weight or growth consequences",
+      "Marked functional interference",
+      "Not explained by other causes"
+     ],
+     "clues": [
+      "\"I just don't have much appetite lately,\" 68-year-old retired bus driver, widower, living alone; vague fatigue.",
+      "Daughter reports skipped shared dinners for eight months; fewer groceries; avoids restaurant invitations; increasing lethargy since winter.",
+      "Recent choking episode on roast chicken; lifelong dislike of slippery textures; neighbor brings culturally familiar lentil stew, also refused.",
+      "Clinic: BMI 17.1; 11 kg unintentional loss; loose clothing; no distress about thinness or request for diet advice.",
+      "Observed meal: eats only dry crackers; gags at yogurt; leaves family celebration early; declines church supper; endorses fear of choking.",
+      "Iron-deficiency anemia, low B12; normal endoscopy, swallow study, celiac serologies, reflux workup; no food insecurity; no rituals; no weight-shape concerns; symptoms persist."
+     ],
+     "ruled_out": "Anorexia nervosa, OCD, gastrointestinal/medical causes, food insecurity, culturally sanctioned restriction"
+    },
+    "13-1": {
+     "clues": [
+      "\"I just feel worn down and useless lately,\" 68-year-old retired bus dispatcher; widow; low energy, vague complaint.",
+      "Daughter reports three similar slumps since retirement, each lasting months; also intermittent 'bursts' lasting days, since late 50s.",
+      "Recent grief after sister died; poor sleep; started sertraline twice, stopped when agitation and restlessness followed; no regular alcohol.",
+      "During one 5-day stretch, slept 3 hours nightly, talked rapidly, restarted garage shelving, bought $900 tools, unusually confident.",
+      "Chart notes two weeks of depressed mood, anhedonia, appetite loss, insomnia, guilt, poor concentration, psychomotor slowing; no delusions.",
+      "Collateral: bursts never hospitalization, psychosis, or 7 days; longest marked depression 11 weeks; TSH, B12, head CT normal."
+     ],
+     "clue_criteria": [
+      "context",
+      "context",
+      "context",
+      "Lifetime hypomanic episode present; Hypomanic symptom threshold; Hypomania is observable but not severe",
+      "At least one major depressive episode",
+      "No lifetime full manic episode; Not due to substances or medical illness"
+     ],
+     "ruled_out": "No lifetime full manic episode"
+    },
+    "13-0": {
+     "clues": [
+      "\"I just feel worn down and behind on everything,\" 34-year-old female warehouse shift supervisor; vague fatigue complaint.",
+      "Partner reports two years of repeated low periods and brief high-output stretches; recent deadline conflicts; several interpretations possible.",
+      "Three prior primary-care visits for insomnia, low appetite, headaches; trialed sertraline twice; occasional cannabis; rotated to night shift.",
+      "Clinician hears 18 days of depressed mood, anhedonia, early waking, guilt, poor concentration, psychomotor slowing, reduced intake.",
+      "Collateral describes four consecutive days last month: unusually confident, sleeping three hours, rapid speech, multiple reorganizing projects, online purchases.",
+      "No七天-day episode, hospitalization, psychosis, thyroid abnormality, stroke, or medication-induced timing; prior episodes similarly day-shift-independent and observable.",
+      "No lifetime week-long elevated period; no admission or psychotic symptoms; normal TSH, CBC, toxicology; no antidepressants during the four-day change; depression recurred off medication."
+     ],
+     "clue_criteria": [
+      "context",
+      "context",
+      "context",
+      "At least one major depressive episode",
+      "Lifetime hypomanic episode present; Hypomanic symptom threshold; Hypomania is observable but not severe",
+      "No lifetime full manic episode; Not due to substances or medical illness",
+      "No lifetime full manic episode; Not due to substances or medical illness"
+     ],
+     "ruled_out": "Major depressive disorder, recurrent; Bipolar I disorder; cyclothymic disorder; borderline personality disorder; substance/medication-induced mood disorder; mood disorder due to medical condition"
+    },
+    "42-1": null
+   },
+   "grades": {
+    "74-0": {
+     "grader": "z-ai/glm-5.3-flash",
+     "solve_clue": 2,
+     "solved": true,
+     "too_easy": true,
+     "ambiguous": false,
+     "guess": "Delirium",
+     "accuracy": 5,
+     "progression": 5,
+     "no_giveaway": 5,
+     "realism": 5,
+     "problems": [
+      "Minor: clue 4's 'unsure of hospital room' is slightly vague phrasing for disorientation, though clinically acceptable."
+     ]
+    },
+    "20-0": {
+     "grader": "z-ai/glm-5.3-flash",
+     "solve_clue": 1,
+     "solved": true,
+     "too_easy": true,
+     "ambiguous": false,
+     "guess": "Panic Disorder",
+     "accuracy": 5,
+     "progression": 5,
+     "no_giveaway": 5,
+     "realism": 5,
+     "problems": []
+    },
+    "15-1": {
+     "grader": "z-ai/glm-5.3-flash",
+     "solve_clue": 4,
+     "solved": true,
+     "too_easy": false,
+     "ambiguous": false,
+     "guess": "Major Depressive Disorder",
+     "accuracy": 4,
+     "progression": 4,
+     "no_giveaway": 5,
+     "realism": 5,
+     "problems": [
+      "Duration inconsistency: clue 2 says six weeks of symptoms while clue 6 says symptoms continuous eight weeks.",
+      "Clue 5 phrase 'poor concentration on medication list' is awkward/ambiguous—it reads as if poor concentration relates to the medication list rather than a symptom.",
+      "Stressor (daughter moving abroad) makes adjustment disorder with depressed mood a live differential; the case should more explicitly argue the full-symptom count and persistence exceed adjustment disorder, especially since clue 2 gives the move as the trigger."
+     ]
+    },
+    "74-1": {
+     "grader": "z-ai/glm-5.3-flash",
+     "solve_clue": 1,
+     "solved": true,
+     "too_easy": true,
+     "ambiguous": false,
+     "guess": "Delirium",
+     "accuracy": 5,
+     "progression": 5,
+     "no_giveaway": 5,
+     "realism": 5,
+     "problems": []
+    },
+    "20-1": {
+     "grader": "z-ai/glm-5.3-flash",
+     "solve_clue": 2,
+     "solved": true,
+     "too_easy": true,
+     "ambiguous": false,
+     "guess": "Panic Disorder",
+     "accuracy": 5,
+     "progression": 5,
+     "no_giveaway": 5,
+     "realism": 5,
+     "problems": [
+      "Age 62 onset is later than typical panic disorder presentation (late adolescence to mid-30s), though no DSM cutoff exists; case could acknowledge this as atypical",
+      "The evening antihistamine and influenza in clue 3 are potential confounders that are implicitly but not explicitly ruled out as triggers",
+      "Carrying nitroglycerin (clue 6) suggests persistent cardiac misattribution, which fits the presentation but could slightly muddy the distinction from a cardiac-focused presentation"
+     ]
+    },
+    "42-0": {
+     "grader": "z-ai/glm-5.3-flash",
+     "solve_clue": 4,
+     "solved": true,
+     "too_easy": false,
+     "ambiguous": false,
+     "guess": "Anorexia Nervosa",
+     "accuracy": 5,
+     "progression": 5,
+     "no_giveaway": 5,
+     "realism": 5,
+     "problems": []
+    },
+    "15-0": {
+     "grader": "z-ai/glm-5.3-flash",
+     "solve_clue": 1,
+     "solved": true,
+     "too_easy": true,
+     "ambiguous": false,
+     "guess": "Major Depressive Disorder",
+     "accuracy": 5,
+     "progression": 5,
+     "no_giveaway": 5,
+     "realism": 5,
+     "problems": []
+    },
+    "12-1": {
+     "grader": "z-ai/glm-5.3-flash",
+     "solve_clue": 4,
+     "solved": true,
+     "too_easy": false,
+     "ambiguous": false,
+     "guess": "Bipolar I Disorder",
+     "accuracy": 5,
+     "progression": 5,
+     "no_giveaway": 5,
+     "realism": 4,
+     "problems": [
+      "Late-age onset (68) is atypical for bipolar I, though not ruled out; realism slightly strained but believable with life-change triggers"
+     ]
+    },
+    "120-0": {
+     "grader": "z-ai/glm-5.3-flash",
+     "solve_clue": 2,
+     "solved": true,
+     "too_easy": true,
+     "ambiguous": false,
+     "guess": "Major Neurocognitive Disorder Due to Frontotemporal Lobar Degeneration",
+     "accuracy": 5,
+     "progression": 5,
+     "no_giveaway": 5,
+     "realism": 5,
+     "problems": []
+    },
+    "35-1": {
+     "grader": "z-ai/glm-5.3-flash",
+     "solve_clue": 4,
+     "solved": true,
+     "too_easy": false,
+     "ambiguous": true,
+     "guess": "Dissociative Identity Disorder",
+     "accuracy": 5,
+     "progression": 5,
+     "no_giveaway": 5,
+     "realism": 4,
+     "problems": [
+      "Late onset age 68 is atypical for DID, though early trauma with late-life decompensation is plausible; reference says symptoms typically begin in childhood",
+      "Fictional label 'the night girl' is coherent and specific, which is slightly more dramatic than typical presentation but acceptable"
+     ]
+    },
+    "59-0": {
+     "grader": "z-ai/glm-5.3-flash",
+     "solve_clue": 2,
+     "solved": true,
+     "too_easy": true,
+     "ambiguous": false,
+     "guess": "Conduct Disorder",
+     "accuracy": 5,
+     "progression": 5,
+     "no_giveaway": 5,
+     "realism": 5,
+     "problems": []
+    },
+    "12-0": {
+     "grader": "z-ai/glm-5.3-flash",
+     "solve_clue": 4,
+     "solved": true,
+     "too_easy": false,
+     "ambiguous": false,
+     "guess": "Bipolar I Disorder",
+     "accuracy": 5,
+     "progression": 5,
+     "no_giveaway": 5,
+     "realism": 5,
+     "problems": []
+    },
+    "35-0": {
+     "grader": "z-ai/glm-5.3-flash",
+     "solve_clue": 3,
+     "solved": true,
+     "too_easy": true,
+     "ambiguous": false,
+     "guess": "Dissociative Identity Disorder",
+     "accuracy": 5,
+     "progression": 5,
+     "no_giveaway": 5,
+     "realism": 5,
+     "problems": []
+    },
+    "59-1": {
+     "grader": "z-ai/glm-5.3-flash",
+     "solve_clue": 4,
+     "solved": true,
+     "too_easy": false,
+     "ambiguous": false,
+     "guess": "Conduct Disorder",
+     "accuracy": 5,
+     "progression": 4,
+     "no_giveaway": 5,
+     "realism": 5,
+     "problems": []
+    },
+    "82-1": {
+     "grader": "z-ai/glm-5.3-flash",
+     "solve_clue": 2,
+     "solved": true,
+     "too_easy": true,
+     "ambiguous": false,
+     "guess": "Gender Dysphoria",
+     "accuracy": 5,
+     "progression": 5,
+     "no_giveaway": 5,
+     "realism": 4,
+     "problems": [
+      "Clue 2 contains stray Chinese characters ('衣柜', 'wardrobe') breaking the English text — translation artifact hurts realism",
+      "Clue 6 'work retirement impaired' is awkwardly phrased; impairment link could be stated more clearly",
+      "Altered wills in clue 2 is an odd detail to attribute to gender dysphoria without clarification (may suggest suicidality planning, which is plausible but unexplained)"
+     ]
+    },
+    "92-0": {
+     "grader": "z-ai/glm-5.3-flash",
+     "solve_clue": 1,
+     "solved": true,
+     "too_easy": true,
+     "ambiguous": false,
+     "guess": "Enuresis",
+     "accuracy": 5,
+     "progression": 5,
+     "no_giveaway": 5,
+     "realism": 4,
+     "problems": [
+      "Clue 1 mentions 'naptime' wetting in a 7-year-old boarding-school student, which is an unusual framing; the wetting is otherwise nocturnal, and this early clue slightly muddles the day/night specification resolved later.",
+      "Clue 3 bundles many details (new sibling, late toilet training, inattention, evening fluids) into one line, making it denser than the other clues and slightly slowing the otherwise steady sharpening.",
+      "Realism is strong but the boarding-school/weekend-sleepover combination is slightly atypical for a child who lives at school, a minor believability wrinkle."
+     ]
+    },
+    "92-1": {
+     "grader": "z-ai/glm-5.3-flash",
+     "solve_clue": 1,
+     "solved": true,
+     "too_easy": true,
+     "ambiguous": false,
+     "guess": "Enuresis",
+     "accuracy": 5,
+     "progression": 5,
+     "no_giveaway": 5,
+     "realism": 5,
+     "problems": []
+    },
+    "120-1": {
+     "grader": "z-ai/glm-5.3-flash",
+     "solve_clue": 2,
+     "solved": true,
+     "too_easy": true,
+     "ambiguous": false,
+     "guess": "Major Neurocognitive Disorder Due to Frontotemporal Lobar Degeneration",
+     "accuracy": 5,
+     "progression": 5,
+     "no_giveaway": 5,
+     "realism": 5,
+     "problems": []
+    },
+    "82-0": {
+     "grader": "z-ai/glm-5.3-flash",
+     "solve_clue": 4,
+     "solved": true,
+     "too_easy": false,
+     "ambiguous": false,
+     "guess": "Gender Dysphoria",
+     "accuracy": 5,
+     "progression": 5,
+     "no_giveaway": 5,
+     "realism": 5,
+     "problems": []
+    },
+    "46-0": {
+     "grader": "z-ai/glm-5.3-flash",
+     "solve_clue": 3,
+     "solved": true,
+     "too_easy": true,
+     "ambiguous": false,
+     "guess": "Avoidant/Restrictive Food Intake Disorder",
+     "accuracy": 5,
+     "progression": 5,
+     "no_giveaway": 5,
+     "realism": 4,
+     "problems": [
+      "Clue 5's 'otherwise no oral intake' is on the extreme end for ARFID and edges toward the severity usually seen with tube feeding, though supplement dependence remains consistent with the diagnosis",
+      "Clue 3 packs several exclusion rules (food access, religious fasting, dieting, contamination) into one clue, making it read slightly like a checklist rather than natural history"
+     ]
+    },
+    "46-1": {
+     "grader": "z-ai/glm-5.3-flash",
+     "solve_clue": 3,
+     "solved": true,
+     "too_easy": true,
+     "ambiguous": false,
+     "guess": "Avoidant/Restrictive Food Intake Disorder",
+     "accuracy": 5,
+     "progression": 4,
+     "no_giveaway": 5,
+     "realism": 5,
+     "problems": [
+      "Clue 3 introduces ARFID-specific mechanisms (choking episode, texture aversion) quite early, so the sharpening is slightly front-loaded; clue 2 could be broadened to keep other differentials alive longer."
+     ]
+    },
+    "13-1": {
+     "grader": "z-ai/glm-5.3-flash",
+     "solve_clue": 4,
+     "solved": true,
+     "too_easy": false,
+     "ambiguous": false,
+     "guess": "Bipolar II Disorder",
+     "accuracy": 5,
+     "progression": 5,
+     "no_giveaway": 5,
+     "realism": 5,
+     "problems": []
     }
    }
   }

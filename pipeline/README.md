@@ -99,3 +99,14 @@ cheaper fallback with the cleanest output.
 **Shipped content (1 Dec)**: all live cases were regenerated with cache_control prompts and the corrected
 fact sheets: 402 Haiku drafts for $0.39, 307 passed, 126/134 diagnoses, picked median solve clue 4;
 clue-1 solves dropped, 114 cases live.
+
+**HY4 retest (1 Dec, `pipeline/hy4_retest.py`)**: HY4 ignores `reasoning.effort` and `reasoning.max_tokens`
+and reasons until `max_tokens` with empty output. With `reasoning: {enabled: false}` it works, and on the
+round-2 setup it is the best case writer measured: 22/24 valid, 8 solved at clue 4-6 (tied with Haiku),
+median solve clue 3 (tied), 1 ambiguous (Haiku 7), 21 pass (best). It has no batch variant, so it runs sync
+at list price, but its outputs are short (467 vs 3,686 tokens per case): about $1.60 per 1,000 passing cases
+vs about $1.66 for Haiku on batch with caching. Production stays on Haiku via batch (the batch principle);
+HY4 with reasoning off is the drop-in alternative for quality, at the same cost per usable case.
+
+**Cache rates for the run that produced the live content (1 Dec regen)**: case writing (Haiku, cache_control)
+75% of 1.01M input tokens; blind solver (GLM) 87%; audit (GLM) 62%; explanations (GLM) 26%.
