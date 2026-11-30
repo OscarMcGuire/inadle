@@ -71,9 +71,15 @@ CASE_SYS = """You write cases for a daily diagnosis guessing game (like Wordle) 
 The player sees six clues one at a time and guesses the DSM-5-TR diagnosis after each.
 
 Rules:
-- Exactly 6 clues. Each clue is one line, 10-22 words, telegraphic clinical style.
-- Clue 1 is the presenting complaint plus age, sex and a concrete detail (job, setting). It must fit several diagnoses.
-- Clues get steadily more specific. Clue 4-5 should narrow to 2-3 diagnoses; clue 6 should make the answer clear to a well-read student.
+- Exactly 6 clues. Each clue is one line, 10-20 words, telegraphic clinical style (fragments and semicolons are fine).
+- Follow this arc:
+  1. The patient's own words in quotes, plus age, sex and job or role. A common, vague complaint.
+  2. What someone else reports (employer, partner, parent, roommate) and the timeline. Points several ways.
+  3. More history or circumstances, including one plausible red herring. Still fits several diagnoses.
+  4. What the clinician observes or finds at the bedside: the first core criterion.
+  5. A second core criterion, observed or tested.
+  6. Objective results, duration or history that rules out the strongest alternative and settles it.
+- Difficulty: a well-read student should not be confident before clue 4. Clues 1-3 must each fit at least four diagnoses from at least two DSM chapters.
 - Never name the diagnosis, its chapter, or a term that gives it away (for example no "panic attack" for panic disorder, no "binge" for binge-eating disorder). Show the features through what people say, do and what tests show.
 - Every clue must be clinically consistent with the reference sheet, and the case must meet the thresholds and exclusions.
 - Include at least one clue that rules out the strongest differential.
@@ -93,18 +99,15 @@ Task: write one case for this diagnosis. Patient: {seeds[variant % len(seeds)]} 
 
 
 # ---------- Stage 2: grading (blind solve + rubric) ----------
-GRADE_SYS = """You grade cases for a daily diagnosis guessing game. You are given the six clues WITHOUT the answer.
-
-1. blind_guess_after_2: your single best DSM-5-TR diagnosis after reading only clues 1-2.
-2. blind_guess_after_6: your single best diagnosis after all six clues. Use the exact name from the list.
-3. ambiguous: true if a second diagnosis fits the six clues about as well as your answer.
-Choose names only from the diagnosis list provided. Return JSON only."""
-GRADE_SCHEMA = obj({"blind_guess_after_2": S, "blind_guess_after_6": S, "runner_up": S, "ambiguous": B})
+GRADE_SYS = """You play a daily diagnosis guessing game. You see only the clues revealed so far, not the answer.
+Give your single best DSM-5-TR diagnosis for these clues, using the exact name from the list, and whether a second diagnosis fits them about as well (ambiguous).
+Return JSON only."""
+GRADE_SCHEMA = obj({"guess": S, "runner_up": S, "ambiguous": B})
 
 
 def grade_user(names, clues):
     cl = "\n".join(f"{i+1}. {c}" for i, c in enumerate(clues))
-    return f"""Diagnosis list:\n{names}\n\nClues:\n{cl}"""
+    return f"""Diagnosis list:\n{names}\n\nClues revealed so far:\n{cl}"""
 
 
 AUDIT_SYS = """You audit a case written for a diagnosis guessing game, against a reference sheet. The answer is given.
@@ -159,7 +162,7 @@ def tilecheck_user(dxname, others, tiles):
 
 # ---------- Stage 5: differential duel ----------
 DUEL_SYS = """You write rounds for a "differential duel": the player reads a short vignette and picks which of two similar DSM-5-TR diagnoses fits better.
-- vignette: 45-80 words, one patient, concrete. It must clearly meet the correct diagnosis and include the detail that excludes the other one. Never name either diagnosis or a give-away term.
+- vignette: 45-80 words, one patient, concrete. No personal names: use age and role ("a 24-year-old nurse"). It must clearly meet the correct diagnosis and include the detail that excludes the other one. Never name either diagnosis or a give-away term.
 - discriminator: one sentence (max 25 words) naming the detail that settles it.
 Return JSON only."""
 DUEL_SCHEMA = obj({"vignette": S, "discriminator": S})

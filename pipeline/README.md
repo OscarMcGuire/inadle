@@ -29,3 +29,28 @@ Spend is logged to `data/ledger.jsonl`. The key is read from `../.env` (`OPENROU
 We do not have the DSM-5-TR text, so stage 0 writes a short fact sheet per diagnosis in the
 model's own words, has it checked by a different family, and regenerates the flagged ones with
 the reviewer's notes. Every later stage reads that sheet.
+
+## Findings (30 Nov 2026)
+
+**Bake-off** (12 diagnoses × 2 cases per model, graded by the cheapest other-family model):
+
+| model | valid | pass | solved by clue 2 | batch | note |
+|---|---|---|---|---|---|
+| anthropic/claude-haiku-5.5 | 24/24 | 22 | 14 | yes | **case writer**: fewest give-aways |
+| deepseek/deepseek-v4-flash-0731 | 24/24 | 21 | 16 | yes | cheapest reliable writer |
+| deepseek/deepseek-v4.1-flash | 23/24 | 22 | 19 | yes | reasoning runs away on checks unless `reasoning: low` |
+| xiaomi/mimo-v2.6-flash | 23/24 | 22 | 17 | no | no batch variant |
+| z-ai/glm-5.3-flash | 10/24 | 10 | 6 | yes* | weak writer, good cheap grader/solver. *batch fails on Together; pin DeepInfra / Sail Research |
+| tencent/hy4 | 0/24 | – | – | no | spent the whole 8k budget reasoning, empty output |
+
+Rubric scores from the grader sat at ~5/5 for everyone, so they don't separate models. The useful
+signal is the **blind solve**: how early a solver that sees only clues 1..k names the answer.
+
+**Difficulty calibration** (`calibrate.py`): the same GLM solver first gets dsmdle's real case at
+**clue 4**. v0 cases had median 3 (7/15 by clue 2). The full run uses a dsmdle-style clue arc
+(own words → collateral → red herring → two bedside criteria → rule-out) and picks the draft whose
+solve clue is 4-6, nearest 4.5. Grading asks for each prefix separately: when shown all six clues
+at once, solvers "guessed" the answer at clue 1 using later clues.
+
+**Gotchas:** reasoning tokens count against `max_tokens`, and an empty or truncated output must
+count as missing, not as "no problems found".

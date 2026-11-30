@@ -36,7 +36,7 @@ def facts():
     miss = [d for d in DX if not gen.get(str(d["id"]))]
     if miss:
         gen.update(run("facts-retry", "facts", [(str(d["id"]), orb.body(P.FACT_SYS, P.fact_user(d), P.FACT_SCHEMA, 8000)) for d in miss]))
-    chk = run("factcheck", "factcheck", [(k, orb.body(P.FACT_CHECK_SYS, P.sheet_text(BYID[int(k)], v), P.FACT_CHECK_SCHEMA, 8000))
+    chk = run("factcheck", "factcheck", [(k, orb.body(P.FACT_CHECK_SYS, P.sheet_text(BYID[int(k)], v), P.FACT_CHECK_SCHEMA, 8000, reasoning="low"))
                                         for k, v in gen.items() if v])
     bad = {k: v["errors"] for k, v in chk.items() if v and v["errors"]}
     print(f"fact check: {len(bad)}/{len(chk)} sheets flagged, {sum(v is None for v in chk.values())} checker outputs missing")
@@ -62,28 +62,46 @@ def pick_grader(gen_slug, role="grader"):
     raise RuntimeError("no cross-family grader")
 
 
+def solve_items(cases):
+    """One request per clue prefix, so the solver never sees later clues."""
+    return [(f"{cid}@{k}", orb.body(P.GRADE_SYS, P.grade_user(NAMES, c["clues"][:k]), P.GRADE_SCHEMA, 3000, reasoning="low"))
+            for cid, c in cases.items() for k in range(1, 7)]
+
+
+def solve_clue(blind, cid, dx):
+    ans = norm(BYID[dx]["name"])
+    gs = [blind.get(f"{cid}@{k}") for k in range(1, 7)]
+    if any(x is None for x in gs):
+        return None, None
+    hits = [norm(x["guess"]) == ans for x in gs]
+    return next((k + 1 for k in range(6) if all(hits[k:])), 7), gs[-1]
+
+
 def grade_cases(stage, gen_slug, cases):
     """cases: {cid: {dx, clues}}. Returns {cid: grade dict}."""
     g = pick_grader(gen_slug)
-    blind = orb.run_batch(stage + "-blind", g["slug"], [(cid, orb.body(P.GRADE_SYS, P.grade_user(NAMES, c["clues"]), P.GRADE_SCHEMA, 5000))
-                                                       for cid, c in cases.items()], provider=g.get("provider"))
-    audit = orb.run_batch(stage + "-audit", g["slug"], [(cid, orb.body(P.AUDIT_SYS, P.audit_user(sheet(c["dx"]), c["clues"]), P.AUDIT_SCHEMA, 5000))
+    blind = orb.run_batch(stage + "-solve", g["slug"], solve_items(cases), provider=g.get("provider"))
+    audit = orb.run_batch(stage + "-audit", g["slug"], [(cid, orb.body(P.AUDIT_SYS, P.audit_user(sheet(c["dx"]), c["clues"]), P.AUDIT_SCHEMA, 5000, reasoning="low"))
                                                        for cid, c in cases.items()], provider=g.get("provider"))
     out = {}
     for cid, c in cases.items():
-        b, a = blind.get(cid), audit.get(cid)
-        if not b or not a:
+        solve, last = solve_clue(blind, cid, c["dx"])
+        a = audit.get(cid)
+        if solve is None or not a:
             continue
-        ans = norm(BYID[c["dx"]]["name"])
         out[cid] = {
             "grader": g["slug"],
-            "solved": norm(b["blind_guess_after_6"]) == ans,
-            "too_easy": norm(b["blind_guess_after_2"]) == ans,
-            "ambiguous": b["ambiguous"],
-            "guess": b["blind_guess_after_6"],
+            "solve_clue": solve,
+            "solved": solve <= 6,
+            "too_easy": solve <= TARGET_MIN - 1,
+            "ambiguous": last["ambiguous"],
+            "guess": last["guess"],
             **{k: a[k] for k in ("accuracy", "progression", "no_giveaway", "realism", "problems")},
         }
     return out
+
+
+TARGET_MIN = 4   # dsmdle's case is first solved at clue 4 by the same blind solver (calibrate.py)
 
 
 def score(gr):
@@ -141,10 +159,14 @@ def cases(variants=3):
     best = {}
     for cid, g in gr.items():
         dx = cs[cid]["dx"]
-        if passes(g) and (dx not in best or score(g) > best[dx][1]):
-            best[dx] = (cid, score(g))
+        sc = g["solve_clue"]
+        rank = (TARGET_MIN <= sc <= 6, -abs(sc - 4.5), score(g))   # dsmdle-like difficulty first, then quality
+        if passes(g) and (dx not in best or rank > best[dx][1]):
+            best[dx] = (cid, rank)
     picked = {str(dx): {**cs[cid], "id": cid, "grade": gr[cid]} for dx, (cid, _) in best.items()}
     save("cases", picked)
+    import collections
+    print("solve clue of picked cases:", sorted(collections.Counter(c["grade"]["solve_clue"] for c in picked.values()).items()))
     print(f"cases: {len(cs)} generated, {sum(passes(g) for g in gr.values())} passed, {len(picked)}/{len(DX)} diagnoses covered")
 
 
@@ -162,9 +184,9 @@ def explain():
 
 # ---------- Stage 4: criterions tiles ----------
 def tiles():
-    res = run("tiles", "tiles", [(str(d["id"]), orb.body(P.TILES_SYS, sheet(d["id"]) + "\n\nWrite the 8 tiles.", P.TILES_SCHEMA, 5000)) for d in DX])
+    res = run("tiles", "tiles", [(str(d["id"]), orb.body(P.TILES_SYS, sheet(d["id"]) + "\n\nWrite the 8 tiles.", P.TILES_SCHEMA, 5000, reasoning="low")) for d in DX])
     g = pick_grader(MODELS["tiles"]["slug"])
-    chk = orb.run_batch("tilecheck", g["slug"], [(k, orb.body(P.TILECHECK_SYS, P.tilecheck_user(BYID[int(k)]["name"], NAMES, v["tiles"]), P.TILECHECK_SCHEMA, 5000))
+    chk = orb.run_batch("tilecheck", g["slug"], [(k, orb.body(P.TILECHECK_SYS, P.tilecheck_user(BYID[int(k)]["name"], NAMES, v["tiles"]), P.TILECHECK_SCHEMA, 5000, reasoning="low"))
                                                for k, v in res.items() if v], provider=g.get("provider"))
     good = {}
     for k, v in chk.items():
@@ -187,7 +209,7 @@ def duels():
             o = byname.get(norm(diff["name"]))
             if o and o != d["id"]:
                 pairs.append((d["id"], o))
-    res = run("duel", "duel", [(f"{a}-{b}", orb.body(P.DUEL_SYS, P.duel_user(sheet(a), BYID[b]["name"]), P.DUEL_SCHEMA, 5000)) for a, b in pairs])
+    res = run("duel", "duel", [(f"{a}-{b}", orb.body(P.DUEL_SYS, P.duel_user(sheet(a), BYID[b]["name"]), P.DUEL_SCHEMA, 5000, reasoning="low")) for a, b in pairs])
     g = pick_grader(MODELS["duel"]["slug"])
     items = []
     for a, b in pairs:
@@ -195,7 +217,7 @@ def duels():
         if not v:
             continue
         opts = sorted([BYID[a]["name"], BYID[b]["name"]])
-        items.append((f"{a}-{b}", orb.body(P.DUELCHECK_SYS, f"Options: {opts[0]} or {opts[1]}\n\nVignette: {v['vignette']}", P.DUELCHECK_SCHEMA, 3000)))
+        items.append((f"{a}-{b}", orb.body(P.DUELCHECK_SYS, f"Options: {opts[0]} or {opts[1]}\n\nVignette: {v['vignette']}", P.DUELCHECK_SCHEMA, 3000, reasoning="low")))
     chk = orb.run_batch("duelcheck", g["slug"], items, provider=g.get("provider"))
     out = []
     for a, b in pairs:
@@ -207,13 +229,11 @@ def duels():
     print(f"duels: {len(pairs)} pairs, {len(out)} passed")
 
 
-if __name__ == "__main__":
-    fn = globals()[sys.argv[1]]
-    fn(*[int(a) for a in sys.argv[2:]])
 
 
 # ---------- Build: assemble site/content.json ----------
 START = "2026-11-01"   # a month of back catalogue on day one
+MIN_CASES = 20
 
 
 def acronym(name):
@@ -225,6 +245,9 @@ def build():
     rng = random.Random(20261130)
     cs, tl, du = load("cases", {}), load("tiles", {}), load("duels", [])
     case_list = [c for c in cs.values() if "explain" in c]
+    if len(case_list) < MIN_CASES:
+        print(f"build skipped: {len(case_list)} playable cases, need {MIN_CASES}")
+        return
     rng.shuffle(case_list)
     # avoid the same chapter two days running
     for i in range(1, len(case_list)):
@@ -247,26 +270,66 @@ def build():
                 chosen.append(d); cats[cat] = cats.get(cat, 0) + 1
             if len(chosen) == 4:
                 break
-        groups = [{"dx": d, "tiles": rng.sample(tl[str(d)], 4)} for d in chosen]
+        groups = [{"dx": d, "tiles": rng.sample(tl[str(d)], 4)} for d in chosen] if len(chosen) == 4 else []
         duel = [du[(n * 5 + i) % len(du)] for i in range(5)] if du else []
         days.append({
-            "case": {"dx": c["dx"], "clues": c["clues"], "why": c["explain"]["why"], "notes": c["explain"]["clues"], "key": c["explain"]["key"]},
+            "case": {"id": c["id"], "model": MODELS["case"]["slug"] if MODELS.get("case") else "", "dx": c["dx"], "clues": c["clues"], "why": c["explain"]["why"], "notes": c["explain"]["clues"], "key": c["explain"]["key"]},
             "groups": groups,
-            "duel": [{"answer": x["answer"], "other": x["other"], "vignette": x["vignette"], "disc": x["discriminator"]} for x in duel],
+            "duel": [{"id": f"{x['answer']}-{x['other']}", "answer": x["answer"], "other": x["other"], "vignette": x["vignette"], "disc": x["discriminator"]} for x in duel],
         })
-    content = {"start": START,
+    import hashlib, time
+    content = {"start": START, "built": time.strftime("%Y-%m-%d %H:%M"),
                "dx": [{"id": d["id"], "name": d["name"], "cat": d["category"], "alt": acronym(d["name"])} for d in DX],
                "days": days}
+    content["models"] = {k: v["slug"] for k, v in MODELS.items() if isinstance(v, dict)}
+    content["version"] = hashlib.sha1(json.dumps(days).encode()).hexdigest()[:8]
     out = orb.ROOT / "site" / "content.json"
     out.write_text(json.dumps(content, ensure_ascii=False, separators=(",", ":")))
     print(f"built {len(days)} days -> {out} ({out.stat().st_size // 1024} KB)")
 
 
 def v0():
-    """Playable first version: one Haiku case per diagnosis, GLM grades. Run with INADLE_PROFILE=v0."""
+    """Playable first version: one Haiku case per diagnosis, GLM grades. Run with INADLE_PROFILE=v0.
+    Publishes as soon as cases + explanations exist (>= MIN_CASES), then again when Groups/Duel land."""
+    from concurrent.futures import ThreadPoolExecutor
+    def case_chain():
+        cases(1); explain(); build(); publish("v0: cases")
+    with ThreadPoolExecutor(3) as ex:
+        fs = [ex.submit(case_chain), ex.submit(tiles), ex.submit(duels)]
+        for f in fs:
+            try: f.result()
+            except Exception as e: print("stage failed:", e, flush=True)
+    build(); publish("v0: cases, groups, duel")
+
+
+def full():
+    """Full run with the bake-off winner. Republishes when done."""
+    facts()
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(3) as ex:
-        fs = [ex.submit(cases, 1), ex.submit(tiles), ex.submit(duels)]
-        [f.result() for f in fs]
+        fs = [ex.submit(cases, 3), ex.submit(tiles), ex.submit(duels)]
+        for f in fs:
+            try: f.result()
+            except Exception as e: print("stage failed:", e, flush=True)
     explain()
     build()
+    publish("full run")
+
+
+def publish(msg):
+    import subprocess
+    root = orb.ROOT
+    if not (root / ".git").exists() or not load("cases"):
+        return
+    subprocess.run(["git", "add", "site/content.json", "data/facts.json", "data/cases.json", "data/tiles.json", "data/duels.json"],
+                   cwd=root, capture_output=True)
+    r = subprocess.run(["git", "-c", "user.name=Oscar McGuire", "-c", "user.email=OscarMcGuire@users.noreply.github.com",
+                        "commit", "-qm", f"content {msg}\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"], cwd=root, capture_output=True, text=True)
+    if (root / ".publish").exists():   # created once the GitHub remote exists
+        subprocess.run(["sh", "-c", (root / ".publish").read_text()], cwd=root)
+    print("published:", msg, r.returncode, flush=True)
+
+
+if __name__ == "__main__":
+    fn = globals()[sys.argv[1]]
+    fn(*[int(a) for a in sys.argv[2:]])

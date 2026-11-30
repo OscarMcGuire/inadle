@@ -25,7 +25,7 @@ MODELS = {
     "factcheck": DS41,
     # cheapest first; pick_grader takes the first one from another family
     "grader_pool": [GLM, DS41, HAIKU],
-    "case": None,     # set from bake-off
+    "case": HAIKU,    # bake-off winner 30 Nov 2026: fewest too-easy cases, joint-top pass rate (data/bakeoff.json)
     "explain": GLM,
     "tiles": DS41,
     "duel": DS41,
