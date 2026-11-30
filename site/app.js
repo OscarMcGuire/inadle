@@ -16,7 +16,8 @@ const store = {
   set(k, v) { try { localStorage.setItem("inadle:" + k, JSON.stringify(v)); } catch {} },
 };
 
-let C, DX, today, day;
+let C, DX, today, day, ctx;
+const APP_VERSION = "1";
 const DAY = 864e5;
 const dayNum = d => Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.parse(C.start + "T00:00:00Z")) / DAY);
 const fmt = n => new Date(Date.parse(C.start + "T00:00:00Z") + n * DAY).toLocaleDateString(undefined, { day: "numeric", month: "short", timeZone: "UTC" });
@@ -31,19 +32,24 @@ async function boot() {
   $("#prev").onclick = () => go(day - 1);
   $("#next").onclick = () => go(day + 1);
   addEventListener("hashchange", render);
+  $("#fb-open").onclick = openFeedback;
+  $("#fb-cancel").onclick = () => $("#fb").close();
   render();
 }
 function go(n) { day = Math.max(0, Math.min(today, n)); render(); }
 
 function render() {
-  const tab = (location.hash || "#case").slice(1);
-  document.querySelectorAll("nav a").forEach(a => a.classList.toggle("on", a.dataset.tab === tab));
+  const D = C.days[day];
+  const has = { case: true, groups: D.groups?.length === 4, duel: D.duel?.length > 0 };
+  let tab = (location.hash || "#case").slice(1);
+  if (!has[tab]) tab = "case";
+  document.querySelectorAll("nav a").forEach(a => { a.classList.toggle("on", a.dataset.tab === tab); a.hidden = !has[a.dataset.tab]; });
+  ctx = { mode: tab, items: [], state: {} };
   $("#date").textContent = day === today ? "Today" : fmt(day);
   $("#prev").disabled = day <= 0;
   $("#next").disabled = day >= today;
   const app = $("#app");
   app.replaceChildren();
-  const D = C.days[day];
   ({ case: renderCase, groups: renderGroups, duel: renderDuel }[tab] || renderCase)(app, D);
   window.scrollTo(0, 0);
 }
@@ -54,6 +60,10 @@ function renderCase(app, D) {
   const key = "case:" + day;
   const s = store.get(key, { tries: [], done: false, won: false });
   const shown = s.done ? 6 : Math.min(6, s.tries.length + 1);
+  ctx.ref = `case=${c.id} dx=${c.dx} model=${c.model || "?"}`;
+  ctx.state = { guesses: s.tries.map(t => DX[t].name), finished: s.done, won: s.won, cluesShown: shown };
+  ctx.items = c.clues.slice(0, shown).map((t, i) => ({ label: `Clue ${i + 1}`, text: t }));
+  if (s.done) ctx.items.unshift({ label: "Answer and explanation", text: ans.name + ": " + c.why });
 
   if (!s.tries.length) app.append(h("p", { class: "lede" }, "Name the diagnosis. Each wrong guess reveals another clue, up to six."));
   const list = h("ol", { class: "clues" });
@@ -136,6 +146,9 @@ function renderGroups(app, D) {
   const done = s.found.length === 4 || s.miss >= 4;
   const order = seededShuffle(g.flatMap((grp, gi) => grp.tiles.map(t => ({ t, gi }))), day * 7 + 1);
   const colours = ["--g0", "--g1", "--g2", "--g3"];
+  ctx.ref = "groups=" + g.map(x => x.dx).join(",") + ` model=${C.models?.tiles || "?"}`;
+  ctx.state = { found: s.found.map(i => DX[g[i].dx].name), mistakes: s.miss, selected: s.sel, finished: done };
+  ctx.items = [{ label: "The whole board", text: "" }, ...order.map(o => ({ label: "Tile: " + o.t, text: o.t, tile: `${g[o.gi].dx}` }))];
 
   app.append(h("p", { class: "lede" }, "Sort the 16 features into 4 diagnoses."));
   const solved = h("div", { class: "solved" });
@@ -214,6 +227,9 @@ function renderDuel(app, D) {
     h("i", { class: i < s.picks.length ? (s.picks[i] === rd.answer ? "ok" : "no") : i === r ? "cur" : "" }))));
 
   if (done) {
+    ctx.ref = "duel=" + rounds.map(x => x.id || x.answer + "-" + x.other).join(",");
+    ctx.state = { picks: s.picks.map(p => DX[p].name) };
+    ctx.items = rounds.map((x, i) => ({ label: `Round ${i + 1}: ${DX[x.answer].name} vs ${DX[x.other].name}`, text: x.vignette }));
     const score = s.picks.filter((p, i) => p === rounds[i].answer).length;
     app.append(h("section", { class: "result" + (score >= 4 ? " win" : "") },
       h("h2", {}, `${score} of ${rounds.length}`),
@@ -226,6 +242,9 @@ function renderDuel(app, D) {
   }
 
   const rd = rounds[r];
+  ctx.ref = `duel=${rd.id || rd.answer + "-" + rd.other} round=${r + 1} model=${C.models?.duel || "?"}`;
+  ctx.state = { picks: s.picks.map(p => DX[p].name), round: r + 1 };
+  ctx.items = [{ label: `Round ${r + 1} vignette`, text: rd.vignette }, ...(answered ? [{ label: `Round ${r + 1} explanation`, text: rd.disc }] : [])];
   const opts = seededShuffle([rd.answer, rd.other], day * 31 + r);
   app.append(h("p", { class: "lede" }, "Which diagnosis fits better?"), h("div", { class: "vignette" }, rd.vignette));
   app.append(h("div", { class: "choices" }, opts.map(id => {
@@ -267,6 +286,43 @@ async function share(btn, text) {
     if (navigator.share && matchMedia("(pointer: coarse)").matches) await navigator.share({ text });
     else { await navigator.clipboard.writeText(text); btn.textContent = "Copied"; setTimeout(() => btn.textContent = "Copy result", 1500); }
   } catch {}
+}
+
+/* ---------------- Feedback ---------------- */
+function openFeedback() {
+  const dlg = $("#fb");
+  const sel = $("#fb-about"), note = $("#fb-note"), msg = $("#fb-msg");
+  const items = [{ label: "General / something else", text: "" }, ...ctx.items];
+  sel.replaceChildren(...items.map((it, i) => h("option", { value: i }, it.label.length > 70 ? it.label.slice(0, 68) + "…" : it.label)));
+  sel.value = items.length > 1 ? "1" : "0";
+  msg.textContent = "";
+  dlg.showModal();
+  note.focus();
+  $("#fb-send").onclick = async e => {
+    e.preventDefault();
+    if (!note.value.trim()) { msg.textContent = "Write a note first."; return; }
+    const it = items[+sel.value];
+    const text = [
+      "inadle feedback",
+      `About: ${it.label}${it.text && !it.label.includes(it.text) ? `: "${it.text}"` : ""}`,
+      `Note: ${note.value.trim()}`,
+      "---",
+      `ref: day ${day} (${fmt(day)}) · ${ctx.mode} · ${ctx.ref || ""}`,
+      `state: ${JSON.stringify(ctx.state)}`,
+      `build: content ${C.version || "?"} (${C.built || "?"}) · app ${APP_VERSION}`,
+      `screen: ${innerWidth}x${innerHeight} · ${matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"} · ${new Date().toISOString()}`,
+    ].join("\n");
+    const log = store.get("feedback", []); log.push(text); store.set("feedback", log);
+    try {
+      if (navigator.share && matchMedia("(pointer: coarse)").matches) { await navigator.share({ text }); }
+      else { await navigator.clipboard.writeText(text); }
+      note.value = "";
+      msg.textContent = navigator.share && matchMedia("(pointer: coarse)").matches ? "Thanks!" : "Copied. Paste it to Oscar.";
+      setTimeout(() => dlg.close(), 1600);
+    } catch (err) {
+      if (err?.name !== "AbortError") { $("#fb-fallback").value = text; $("#fb-fallback").hidden = false; msg.textContent = "Copy the text above and send it to Oscar."; }
+    }
+  };
 }
 
 boot();

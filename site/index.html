@@ -30,6 +30,17 @@
 </header>
 <main id="app"></main>
 <footer>AI-written practice cases. Not clinical advice.</footer>
+<button id="fb-open" class="fb-open">Feedback</button>
+<dialog id="fb">
+  <form method="dialog">
+    <h3>Feedback</h3>
+    <label>About <select id="fb-about"></select></label>
+    <label>Note <textarea id="fb-note" rows="4" placeholder="What's wrong, confusing or good?"></textarea></label>
+    <textarea id="fb-fallback" rows="5" readonly hidden></textarea>
+    <div class="row"><button id="fb-send" class="btn primary">Send to Oscar</button><button id="fb-cancel" class="btn" value="cancel">Cancel</button></div>
+    <p id="fb-msg" class="toast"></p>
+  </form>
+</dialog>
 <script src="app.js"></script>
 </body>
 </html>
