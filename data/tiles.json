@@ -1,0 +1,546 @@
+{
+ "1": [
+  "Lines up toys repeatedly",
+  "Echoes phrases heard earlier",
+  "Insists on identical bedtime routine",
+  "Distressed by moved furniture",
+  "Intense fixation on train timetables",
+  "Covers ears at vacuum noise"
+ ],
+ "100": [
+  "Rigidity markedly reduced during intercourse",
+  "Phosphodiesterase-5 inhibitors often requested",
+  "Firmness fails before intercourse concludes",
+  "Difficulty getting hard during partner contact",
+  "Problem present most sexual encounters",
+  "Performance worry and sexual avoidance"
+ ],
+ "101": [
+  "Climaxing within one minute of penetration",
+  "Lifelong pattern since first intercourse",
+  "Better control during masturbation",
+  "Frustration after very brief intercourse",
+  "Worry about partner's satisfaction",
+  "Squeeze technique applied before peak arousal",
+  "Stop-start method tried for control"
+ ],
+ "102": [
+  "Can get erect but not climax",
+  "Climaxes only through self-stimulation",
+  "No seminal release during intercourse",
+  "Little or no semen produced",
+  "Problem present in most partnered encounters",
+  "Partner worries she isn't satisfying him",
+  "Symptoms lasting at least six months",
+  "Adequate stimulation yet no climax"
+ ],
+ "103": [
+  "Pelvic floor tightens during attempted entry",
+  "Tampon use or gynecologic exams difficult",
+  "Symptoms lasting at least six months",
+  "Present since first sexual experience"
+ ],
+ "106": [
+  "Rubbing against strangers on crowded trains",
+  "Arousal from unwilling physical contact",
+  "Brief touching of thighs in busy streets",
+  "Urges recurring for at least six months",
+  "Target unaware of being rubbed",
+  "Pattern often starting in adolescence",
+  "Distinct from accidental crowd contact"
+ ],
+ "107": [
+  "Arousal fixed on being humiliated",
+  "Recurring urges toward being bound",
+  "Pattern persisting for six months",
+  "Solo bondage leading to injuries",
+  "Distress over repeated suffering fantasies",
+  "Hidden shame about humiliation scripts"
+ ],
+ "108": [
+  "Arousal triggered by another's pain",
+  "Pattern persisting at least six months",
+  "Urges acted on with nonconsenting victim",
+  "Arousal fused with victim's fear",
+  "Fantasies escalating in intensity over years",
+  "Erotic interest in inflicted humiliation"
+ ],
+ "113": [
+  "Repeated failed attempts to cut down",
+  "Smoking more than originally planned",
+  "Morning cough despite known lung damage",
+  "Skipping social events to smoke",
+  "Needing more nicotine for same effect",
+  "Hours lost to vaping and recovery",
+  "Continued vaping after arguments with partner"
+ ],
+ "116": [
+  "Trails behind moving objects",
+  "Halos around lights at night",
+  "Brief color flashes in peripheral vision",
+  "Geometric patterns seen with eyes closed",
+  "Afterimages lingering after looking away",
+  "Objects appearing larger or smaller than usual"
+ ],
+ "120": [
+  "Socially inappropriate remarks in public",
+  "Compulsive eating of sweets",
+  "Declining work performance and poor judgment",
+  "Impulsive spending and financial mistakes"
+ ],
+ "124": [
+  "Arousal toward prepubescent children",
+  "Urges persisting at least six months",
+  "Offender at least sixteen years old",
+  "Five or more years older than victim"
+ ],
+ "125": [
+  "Chemical odor on clothing and breath",
+  "Paint stains around nose and mouth",
+  "Gasoline or butane fumes sought out",
+  "Nitrous oxide from party balloons",
+  "Cheap, legally available household products"
+ ],
+ "126": [
+  "Psilocybin mushrooms bought before festivals",
+  "Microdosing to boost productivity",
+  "Driving after taking LSD",
+  "Needing larger doses over time",
+  "Missing exams after weekend binges",
+  "Mescaline use at nightclub events"
+ ],
+ "129": [
+  "Cravings for a cigarette after quitting",
+  "Irritability starting within hours of stopping",
+  "Increased appetite after cutting down",
+  "Restlessness and inability to sit still",
+  "Trouble concentrating at work after quitting",
+  "Symptoms peaking in the first few days",
+  "Poor sleep after cutting back on vaping"
+ ],
+ "134": [
+  "Periodic sharp-wave complexes on EEG",
+  "Cortical ribboning on diffusion MRI",
+  "Myoclonus triggered by startle",
+  "Akinetic mutism in late stages",
+  "Decline over weeks to months"
+ ],
+ "17": [
+  "Symptoms lift within days of menses",
+  "Symptom-free week after bleeding starts",
+  "Daily ratings over two cycles",
+  "Late luteal phase mood collapse",
+  "Breast tenderness and bloating before bleeding",
+  "Remission once bleeding begins",
+  "Missed work tied to cycle timing"
+ ],
+ "2": [
+  "Frequently loses keys and homework",
+  "Blurts out answers early",
+  "Struggles to wait in queues",
+  "Forgets daily chores and appointments",
+  "Often sidetracked by unrelated noises",
+  "Interrupts conversations mid-sentence"
+ ],
+ "22": [
+  "Avoids buses, trains, and driving",
+  "Feels trapped standing in lines",
+  "Escape seems hard in open spaces",
+  "Avoidance persisting for six months"
+ ],
+ "23": [
+  "Fainting when blood is drawn",
+  "Avoids dogs or spiders entirely",
+  "Dental appointments avoided for years",
+  "Vasovagal response during injections"
+ ],
+ "24": [
+  "Recurring nightmares about being parted from parents",
+  "Stomachaches on school drop-off mornings",
+  "Repeated calls to a parent during school",
+  "Refuses to sleep away from home",
+  "Clings to a caregiver at the door",
+  "Fears a parent will never return",
+  "Worries kidnapping will take loved ones away",
+  "Can first emerge in adulthood, not only childhood"
+ ],
+ "25": [
+  "Silent at school despite normal speech",
+  "Communicates by nodding or pointing",
+  "Whispers only to familiar people",
+  "Speech absent in specific settings only",
+  "Often first noticed at school entry"
+ ],
+ "26": [
+  "Repeatedly checking the stove before leaving",
+  "Unwanted harm thoughts about loved ones",
+  "Silent counting to cancel bad thoughts",
+  "Relatives drawn into daily rituals",
+  "Rituals consuming over an hour daily"
+ ],
+ "28": [
+  "Kitchen counters buried under possessions",
+  "Cannot part with free newspapers",
+  "Piles blocking access to bed",
+  "Fire hazard from stacked belongings",
+  "Insight into the problem often lacking",
+  "Saving items regardless of monetary value",
+  "Landlord raises fire safety concerns"
+ ],
+ "29": [
+  "Repeatedly yanks out scalp hair",
+  "Patchy bald spots from self-plucking",
+  "Repeated failed efforts to cut back",
+  "Pulls out strands while reading",
+  "Hides thinning with hats or wigs",
+  "Chews or swallows pulled strands",
+  "Eyelash and eyebrow loss from plucking",
+  "Often starts around puberty"
+ ],
+ "3": [
+  "Misreads words that look similar",
+  "Guesses unfamiliar words from context",
+  "Takes far longer than classmates on passages",
+  "Relies on memorised sight words",
+  "Strong listening skills mask the problem"
+ ],
+ "30": [
+  "Recurrent sores from fingernail use",
+  "Scabs in various healing stages",
+  "Wounds concealed with makeup or clothing",
+  "Dermatology clinics often see first"
+ ],
+ "34": [
+  "Does not seek comfort when distressed",
+  "Resists soothing from familiar caregivers",
+  "Persistent neglect of emotional needs",
+  "Watchful and ambivalent toward adults"
+ ],
+ "35": [
+  "Distinct personas with separate names",
+  "Finding unfamiliar belongings at home",
+  "Others describing behaviour never remembered",
+  "Diagnosis often delayed for years"
+ ],
+ "36": [
+  "Forgetting beyond ordinary memory lapses",
+  "Selective blanking of stressful episodes",
+  "Not caused by intoxicants",
+  "Memories sometimes return suddenly or gradually"
+ ],
+ "37": [
+  "Watching oneself from outside the body",
+  "Feeling like an automaton",
+  "Surroundings seem foggy and colorless",
+  "Fully aware that reality is intact",
+  "Like living inside a movie",
+  "Body feels not one's own",
+  "Fear of losing one's mind",
+  "Emotional numbness during episodes"
+ ],
+ "4": [
+  "Small vocabulary for their age",
+  "Short, simple sentences",
+  "Struggles to retell a story",
+  "Grammar errors persist into school years",
+  "Limited words for expressing ideas"
+ ],
+ "40": [
+  "Hoover sign positive on testing",
+  "Weakness not following nerve distribution",
+  "Symptoms vary with distraction",
+  "Normal EEG during typical episode",
+  "Eyes closed during seizure-like events",
+  "Leg buckles but normal walking",
+  "Tremor stops when limb distracted",
+  "Sudden weakness after minor injury"
+ ],
+ "41": [
+  "Deliberately induced infections or injuries",
+  "Resists discharge from hospital wards",
+  "Clinical background or medical training",
+  "Fabricated history contradicted by records",
+  "Caregiver fabricates a child's illness",
+  "Concealed medication found in blood"
+ ],
+ "42": [
+  "Weight markedly low for age",
+  "Denies seriousness of low weight",
+  "Water loading before weigh-ins",
+  "Hides food and layers clothing"
+ ],
+ "43": [
+  "Self-induced vomiting after meals",
+  "Laxative misuse to offset calories",
+  "Dental erosion from stomach acid",
+  "Parotid gland swelling",
+  "Russell sign on knuckles"
+ ],
+ "45": [
+  "Eating dirt or clay repeatedly",
+  "Craving ice during pregnancy",
+  "Swallowing hair over many months",
+  "Lead exposure from swallowed paint chips",
+  "Bowel obstruction from swallowed string",
+  "Items with no nutritional value",
+  "Behavior persisting well past toddlerhood"
+ ],
+ "48": [
+  "Main sleep lasting nine-plus hours",
+  "Grogginess lasting an hour or more",
+  "Hitting snooze button repeatedly",
+  "Sleep inertia on abrupt waking"
+ ],
+ "49": [
+  "Sudden loss of muscle tone",
+  "Laughter triggers knee buckling",
+  "Low hypocretin-1 in spinal fluid",
+  "Sleep-onset REM periods on testing",
+  "Hypnagogic hallucinations and sleep paralysis",
+  "Orexin signaling loss in brain"
+ ],
+ "50": [
+  "Snoring with witnessed breathing pauses",
+  "Large neck circumference raises risk",
+  "CPAP adherence judges treatment success",
+  "Nocturia from fragmented night breathing"
+ ],
+ "51": [
+  "Vivid, detailed dream recall",
+  "Long, extremely unpleasant dreams",
+  "Waking quickly oriented and alert",
+  "Fear of going to sleep"
+ ],
+ "52": [
+  "Bed partner reports punching overnight",
+  "Polysomnography shows muscle activity during dreaming",
+  "Typically older men in their 50s to 70s",
+  "Falls from bed causing injuries"
+ ],
+ "53": [
+  "Drinking longer than originally planned",
+  "Persistent wish to cut back",
+  "Missed shifts after evening binges",
+  "Continued drinking despite marital arguments"
+ ],
+ "54": [
+  "Taking more than intended",
+  "Repeated failed efforts to cut down",
+  "Needing higher doses for same effect",
+  "Seeking prescriptions from multiple prescribers",
+  "Neglecting work or family duties"
+ ],
+ "57": [
+  "Needs larger wagers for the thrill",
+  "Irritability when trying to cut down",
+  "Repeated failed attempts to quit",
+  "Plans next wager during downtime",
+  "Returns to win back losses",
+  "Lies about how much is spent",
+  "Risked job or partner relationship",
+  "Asks others for bailout money"
+ ],
+ "58": [
+  "Frequently loses temper with adults",
+  "Often argues with authority figures",
+  "Refuses requests from parents or teachers",
+  "Blames others for own mistakes",
+  "Spiteful or vindictive at least twice",
+  "Touchy and easily annoyed by others",
+  "Conflicts limited to siblings don't qualify"
+ ],
+ "6": [
+  "Deficits in practical daily skills",
+  "Needs ongoing support at home",
+  "Onset before age eighteen",
+  "Trouble managing money independently",
+  "Two standard deviations below the mean"
+ ],
+ "60": [
+  "Punching walls during heated arguments",
+  "Rage far exceeding the provocation",
+  "Remorse follows each angry outburst",
+  "Verbal rage roughly twice weekly",
+  "Breaking objects in sudden fury"
+ ],
+ "61": [
+  "Items often unused or given away",
+  "Could easily afford the goods",
+  "Urge to take low-value objects",
+  "Cheap jewelry and cosmetics taken"
+ ],
+ "62": [
+  "Tension building before setting a fire",
+  "Marked fascination with fire equipment",
+  "Feels relief after fire setting",
+  "Watches fire crews at scenes",
+  "Collects fire-related items"
+ ],
+ "69": [
+  "Spreadsheets tracking every household expense",
+  "Projects stall under impossibly strict standards",
+  "Refuses to delegate, insisting on own way",
+  "Skips holidays to keep working",
+  "Lists so detailed the point gets lost",
+  "Ethically inflexible, sees compromise as wrong"
+ ],
+ "7": [
+  "Hearing voices commenting on behaviour",
+  "Flat affect mistaken for laziness",
+  "Dropping out of university course",
+  "Neglected hygiene and personal self-care"
+ ],
+ "71": [
+  "Asks others before everyday choices",
+  "Lets partner manage major life decisions",
+  "Struggles to start projects alone",
+  "Accepts demeaning treatment to keep support",
+  "Feels helpless when left alone",
+  "Rushes into new relationship after breakup",
+  "Unrealistic dread of managing alone"
+ ],
+ "74": [
+  "Pulls at lines and tubing",
+  "Symptoms worsen in the evening",
+  "Picks constantly at bedclothes",
+  "Family says patient is not themselves",
+  "Onset after hip fracture surgery",
+  "Changes emerge over hours to days"
+ ],
+ "75": [
+  "Erections intact, interest absent",
+  "Willing but no spontaneous urge",
+  "Normal testosterone on blood tests",
+  "Generalized across all situations",
+  "Lasting around six months or more",
+  "Distress felt by the man himself"
+ ],
+ "76": [
+  "Minimal pleasure during most encounters",
+  "Reduced genital sensation during intimacy",
+  "Pattern lasting at least six months",
+  "Distress strains the relationship"
+ ],
+ "77": [
+  "Never reached climax with partners",
+  "Climax reached only through masturbation",
+  "Arousal normal but peak elusive",
+  "Penetration comfortable, peak still absent",
+  "Partner frustration about sexual outcomes",
+  "Difficulty persisting for roughly six months",
+  "Lifelong pattern since first sexual experience"
+ ],
+ "78": [
+  "Substitutes 'tat' for 'cat'",
+  "Drops final consonants from words",
+  "Errors persist past typical mastery age",
+  "Hearing check returns normal results",
+  "Same mispronunciation on every repeat"
+ ],
+ "81": [
+  "Waxy flexibility of limbs",
+  "Holds odd postures against gravity",
+  "Repeats examiner's words",
+  "Fixed, unresponsive gaze with mutism",
+  "Lorazepam challenge reduces signs",
+  "Resists instructions or movement",
+  "Purposeless, excited motor activity",
+  "Imitates examiner's movements"
+ ],
+ "82": [
+  "Wish to be rid of primary sex characteristics",
+  "Wish to be treated as the other gender",
+  "Clinically significant distress about assigned sex",
+  "Wish to lose secondary sex characteristics"
+ ],
+ "83": [
+  "Counts on fingers well past peers",
+  "Freezes during timed arithmetic quizzes",
+  "Recalls times tables only by counting",
+  "Misaligns columns in multi-digit calculations",
+  "Cannot translate word problems into operations",
+  "Avoids calculating tips and budgets"
+ ],
+ "85": [
+  "Handwriting that is consistently illegible",
+  "Struggles with buttons and shoelaces",
+  "Bumps into furniture and doorframes",
+  "Often picked last for teams",
+  "Written work slower than peers",
+  "Avoids physical education lessons",
+  "Normal neurological examination findings",
+  "Clumsiness not explained by vision"
+ ],
+ "86": [
+  "Words split apart by mid-word pauses",
+  "Speech halting with silent blocks",
+  "Swapping words to dodge sticking points",
+  "Jaw and throat tightness while talking"
+ ],
+ "89": [
+  "Hugs unfamiliar adults readily",
+  "Walks off with strangers",
+  "Charming with unfamiliar adults",
+  "Climbs onto near-strangers' laps",
+  "Little wariness toward unknown adults"
+ ],
+ "90": [
+  "Searching for the person who died",
+  "Disbelief that the death occurred",
+  "Feeling that part of oneself died",
+  "Impairment persisting more than a year after bereavement"
+ ],
+ "91": [
+  "Food chewed and swallowed again",
+  "Painless, without retching or nausea",
+  "Episodes lasting at least one month",
+  "Often seen in infants and toddlers",
+  "Caregivers mistake it for reflux"
+ ],
+ "92": [
+  "Never achieved consistent daytime or nighttime dryness",
+  "Relapse after six months of dryness",
+  "Often runs in affected families",
+  "Deep sleep during episodes",
+  "Avoids sleepovers and summer camps"
+ ],
+ "94": [
+  "Skipping insulin after family arguments",
+  "Asthma flares following bereavement",
+  "Stalled wound healing despite antibiotics",
+  "Denial delaying cancer follow-up visits"
+ ],
+ "95": [
+  "Leaves bed and roams the house",
+  "Glassy-eyed, blank stare during episodes",
+  "Calm, purposeful movements rather than panic",
+  "No memory of the episode next morning",
+  "Usually begins in early childhood",
+  "Typically fades by adolescence",
+  "Arises from deep slow-wave stage",
+  "Ignores parents' attempts to communicate"
+ ],
+ "97": [
+  "Strong urge to move at rest",
+  "Creeping or crawling feelings in calves",
+  "Movement eases symptoms only temporarily",
+  "Worse in evening than daytime",
+  "Iron deficiency often found on testing",
+  "Aching or pulling sensations in thighs",
+  "Pregnancy or kidney disease as triggers"
+ ],
+ "98": [
+  "Weekend lie-ins bring brief relief",
+  "Monday mornings feel miserable and groggy",
+  "Internal clock runs consistently late",
+  "Sleep diary shows steady timing shift",
+  "Sleepiness peaks during night shifts",
+  "Sleep improves once schedule matches"
+ ],
+ "99": [
+  "No respiratory effort during pauses",
+  "Chest and abdomen stay still",
+  "Crescendo-decrescendo breathing in heart failure",
+  "Idiopathic subtype with no clear cause"
+ ]
+}

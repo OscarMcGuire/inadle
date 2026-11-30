@@ -1,0 +1,1394 @@
+[
+ {
+  "answer": 22,
+  "other": 21,
+  "vignette": "Maya, 27, stopped riding the subway eight months ago. She now avoids grocery stores unless her sister comes along, and she has not driven alone since spring. Her dread is not about being watched or judged; she worries that if she felt faint in a crowded line, no one nearby could get her out or help her. Presentations at work do not bother her at all.",
+  "discriminator": "Her fear centers on being unable to escape or get help, not on being judged or humiliated by others."
+ },
+ {
+  "answer": 22,
+  "other": 24,
+  "vignette": "Dana, 26, has stopped riding buses, driving on highways, and entering crowded grocery stores over the past eight months. She fears that if she felt faint in these places, no one could help her or she could not get out quickly. She feels calm at home alone and has no distress when her partner leaves for work. Her worry is always about the places themselves, not about being apart from anyone.",
+  "discriminator": "Her fear centers on being trapped or unhelped in public places, not on being apart from her partner or other loved ones."
+ },
+ {
+  "answer": 19,
+  "other": 20,
+  "vignette": "A 38-year-old accountant has fretted for eight months about money, her mother's health, job security, and whether she left the stove on. The fretting drifts from topic to topic and follows her into bed each night. She cannot switch it off even when she tries, and she wakes unrefreshed, tense in the shoulders, and snapping at her partner. She has never had a sudden surge of terror with racing heart and a sense of doom.",
+  "discriminator": "Diffuse worry shifting across many life areas for eight months, with no discrete abrupt episodes of terror, settles it."
+ },
+ {
+  "answer": 19,
+  "other": 15,
+  "vignette": "For eight months, a 41-year-old accountant has worried nearly every day about her mortgage, her mother's blood pressure, a coworker's tone, and whether the dog needs a vet visit. She cannot turn the thoughts off, feels keyed up, sleeps poorly, and has tense shoulders. She laughs with friends, still enjoys her weekend hikes, and describes her mood as steady.",
+  "discriminator": "Her steady mood and preserved enjoyment of hobbies argue against a depressive disorder, while the diffuse, uncontrollable worry across many life areas is the central feature."
+ },
+ {
+  "answer": 19,
+  "other": 21,
+  "vignette": "A 41-year-old bookkeeper reports about eight months of nearly daily worry that she cannot switch off. Her concerns jump from her mother's blood pressure to rent, a stray email, and whether the car needs repairs. She sleeps poorly, wakes tired, struggles to concentrate, and snaps at her partner. She is never embarrassed in front of others, and her fears have no particular audience; she is simply consumed by what might go wrong.",
+  "discriminator": "Her worries spread across many unrelated everyday domains with no focus on being judged by others, pointing away from social fear and toward diffuse worry."
+ },
+ {
+  "answer": 20,
+  "other": 19,
+  "vignette": "A 27-year-old bookkeeper was sitting calmly at her desk when her heart suddenly began racing, her chest tightened, she started sweating and shaking, and she felt certain she was dying. The surge peaked within about ten minutes. It happened three times over two months, each time out of nowhere, including while asleep at home. Since then she has skipped the gym and avoids driving on highways, fearing another episode.",
+  "discriminator": "Abrupt, unprovoked surges peaking within minutes plus sustained fear of recurrence and avoidance, rather than diffuse worry about many everyday topics."
+ },
+ {
+  "answer": 25,
+  "other": 21,
+  "vignette": "Mia, a six-year-old first grader, has not said a word to her teacher or classmates since school began in September, though she nods, points, and writes answers on paper. At home she chatters nonstop with her parents and brother, and at Sunday dinners she laughs and talks easily with her grandparents. Her parents say the pattern started at preschool and has not changed.",
+  "discriminator": "Silence is confined to school, even with peers, while she speaks freely with grandparents, so it is setting-specific rather than general social fear."
+ },
+ {
+  "answer": 25,
+  "other": 1,
+  "vignette": "Maya, age six, speaks in full sentences at home, narrating cartoons and bossing her older brother around. At school she has said nothing aloud since starting first grade four months ago. She nods, points at pictures, and writes answers on paper. She makes eye contact, plays alongside classmates during recess, and hugs her grandmother warmly. Her teacher reports she freezes when called on. No rigid routines or unusual sensory habits have been noted.",
+  "discriminator": "She engages socially and talks freely at home with no rigid routines or repetitive behaviors, so the problem is confined to specific settings like school."
+ },
+ {
+  "answer": 25,
+  "other": 58,
+  "vignette": "Six-year-old Mia chatters freely with her parents and younger brother at home. At school since September she has not spoken a word to teachers or classmates. When her teacher offered a sticker chart and a favorite toy for answering aloud, Mia's face froze and she nodded instead. She seemed distressed, not stubborn, and her reading group sits idle.",
+  "discriminator": "Mia cannot speak at school even when rewards are offered, and she shows visible distress rather than deliberate refusal, so her silence is driven by fear, not defiance."
+ },
+ {
+  "answer": 24,
+  "other": 19,
+  "vignette": "For eight months, whenever his wife travels for work, Daniel, 34, has called her every two hours, skipped a job interview across town because she could not be reached, and avoided sleeping alone. He wakes with nightmares of her plane crashing and stomachaches on departure mornings. He reports no worry about money, his health, or his job, and says the fear appears only when she is away.",
+  "discriminator": "His worry is confined to his wife being away, not spread across money, health, and work, which rules out the broad-domain worry pattern."
+ },
+ {
+  "answer": 24,
+  "other": 22,
+  "vignette": "Maya, a 34-year-old accountant, turned down a work trip because she could not stop picturing her son being hurt while she was gone. Each morning she phones him from the office and feels stomach cramps before leaving home. Nightmares about him not coming back wake her weekly. She rides crowded subway trains and shops in busy malls without any trouble, yet she cannot bear being away from her son for even one night.",
+  "discriminator": "Her fear centers on being apart from her son, not on crowded trains or malls, which cause her no trouble."
+ },
+ {
+  "answer": 24,
+  "other": 1,
+  "vignette": "Tomas, a 34-year-old accountant, has skipped three work trips since his wife's surgery last spring. He lies awake imagining she will collapse while he is away, and he calls her six times a day from the office. Before any trip he develops stomachaches and nausea. Unfamiliar hotels and last-minute schedule changes don't bother him; his fear focuses only on her being harmed while he is gone.",
+  "discriminator": "His distress centers on his wife's safety when he is away, and he tolerates changes and unfamiliar settings without difficulty, which points away from autism spectrum disorder."
+ },
+ {
+  "answer": 21,
+  "other": 70,
+  "vignette": "For about two years, Dana, a 22-year-old graduate student, has dreaded being watched while presenting or writing at the whiteboard. Her face flushes and her voice shakes, and she fears classmates will judge her as incompetent. Yet she dates steadily, has close friends, and enjoys her bookstore job, where she chats with customers without distress. Her distress is confined to being observed or evaluated.",
+  "discriminator": "Comfortable dating, close friends, and easy customer chats show her fear is confined to evaluative situations, not a pervasive lifelong pattern."
+ },
+ {
+  "answer": 21,
+  "other": 19,
+  "vignette": "Dana, 24, has dreaded team meetings for over a year. She rehearses every sentence beforehand, fearing coworkers will think she sounds foolish, and she eats lunch alone to avoid being watched. Her worries about money and health are minimal and she sleeps fine. Dana says she knows the fear is excessive, but in nearly every meeting her voice shakes and she blushes.",
+  "discriminator": "Her distress is confined to being judged by others in meetings, while her worries about money and health are minimal."
+ },
+ {
+  "answer": 21,
+  "other": 1,
+  "vignette": "Mateo, 16, has had close friends since kindergarten and chats easily with them. For about eight months he has dreaded presenting in class and eating lunch in the cafeteria, convinced classmates will think he looks foolish. He blushes, his voice trembles, and he now skips presentations entirely. He knows the fear is excessive, but he cannot stop worrying about how he appears to others.",
+  "discriminator": "Reciprocal peer friendships since early childhood, with anxiety beginning around adolescence and centered on fear of being judged, favor the anxiety diagnosis over the neurodevelopmental one."
+ },
+ {
+  "answer": 23,
+  "other": 21,
+  "vignette": "A 34-year-old woman has postponed dental cleanings for over a decade. Merely seeing the drill tray triggers pounding heart and gripping the armrests. She says the staff's opinions of her never cross her mind; the sight and sound of the instruments is what terrifies her. Her dentist recently found three untreated cavities, yet she still cancels appointments.",
+  "discriminator": "Her fear is triggered by the instruments and sounds themselves, and she explicitly reports no worry about being judged or watched by staff."
+ },
+ {
+  "answer": 23,
+  "other": 26,
+  "vignette": "Marcus, 29, has been terrified of dogs since a bite at age six. Whenever a dog comes within view, his heart races and he freezes, so he now walks his route to work a longer way to avoid them. He has no unwanted thoughts he tries to undo and no washing or checking; his fear appears only around dogs. His anxiety has persisted for years.",
+  "discriminator": "His fear is triggered only by dogs, and he reports no intrusive thoughts or repeated washing or checking to neutralize them."
+ },
+ {
+  "answer": 23,
+  "other": 31,
+  "vignette": "A 34-year-old woman has refused to board any airplane since age eight, when her fear simply grew over time. Nothing frightening ever happened to her, and she has no memory of an accident or assault. Hearing a jet overhead makes her heart pound instantly. She declined a promotion requiring travel and now drives fourteen hours to family weddings. Her dread has lasted more than twenty years.",
+  "discriminator": "No traumatic event preceded the fear, and she has no re-experiencing symptoms, so the fear is tied to a single cue rather than trauma."
+ },
+ {
+  "answer": 12,
+  "other": 8,
+  "vignette": "Maya, 24, spent nine days barely sleeping, convinced she had a plan to fund a startup worth millions. She talked so fast her roommate could not follow, wired $6,000 on impulse, and during the last three days heard a voice telling her she was chosen. Her family brought her to the hospital. Her earlier depressive stretch two years ago had no hallucinations, and between episodes she has never heard voices or held fixed false beliefs.",
+  "discriminator": "The voices occurred only during the elevated-mood episode and never between episodes, so the psychotic symptoms are not independent of mood episodes."
+ },
+ {
+  "answer": 12,
+  "other": 63,
+  "vignette": "A 31-year-old teacher was brought to the emergency department by her sister. For nine days she had felt euphoric, slept only two or three hours nightly, and talked so rapidly that colleagues could not follow her. She had booked a cross-country trip, spent $12,000 on credit cards, and announced plans to start three companies. Two years earlier she had spent six weeks in a low, tearful state.",
+  "discriminator": "A distinct elevated-mood period lasting over a week with little sleep, not brief mood shifts lasting hours to days triggered by interpersonal stress, settles it."
+ },
+ {
+  "answer": 13,
+  "other": 12,
+  "vignette": "Dana, 34, describes two weeks in her late twenties when she felt hopeless, slept poorly, lost her appetite, stopped enjoying her hobbies, and cried daily. Last spring she spent four days on little sleep, launching three side projects and talking rapidly; her sister noticed, though Dana kept working and was never admitted. She has never had a week-long elevated period.",
+  "discriminator": "Her elevated period lasted only four days and never required admission or caused psychosis, so it stays below a full-blown episode."
+ },
+ {
+  "answer": 13,
+  "other": 14,
+  "vignette": "Dana, 29, is a nurse who has had two long stretches. Last spring she slept only four hours a night for six days, talked rapidly, launched three business plans, and her coworkers noticed she was unusually energetic but she kept working. Last winter she spent nearly three weeks in bed, lost interest in everything, stopped eating regularly, and her doctor documented six qualifying low-mood symptoms. No psychosis, no hospitalization.",
+  "discriminator": "A documented three-week low period with six symptoms is a full depressive episode, which excludes cyclothymic disorder's subthreshold pattern."
+ },
+ {
+  "answer": 13,
+  "other": 63,
+  "vignette": "A 29-year-old teacher was brought in by her sister after six weeks of sleeping twelve hours a day and feeling hopeless and flat. Her sister recalled that two years earlier, for five straight days, the patient slept only three hours nightly, started three business plans, talked rapidly, and spent heavily online, though she was never hospitalized. Her current mood has not been tied to arguments with friends.",
+  "discriminator": "The sister-corroborated five-day elevated episode with several symptoms, unlike mood shifts lasting hours and triggered by interpersonal events, settles it."
+ },
+ {
+  "answer": 14,
+  "other": 13,
+  "vignette": "Maya, a 25-year-old graduate student, describes moods that have rolled up and down for years. Every few weeks she has a couple of days of racing thoughts, extra energy, and talking more than usual, followed by one or two weeks of flat mood, lost interest, and staying in bed. Her lowest stretches have never kept her from attending classes for more than a day, and she has never been hospitalized. Her pattern has lasted over three years.",
+  "discriminator": "No full depressive or elevated episode has ever occurred; her highs and lows stay subthreshold, which rules out bipolar II."
+ },
+ {
+  "answer": 14,
+  "other": 16,
+  "vignette": "Rania, 24, says her moods have swung for as long as she can remember. For over three years she has had stretches of several days where she feels unusually energized, talks fast, starts projects at night, and snaps at coworkers. Those alternate with weeks of flat mood, poor appetite, and withdrawal from friends. She has never been hospitalized, and she has never had a stretch of symptoms lasting a full week at full intensity.",
+  "discriminator": "Hypomanic-level upswings alternating with depressive dips over more than three years, without any full episode, distinguish this from a purely depressive pattern."
+ },
+ {
+  "answer": 14,
+  "other": 63,
+  "vignette": "A 26-year-old man reports his moods have alternated for about three years. Several times a month he has stretches of several days with high energy, little sleep, and fast talking, and during the low stretches that follow he withdraws for a week or two. These shifts arrive without any clear trigger, and his relationships have stayed stable throughout. He has never been hospitalized and has never had a week-long period of elevated mood or a full depressive episode.",
+  "discriminator": "Mood shifts arise without interpersonal triggers and cycle over days to weeks rather than hours, so borderline personality disorder fits poorly."
+ },
+ {
+  "answer": 18,
+  "other": 58,
+  "vignette": "Eight-year-old Marcus has been angry most of the day, nearly every day, for over a year, as his parents and teacher both describe. Between outbursts his mood never returns to baseline. He has screaming outbursts about four times weekly at home and at school, each far out of proportion to a dropped spoon or a homework question. He has never had a period of elevated or unusually energetic mood, and he has had these moods since age six.",
+  "discriminator": "Angry mood persisting most of the day, nearly every day, between outbursts, rather than defiance or argumentativeness, settles it."
+ },
+ {
+  "answer": 18,
+  "other": 15,
+  "vignette": "Eight-year-old Marcus has been angry and snappy most of every day for over a year, and his parents can see it without asking. He has rage episodes about four times a week, triggered by small things like a changed bedtime, lasting longer than the trigger warrants. Teachers report similar outbursts at school, and classmates avoid him. His parents say his mood has never dropped for two weeks; he still laughs, plays, eats and sleeps normally between flare-ups.",
+  "discriminator": "A chronic angry baseline most days for over a year, with no discrete two-week low-mood episode, settles it."
+ },
+ {
+  "answer": 18,
+  "other": 60,
+  "vignette": "Eight-year-old Mateo has been cross and angry most of every day for over a year, and his teacher notices it even during calm lessons. He has screaming rages about four times a week, lasting up to half an hour, often over small things like a dropped pencil. Between rages he stays sullen and snappy. His parents say the mood started when he was six. He has never had a stretch of elevated energy or reduced need for sleep.",
+  "discriminator": "His angry mood persists most days and is present between rages, not a normal baseline with discrete outbursts, which points to the persistent-mood diagnosis."
+ },
+ {
+  "answer": 15,
+  "other": 16,
+  "vignette": "A 34-year-old teacher comes in because for the past seven weeks she has barely enjoyed anything, wakes at 4 a.m., has lost six pounds, and cannot focus on grading. Before this, she describes herself as steady and cheerful for years. Colleagues say she seems slowed at meetings. She denies any period of elevated mood or decreased need for sleep. When asked, she admits she has thought that her family would be better off without her.",
+  "discriminator": "Symptoms began only seven weeks ago after years of normal mood, so the two-year chronic course required by the alternative is absent."
+ },
+ {
+  "answer": 16,
+  "other": 14,
+  "vignette": "A 34-year-old accountant reports feeling flat, tired, and gloomy most days for as long as she remembers. She has poor appetite, oversleeps, feels hopeless about work, and calls herself just a serious person. She has never had a stretch of unusually elevated mood, reduced need for sleep, or racing thoughts. Her low mood has not lifted for more than a few weeks in years, and it strains her marriage.",
+  "discriminator": "No lifetime period of elevated mood or reduced need for sleep exists, so any cyclothymia-type pattern of hypomanic episodes is ruled out."
+ },
+ {
+  "answer": 17,
+  "other": 16,
+  "vignette": "A 34-year-old woman keeps a daily diary for three months. Each cycle, in the final week before her period, she becomes tearful, snaps at her husband, feels overwhelmed, has breast tenderness and poor sleep. Within two days of bleeding starting, these ease, and the week after her period she feels like herself. She has missed two work deadlines and her marriage is strained.",
+  "discriminator": "Symptoms lift within days of bleeding starting and are absent the following week, a cyclical pattern rather than continuous low mood."
+ },
+ {
+  "answer": 59,
+  "other": 58,
+  "vignette": "Thirteen-year-old Marcus has repeatedly broken into neighbors' garages to take tools, and last spring he deliberately smashed a classmate's bicycle with a bat. He lies to his mother about where he goes and has run away overnight twice. His teachers report he is argumentative with adults, but his most serious problems are these thefts and destructive acts, which have led to police involvement over the past year.",
+  "discriminator": "Breaking into neighbors' garages to steal and deliberately destroying property are rights violations, not mere defiance or irritability, settling the question."
+ },
+ {
+  "answer": 59,
+  "other": 64,
+  "vignette": "Marcus, a 15-year-old, was referred after his third school suspension this year. Over the past eight months he has stolen phones from classmates, set a trash fire behind the gym, and threatened a younger student with a box cutter. Since age 11 he has skipped school often and stayed out past midnight despite his mother's rules. His grades have dropped sharply and a juvenile court referral is pending.",
+  "discriminator": "Marcus is 15, and the adult-only personality diagnosis cannot be assigned before age 18, so the childhood-onset pattern fits the other option."
+ },
+ {
+  "answer": 60,
+  "other": 63,
+  "vignette": "Marcus, a 34-year-old warehouse supervisor, reports yelling and punching a cabinet door roughly twice a week for the past year, usually after someone cuts him off in traffic or criticizes his work. He feels ashamed afterward and apologizes to his wife. His mood, sense of self, and friendships have stayed stable, and he has no fear of being abandoned by people close to him.",
+  "discriminator": "His stable sense of self, mood, and relationships, with no fear of abandonment, rules out the interpersonal and identity instability that the distractor requires."
+ },
+ {
+  "answer": 61,
+  "other": 59,
+  "vignette": "Maya, 24, has taken small cosmetics and cheap earrings from stores for six years, though she earns a good salary and never uses most items. She notices a rising pressure in her chest while walking the aisles, and once she pockets an item she feels a wave of relief. She has no fights, no truancy, and no cruelty before age 15, and she always returns or gives away what she took.",
+  "discriminator": "No fights, truancy, or cruelty before age 15 means the broader rule-breaking pattern of Conduct Disorder is absent; her theft is narrow, with tension before and relief during."
+ },
+ {
+  "answer": 61,
+  "other": 64,
+  "vignette": "Maya, 26, has a steady job and savings. Over the past two years she has taken small items from stores, like lip balm, hair ties, and a candle, things she never uses. Each time, tension builds in her chest until she slips the item into her bag, then she feels a wave of relief. She has never lied to friends or cheated anyone, and she often leaves the items in a drawer or gives them away.",
+  "discriminator": "Tension building before the act and relief during it, with no history of exploiting or deceiving others, settles it; the pattern is urge-driven, not gain-driven."
+ },
+ {
+  "answer": 58,
+  "other": 59,
+  "vignette": "Eight-year-old Marcus has argued with his teacher and his grandmother most school days for the past eight months. He refuses to put away toys when asked, blames his younger cousin for his own homework mistakes, and deliberately taps a classmate's desk to irritate him. He has never hit anyone, taken anything, or damaged property, and his mood is angry and touchy mainly when asked to follow rules.",
+  "discriminator": "The patient never shows physical aggression, theft, or property destruction; the symptoms are limited to arguing, refusing, spite, and blaming others."
+ },
+ {
+  "answer": 58,
+  "other": 18,
+  "vignette": "Eight-year-old Marcus argues with his mother about homework almost every evening and refuses to hand over his tablet when asked. At school he tells his teacher the rules are pointless and deliberately taps classmates' desks to annoy them, then blames others for it. At soccer practice and with his grandfather he is cheerful and easygoing, and his mood stays steady through most of each day.",
+  "discriminator": "His mood is pleasant and steady through most of the day rather than chronically irritable, and he has no severe outbursts, so the constant irritability required by the other option is absent."
+ },
+ {
+  "answer": 58,
+  "other": 60,
+  "vignette": "Nine-year-old Marcus has been refusing homework and bedtime requests every evening for eight months. He argues with his teacher about classroom rules, tells her she cannot make him, and blames classmates when his work is late. He often says he is annoyed by everything his parents say. Between these arguments he is calm, plays with friends, and has never hurt anyone physically. Teachers say his daily refusals have hurt his grades.",
+  "discriminator": "The pattern is steady daily arguing and refusing for over six months, with no discrete episodes of impulsive loss of control or physical aggression."
+ },
+ {
+  "answer": 62,
+  "other": 59,
+  "vignette": "A 19-year-old man sets small fires in trash bins behind his apartment building, each time after building tension and afterward feeling calm and satisfied. Over six months he has set at least four. He keeps a scrapbook of local fire reports and often watches engine crews. He has never stolen, fought, skipped school, or lied to avoid blame, and he gains nothing financially from the fires. His reasoning is clear and he uses no substances.",
+  "discriminator": "Fire is his only rule-breaking pattern, with no fighting, theft, or truancy, so it is not one of many violations driven by other goals."
+ },
+ {
+  "answer": 37,
+  "other": 20,
+  "vignette": "Maya, a 19-year-old student, has episodes lasting an hour or two where she feels she is watching herself from a few feet away, as if inside a film. Classmates look flat and distant, and the lecture hall seems foggy. During these spells she stays calm, with a normal heart rate and no urge to flee. She knows the room and her friends are real, yet the spells have cost her two exams and a part-time job this year.",
+  "discriminator": "No surge of terror or racing heart occurs: she stays calm, and the watching-from-outside unreality with intact knowledge of reality is the main complaint."
+ },
+ {
+  "answer": 37,
+  "other": 15,
+  "vignette": "A 19-year-old college student reports several brief spells each week in which her hands seem far away and the lecture hall looks like a flat, dreamlike stage set. She knows the room and her classmates are real. Between spells she sleeps well, enjoys weekend band practice, and describes her mood as normal, with no ongoing sadness or loss of interest.",
+  "discriminator": "Mood and interest are normal between episodes, and she keeps full awareness that the room and people are real, so the brief unreal spells are the whole problem."
+ },
+ {
+  "answer": 36,
+  "other": 35,
+  "vignette": "A 34-year-old woman was brought in by her sister after her husband died in a car crash. She cannot recall the three days after the funeral, including her job, the arrangements, and how she spent her nights, yet she remembers her childhood and daily routines clearly. No one has seen her take on a different name or personality, and she reports no switching. She has been sleeping poorly and feels numb and guilty.",
+  "discriminator": "The lost time is confined to a window right after a traumatic loss, while everyday life is recalled and no identity states or control shifts occur."
+ },
+ {
+  "answer": 36,
+  "other": 31,
+  "vignette": "A 34-year-old man was brought in by his sister after returning from a week-long absence with no recollection of where he had been. He cannot recall the days surrounding a serious car accident he was in last spring, and hotel receipts from that week surprised him. He reports no nightmares, no intrusive images, and no jumpiness; his memory simply has blank stretches. Neurological exam and blood tests are normal.",
+  "discriminator": "Amnesia is the central problem with no intrusive images or hyperarousal, so the memory disorder fits better than the intrusion-driven trauma disorder."
+ },
+ {
+  "answer": 35,
+  "other": 31,
+  "vignette": "A 34-year-old woman was brought to the emergency department after police found her confused at a bus station. Over several months she has repeatedly lost hours, then discovered receipts for purchases she does not remember. Her sister reports that at times a different woman answers to the name 'Jo,' speaks with a childish voice, and insists on being called that. Afterward, the patient cannot recall those episodes. She reports childhood abuse by her stepfather.",
+  "discriminator": "Separate states that take over with their own names and agency, plus amnesia for time spent in them, rather than intrusive trauma memories alone, settle it."
+ },
+ {
+  "answer": 35,
+  "other": 63,
+  "vignette": "A 34-year-old woman is brought to the ER after police find her wandering a highway. She reports losing two hours and finding a stranger's phone in her bag. Her partner says that during these episodes she speaks as a different woman named Tessa, who is older, angry, and insists on being called that. The patient has no memory of those episodes and says she feels empty, not that she is uncertain who she is.",
+  "discriminator": "A distinct named persona with its own age and temperament takes over, and the patient has amnesia for those periods, rather than mere self-image confusion."
+ },
+ {
+  "answer": 93,
+  "other": 92,
+  "vignette": "Eight-year-old Marcus has soiled his underwear with brown smears about twice a month for the past five months. His mother finds firm, dry pieces hidden in his closet and drawers. He says bowel movements hurt, so he holds them in, and his stools have been hard and infrequent since toddlerhood. He is fully toilet trained, his urinary habits are normal, and his abdomen feels full and hard on exam.",
+  "discriminator": "The soiled material is firm, dry stool rather than urine, and his urinary habits are normal, so the problem is fecal."
+ },
+ {
+  "answer": 42,
+  "other": 43,
+  "vignette": "Maya, 16, has dropped from 52 kg to 39 kg over eight months and is now 1.58 m tall, giving a BMI near 15.6. She eats one small meal a day, insists she is still too heavy, and refuses to step on a scale in front of her family. She has no episodes of eating large amounts and never vomits or uses laxatives.",
+  "discriminator": "Significantly low weight (BMI about 15.6) with no recurrent binge eating or purging in three months settles it, since the other option typically occurs at normal or near-normal weight."
+ },
+ {
+  "answer": 46,
+  "other": 42,
+  "vignette": "Maya, 17, stopped eating solid foods after choking on a piece of meat at a family dinner last spring. Since then she eats only a few smoothies and crackers daily. She has lost 9 kilograms over six months, and blood tests show iron-deficiency anemia. She relies on nutrition shakes to get through the school day. When asked about her weight, she says she is not trying to get thinner; she just dreads swallowing anything solid.",
+  "discriminator": "She explicitly denies weight or shape motives; her avoidance stems from a choking episode and dread of swallowing, with weight loss and anemia."
+ },
+ {
+  "answer": 46,
+  "other": 26,
+  "vignette": "A 16-year-old boy has eaten only a handful of safe foods since choking on a piece of meat at age twelve. He now avoids anything that resembles it, has lost 9 kg over eight months, and drinks two nutrition shakes daily. His iron is low and he has stopped attending weekend meals with friends. He describes no worry about weight or shape, only fear that food will get stuck again.",
+  "discriminator": "His avoidance stems from a real past choking episode, with no obsessional thoughts, rituals, or contamination worries driving it."
+ },
+ {
+  "answer": 44,
+  "other": 43,
+  "vignette": "Dana, 34, eats large amounts of food several times each week, usually in the evening after her children are asleep. During these episodes she feels unable to stop, eats much faster than usual, and continues until uncomfortably full. She eats alone and feels disgusted and ashamed afterward. She has done this for six months. She never vomits, takes laxatives, fasts, or exercises extra after eating, and she says she simply lies awake regretting it.",
+  "discriminator": "The absence of any compensatory behavior (no vomiting, laxatives, fasting, or extra exercise) after eating rules out bulimia nervosa."
+ },
+ {
+  "answer": 43,
+  "other": 44,
+  "vignette": "Maya, 19, eats a large amount of food in about two hours, feeling unable to stop, roughly three times a week. Afterward she induces vomiting in her dorm bathroom, and does so about twice a week for the past four months. Her weight has stayed near her usual range. She says her mood sinks whenever the scale creeps up, and she hides the vomiting from roommates.",
+  "discriminator": "Self-induced vomiting about twice weekly for four months, following the eating episodes, is the compensatory behavior that Binge-Eating Disorder lacks."
+ },
+ {
+  "answer": 45,
+  "other": 46,
+  "vignette": "Maya, a 4-year-old, has been eating handfuls of dirt and chalk from the backyard almost daily for the past five months. Her parents say she eats her regular dinners and snacks without fuss, and her pediatrician confirms her weight has climbed steadily along her growth curve. She is otherwise developing typically, attends preschool, and plays well with peers. Her family's household has no tradition of ingesting earth or chalk.",
+  "discriminator": "She keeps eating regular meals with no food avoidance or weight loss, yet persistently swallows dirt and chalk, substances with no nutritional value, for months."
+ },
+ {
+  "answer": 45,
+  "other": 91,
+  "vignette": "A 4-year-old boy has been eating dried clay from the backyard almost every day for the past six months, despite his mother moving the bags out of reach. His appetite for regular meals is normal, he gains weight appropriately, and he has no vomiting after meals. Pediatric labs show normal iron and hemoglobin. He seems proud of finding new pieces to swallow.",
+  "discriminator": "He repeatedly swallows clay itself, a nonfood substance, rather than food he has brought back up and rechewed."
+ },
+ {
+  "answer": 45,
+  "other": 80,
+  "vignette": "A four-year-old boy has eaten small amounts of dirt from the backyard and bits of painted drywall chips for the past five months. His mother found paint flakes in his stool, and his pediatrician noted he is otherwise healthy with normal growth. He hides the chips when asked and swallows them, not just chews or handles them.",
+  "discriminator": "The child actually swallows the dirt and paint chips, rather than only handling or chewing them."
+ },
+ {
+  "answer": 91,
+  "other": 43,
+  "vignette": "Maria, a 4-year-old with intellectual disability, has been seen for weight loss over six months. Her mother reports that about twenty minutes after meals, food drifts back up into her mouth. Maria looks relaxed, chews it again, and swallows it without gagging, grimacing, or abdominal strain. She eats normal portions, never binges, and shows no interest in her body or weight.",
+  "discriminator": "Food returns effortlessly without nausea or retching and is re-chewed, with no binge eating and no weight- or shape-driven purging."
+ },
+ {
+  "answer": 91,
+  "other": 46,
+  "vignette": "Maya, a 9-year-old with mild intellectual disability, eats normal portions at every meal and enjoys a wide variety of foods. For the past seven months, about twenty minutes after eating she looks relaxed, brings food back up into her mouth, chews it again, and swallows it. She shows no gagging, nausea, or abdominal pain, and her mother reports she never seems distressed. Her pediatrician found normal stomach and bowel studies.",
+  "discriminator": "Effortless food re-chewing after meals for months, with normal intake and no fear or sensory aversion, settles it; restriction-based ARFID lacks this."
+ },
+ {
+  "answer": 82,
+  "other": 27,
+  "vignette": "Marco, 19, has told his family since age 14 that he is a man, not a girl. For two years he has asked friends and his employer to use male pronouns and his chosen name, and he quit his job after coworkers kept using his birth name. He wants his chest flattened and his periods stopped, and he says his whole body feels like the wrong sex, not one area he dislikes.",
+  "discriminator": "He insists he is male and wants his whole body and social role changed to match, not one feature improved."
+ },
+ {
+  "answer": 82,
+  "other": 110,
+  "vignette": "Maya, a 16-year-old, has told her parents since age ten that she is a girl. For the past two years she has asked to be called by a new name and to be addressed with female pronouns at school. She feels intense distress about developing male facial hair and a deepening voice, and she has stopped swimming with her team. Her grades have dropped and she withdraws from friends. She has no sexual interest in wearing women's clothing.",
+  "discriminator": "Her persistent identity as a girl and distress about male body features, not arousal from wearing women's clothing, settles it."
+ },
+ {
+  "answer": 74,
+  "other": 81,
+  "vignette": "A 74-year-old woman was admitted three days ago with pneumonia. Over two days her daughter says she has become 'not herself.' She cannot sustain attention during conversation, loses track mid-sentence, misstates the date, and is worse at night, pulling at her IV line. Her alertness rises and falls across the day. Her limbs move freely, and she speaks fluently whenever she is attentive.",
+  "discriminator": "Free limb movement without posturing, rigidity, or mutism, plus inattention that fluctuates alongside an infection, settles it as delirium rather than catatonia."
+ },
+ {
+  "answer": 134,
+  "other": 74,
+  "vignette": "A 63-year-old retired teacher has worsened steadily over ten weeks, forgetting recent conversations and now needing her daughter to manage her pills and bank accounts. Her attention is consistently intact on bedside testing and was never fluctuating. Examination reveals jerky muscle twitches triggered by startle and an unsteady gait. Labs and infection screens are unremarkable.",
+  "discriminator": "Steady, progressive decline over weeks with intact attention and no fluctuating arousal argues against an acute attention disturbance and favors the progressive prion disorder."
+ },
+ {
+  "answer": 123,
+  "other": 74,
+  "vignette": "A 52-year-old electrician fell from scaffolding six months ago and struck his head on concrete. His wife says he once ran the household budget and job schedule with ease, but now forgets appointments and misplaces tools. Formal testing confirms slowed processing and poor recall compared with his prior work record. His attention has stayed steady at every visit, never worsening over hours, and he can no longer manage his own medications or finances.",
+  "discriminator": "Attention stays steady across visits with no fluctuation over hours, ruling out an acute fluctuating illness; the deficits are persistent and follow a documented head strike."
+ },
+ {
+  "answer": 118,
+  "other": 74,
+  "vignette": "A 71-year-old retired teacher has slowly worsened over 18 months, misplacing tools and struggling with bills. His wife reports good and bad days, staring spells, and he describes a child sitting in the corner most evenings. He shouts out in sleep, acting out dreams, and his handwriting has shrunk. No infection, medication change, or hospital stay preceded these changes, and symptoms have never fully cleared.",
+  "discriminator": "Slow, steady 18-month course with no preceding infection, medication change, or hospitalization, rather than abrupt onset with a clear medical trigger, points away from delirium."
+ },
+ {
+  "answer": 119,
+  "other": 74,
+  "vignette": "A 71-year-old man with hypertension and diabetes was brought in by his daughter. Over the past six months, his memory and planning have declined in two steps, each following a sudden episode of right-sided weakness. Since the last step he can no longer manage his bills or pills without help. He is alert and oriented, serial attention testing is intact, and the decline has persisted for months without day-to-day fluctuation.",
+  "discriminator": "Months-long course with stepwise decline after discrete episodes and intact, non-fluctuating attention rules out an acute confusional state."
+ },
+ {
+  "answer": 119,
+  "other": 118,
+  "vignette": "Harold, a 71-year-old with high blood pressure and a smoking history, reports that his thinking dropped sharply over two days after a brief episode of right-arm weakness, then leveled off. He now needs his daughter to manage his bills and pill organizer. He sees no people or animals that are not there, has no tremor or shuffling gait, and his alertness is steady from morning to night. Brain MRI shows several small deep infarcts and extensive white matter change.",
+  "discriminator": "Stepwise decline after a transient focal weakness, with infarcts on MRI and no hallucinations, parkinsonism, or fluctuating alertness, settles it."
+ },
+ {
+  "answer": 73,
+  "other": 74,
+  "vignette": "A 71-year-old retired pharmacist is brought in by his daughter, who says over the past 18 months he has repeated the same questions, misplaced his keys, and missed two dental appointments. He manages his own bank account and medications with a pill organizer, though he now writes everything on a calendar. He is alert and attentive during the visit, and his testing shows memory scores roughly 1.5 standard deviations below his age peers, while his prior work performance was excellent.",
+  "discriminator": "Gradual 18-month course with intact alertness and attention, plus testing showing memory deficits below age norms while he still manages finances and medications independently."
+ },
+ {
+  "answer": 2,
+  "other": 1,
+  "vignette": "Marcus, age nine, is distracted during math worksheets and during video games, forgets his lunch box most mornings, and loses two jackets this semester. Teachers note he leaves his seat and blurts answers, and his mother says he interrupts dinner conversations. His peer interactions are warm, he makes eye contact, and he shows no unusual routines. Symptoms began in second grade, when he was about six.",
+  "discriminator": "Intact reciprocal social communication and absence of restricted, repetitive behaviors, with problems across home and school, settle it."
+ },
+ {
+  "answer": 1,
+  "other": 87,
+  "vignette": "Eight-year-old Marcus rarely makes eye contact with classmates and struggles to take turns in conversation, often talking past others. He lines up his toy cars by color every morning before school, and becomes distressed when his bus route changes. His teacher notes he has known these social gaps since preschool. He can understand what peers feel when told directly, but misses hints.",
+  "discriminator": "Lining up toys by color and distress over route changes are restricted, repetitive behaviors; their presence rules out the distractor."
+ },
+ {
+  "answer": 1,
+  "other": 6,
+  "vignette": "Jonah, 7, reads at a fourth-grade level and solves math problems quickly. He dresses himself, packs his own bag, and follows multi-step morning routines without help. He rarely makes eye contact, seldom shares his excitement about trains with classmates, and does not respond to peers' bids for play. He lines up toy cars by color, becomes distraught when his school route changes, and covers his ears at the cafeteria.",
+  "discriminator": "Reading at grade level and independent self-care show intellectual and adaptive functioning are intact, ruling out global impairment; the social and restricted-pattern features reflect the diagnosis."
+ },
+ {
+  "answer": 1,
+  "other": 34,
+  "vignette": "Marcus, age 4, was raised in a stable home with consistent caregivers and no known adversity. Since babyhood he has lined up toy cars by color and becomes distressed when his bedtime routine changes. He rarely points to share interest, avoids eye contact during conversation, and seems not to notice when peers try to join his games. Hearing the vacuum sends him into tears.",
+  "discriminator": "Social differences and lined-up toys were evident from infancy despite stable, consistent caregiving, so the cause is not early severe deprivation."
+ },
+ {
+  "answer": 86,
+  "other": 78,
+  "vignette": "Six-year-old Mateo knows every word he wants to say, but when he speaks, he repeats the first sound of words like 'b-b-ball' and freezes on 'tomorrow' with a tight jaw. His pronunciation of sounds is accurate when he is calm and reading aloud. He now avoids answering questions in class and asks his mother to order for him at restaurants.",
+  "discriminator": "His sounds are articulated correctly when calm, so the errors are interrupted flow with facial tension and avoidance, not consistent sound substitutions."
+ },
+ {
+  "answer": 85,
+  "other": 1,
+  "vignette": "Eight-year-old Maya struggles to button her shirt, cannot catch a ball thrown from a few feet, and writes so slowly that she falls behind in class. She has no trouble with other children: she chats easily, shares toys, reads social cues at recess, and enjoys imaginative play. Her teacher notes she tires quickly during PE. Neurological exam is normal, vision is 20/20, and her IQ is average.",
+  "discriminator": "Social interaction and play are typical, with no social-communication deficits or restricted, repetitive behavior; the problem is isolated motor performance."
+ },
+ {
+  "answer": 85,
+  "other": 6,
+  "vignette": "Eight-year-old Ben has handwriting so slow he finishes half of each worksheet, cannot button his coat, and is picked last in ball games. He bumps into furniture and tires quickly during PE. His standardized motor testing sits at the 3rd percentile for age. His full-scale IQ is 107, and he manages dressing, bathing, reading, and friendships with age-appropriate independence. His motor difficulties have persisted since kindergarten despite daily practice.",
+  "discriminator": "Typical IQ of 107 and age-appropriate adaptive skills show cognition is intact, so the isolated motor deficit is the explanation."
+ },
+ {
+  "answer": 6,
+  "other": 4,
+  "vignette": "Marcus, a 9-year-old, was referred after struggling in every grade. He speaks in short phrases but also cannot count coins, dress himself without prompts, or plan a simple errand. Standardized testing showed a nonverbal score of 55 and a full-scale score of 58. At home he still needs supervision for bathing and crossing streets.",
+  "discriminator": "His nonverbal score is also far below normal, and deficits span reasoning and daily self-care, not just language, so a language-only explanation fails."
+ },
+ {
+  "answer": 6,
+  "other": 1,
+  "vignette": "Marcus, age 10, chats easily with classmates, makes eye contact, shares toys, and enjoys imaginative play with his cousins. He lags well behind peers in reading, struggles to solve simple word problems, and cannot yet count coins or dress without prompting. Standardized testing placed his overall reasoning and learning far below age expectations. At home he needs supervision for cooking, bathing, and crossing streets, and his teacher reports these gaps have been present since preschool.",
+  "discriminator": "Intact reciprocal social play and no restricted repetitive behaviors rule out the social-communication option; broad reasoning and daily-living deficits from preschool settle it."
+ },
+ {
+  "answer": 4,
+  "other": 78,
+  "vignette": "Mateo, a four-year-old, is brought in because his preschool teacher says he rarely answers questions with more than two words. He pronounces every sound clearly, and strangers understand him easily. He often misses words for familiar objects and cannot follow two-step directions. Standardized testing places his understanding and expression about two standard deviations below peers. Hearing is normal, nonverbal reasoning is typical, and these patterns have been present since age two.",
+  "discriminator": "His sounds are produced accurately and intelligibility is intact; the deficit is in understanding and forming words and sentence grammar, not sound production."
+ },
+ {
+  "answer": 4,
+  "other": 1,
+  "vignette": "Mateo, a 6-year-old, has used only two-word phrases and struggles to follow multi-step directions at school. Standardized testing shows his receptive and expressive vocabulary and sentence grammar scores sit nearly two standard deviations below peers. He plays with classmates, joins group games, and has no unusual routines or fixations. His nonverbal reasoning and puzzle performance are average, and his hearing screening was normal. Teachers report he withdraws during conversations only when he cannot understand what is said.",
+  "discriminator": "Social withdrawal occurs only when he cannot understand speech, and he shows no restricted routines or fixations, so the problem is language, not a broader social-communication disorder."
+ },
+ {
+  "answer": 4,
+  "other": 6,
+  "vignette": "Marcus, a 6-year-old, has spoken with short two- to three-word phrases since age two and still uses simple sentences with omitted endings. He struggles to retell a story in order and often misses the meaning of multi-step directions, and his teacher notes he falls behind classmates in reading comprehension. His parents say he is affectionate and plays well with peers. Hearing screening is normal, and on a block-design puzzle task and matrix-reasoning items his performance falls in the average range for his age.",
+  "discriminator": "Nonverbal reasoning on block-design and matrix tasks is within the average range, so broad cognitive impairment does not explain the deficit."
+ },
+ {
+  "answer": 4,
+  "other": 2,
+  "vignette": "Six-year-old Dario is brought in because his kindergarten teacher says he struggles to follow multi-step directions and his sentences remain short and grammatically simple. He was walking at twelve months, and his parents describe him as focused during play, sitting through long picture books without fidgeting. Standardized testing puts his receptive and expressive scores about two standard deviations below age mean, while his nonverbal reasoning sits in the average range. His hearing is normal.",
+  "discriminator": "Attention is described as typical, so the deficit is measured test performance well below age mean, not inattention or hyperactivity."
+ },
+ {
+  "answer": 79,
+  "other": 80,
+  "vignette": "Eight-year-old Marcus has had sudden, brief eye blinking and nose twitching since age seven. The movements are nonrhythmic, come on without warning, and he can briefly hold them back. They have come and gone in intensity for about two and a half years, worse during exam stress and better when absorbed in video games. He makes no sounds, and no vocal symptoms have ever appeared. Neurologic exam is normal and he takes no medications.",
+  "discriminator": "Movements are sudden and nonrhythmic rather than repetitive rocking or flapping, and they began at age seven, not in toddlerhood."
+ },
+ {
+  "answer": 87,
+  "other": 1,
+  "vignette": "Eight-year-old Marcus speaks in fluent, grammatically accurate sentences with a large vocabulary. At recess he struggles to join group games and takes a friend's sarcastic remark as a sincere insult. When retelling a story, his events arrive out of order and he rarely checks whether listeners understood. He enjoys changing games, keeps no fixed routines, and shows no repetitive movements or narrow obsessive interests. These difficulties have been noticeable since preschool.",
+  "discriminator": "Marcus shows no restricted or repetitive behaviors, fixed routines, or narrow intense interests, so his deficits are confined to social communication."
+ },
+ {
+  "answer": 87,
+  "other": 4,
+  "vignette": "Nine-year-old Maya speaks in full, elaborate sentences with an advanced word list. Her teacher says she answers questions accurately but often ignores a classmate's comment and launches into a long lecture on dinosaurs. At recess she takes others' jokes literally and misreads sarcasm. Her standardized test scores for word knowledge and sentence building are above average.",
+  "discriminator": "Above-average vocabulary and sentence-building scores mean structure is intact; the problem is using and interpreting language in conversation."
+ },
+ {
+  "answer": 87,
+  "other": 6,
+  "vignette": "Eight-year-old Mateo speaks in full, grammatical sentences and has a large vocabulary. At recess he launches into lengthy monologues about dinosaurs, ignoring classmates who try to change the subject. When his teacher said she was 'over the moon' about his drawing, he asked whether she had actually left the planet. He dresses himself, manages homework independently, and scored in the average range on a nonverbal reasoning test.",
+  "discriminator": "Average nonverbal reasoning and independent self-care show his cognitive and daily-living abilities are within the expected range, ruling out global delay."
+ },
+ {
+  "answer": 83,
+  "other": 6,
+  "vignette": "Marisol, age 10, reads two grades above her peers and handles complex science reasoning with ease. Despite six months of structured tutoring with explicit practice, she still counts on her fingers for 7 plus 5 and makes column-alignment errors in subtraction. Her full-scale cognitive profile falls in the average range, and she manages daily chores, dressing, and friendships independently.",
+  "discriminator": "Average general cognitive ability and independent daily living show the deficit is confined to math rather than global, which settles it against the global-deficit option."
+ },
+ {
+  "answer": 3,
+  "other": 6,
+  "vignette": "Ethan, age nine, is a third grader who scored in the average range on full cognitive testing and understands spoken stories well. He decodes words slowly, guesses from pictures, and needs twice as long as classmates to read a paragraph. Despite eight months of targeted phonics tutoring, his oral reading remains far behind peers. At home he manages chores, dresses himself, and handles money and schedules independently.",
+  "discriminator": "Average cognitive scores with age-appropriate adaptive skills at home rule out the broader cognitive diagnosis; reading deficit persists despite eight months of targeted tutoring."
+ },
+ {
+  "answer": 84,
+  "other": 6,
+  "vignette": "Marcus, a 14-year-old in eighth grade, scored in the high average range on full-scale IQ testing and manages his science class reading with ease. He explains lab procedures fluently and wins debate rounds. Yet his essays are riddled with misspelled common words, run-on sentences, and paragraphs that jump between unrelated points. These writing problems have persisted for over a year despite tutoring and extra practice, and he now dreads any assignment requiring pen or keyboard.",
+  "discriminator": "Full-scale IQ in the high average range rules out a global intellectual deficit; the difficulty is confined to written output."
+ },
+ {
+  "answer": 84,
+  "other": 4,
+  "vignette": "Nine-year-old Ben explains complex plots fluently at dinner, using rich vocabulary and well-formed sentences, and his teacher agrees he follows classroom discussions easily. Yet his stories are short, misspelled even on common words like 'because,' and jumbled, with sentences running together and no clear order. Standardized testing places his output well below peers, though his oral and listening scores are average. Despite a full term of extra support, the problems persist, and he now dreads homework.",
+  "discriminator": "Speech and listening are average, so the deficit is confined to producing text on paper rather than to spoken language."
+ },
+ {
+  "answer": 78,
+  "other": 4,
+  "vignette": "A four-year-old boy says 'tat' for 'cat' and 'poon' for 'spoon', and his preschool teacher and grandmother often cannot understand him. He uses full four-word sentences, follows multi-step directions, and his vocabulary matches peers. His hearing screened normally, and his mouth structure is typical. Sentence grammar and comprehension are age-appropriate on every test.",
+  "discriminator": "Vocabulary, grammar, and comprehension are all intact, so the problem is confined to producing speech sounds."
+ },
+ {
+  "answer": 78,
+  "other": 87,
+  "vignette": "Four-year-old Mateo's preschool teacher says strangers often cannot understand him. He says 'tat' for 'cat,' 'doh' for 'dog,' and drops final consonants in most words. His language comprehension and vocabulary match peers, and he takes turns well in conversation. A hearing screen last month was normal, and his parents report the pattern since toddlerhood.",
+  "discriminator": "Persistent consonant substitutions and dropped final consonants that make his speech hard to understand, while his turn-taking and social language are intact."
+ },
+ {
+  "answer": 80,
+  "other": 26,
+  "vignette": "Three-year-old Mateo bangs his head against his crib rail several times a day, leaving a bruise on his forehead. His mother says the rhythmic rocking and hand flapping calm him when he is excited or bored. He shows no fear or distress about the movements and never describes unwanted thoughts. Since he began this at age two, he has stopped joining playground activities, and his preschool teacher reports he cannot focus during circle time.",
+  "discriminator": "No intrusive unwanted thoughts drive the movements; they are self-soothing, and they impair his play and learning, which settles it."
+ },
+ {
+  "answer": 80,
+  "other": 29,
+  "vignette": "Maya, a 2-year-old, has flapped her hands and rocked her whole body rhythmically since age 18 months, mostly when excited or bored. Episodes last many minutes and now keep her from joining playgroup or sitting for story time. Her movements never involve touching her body, and she has no bald patches or hair loss. She feels no urge building beforehand.",
+  "discriminator": "The rhythmic whole-body hand and body movements are not aimed at hair and cause no hair loss, unlike hair-focused behavior."
+ },
+ {
+  "answer": 80,
+  "other": 1,
+  "vignette": "A three-year-old boy has banged his head against his crib rails and bedroom wall every evening since age two, leaving scalp bruises. The rhythmic rocking interrupts his play and preschool learning. He makes eye contact, shares toys, points to request items, and engages in back-and-forth play with his siblings. His pediatrician finds normal hearing and no neurological problem, and his social communication is typical for his age.",
+  "discriminator": "Intact social communication and reciprocal play mean the movements are not a core autism feature, and the injury and learning interference warrant separate diagnosis."
+ },
+ {
+  "answer": 5,
+  "other": 79,
+  "vignette": "Eight-year-old Ben has blinked his eyes and jerked his shoulder almost daily since age five. For the past two years he has also made repeated throat-clearing and sniffing noises, and sometimes barks out a short word. The movements and sounds get worse when he is tired or excited and ease when he concentrates on a video game. His symptoms have persisted for over three years.",
+  "discriminator": "Ben has had both multiple motor movements and vocal sounds for over a year, so a single-type disorder cannot explain his presentation."
+ },
+ {
+  "answer": 5,
+  "other": 26,
+  "vignette": "Eight-year-old Marcus has had sudden, brief jerks of his neck and shoulder, plus repeated throat clearing and sniffing, for about two years. He notices a tightening urge in his neck just before each jerk, and releasing it brings brief relief. He reports no unwanted thoughts or worries driving the actions. Symptoms worsen when he is tired or excited and ease when he is absorbed in building blocks.",
+  "discriminator": "The movements are sudden and brief, preceded by a premonitory urge, with no intrusive thoughts driving them, which excludes OCD."
+ },
+ {
+  "answer": 27,
+  "other": 42,
+  "vignette": "A 19-year-old college student spends forty minutes each morning checking her nose from every angle in the mirror and asks her dermatologist twice about cosmetic rhinoplasty. Her friends say it looks normal. She has skipped lectures and avoids photos. Her BMI is 23, she eats regular meals, and she says her body size is never a concern.",
+  "discriminator": "The fixation on one specific nose feature, with normal BMI, regular eating, and no fear of fatness, settles it."
+ },
+ {
+  "answer": 27,
+  "other": 26,
+  "vignette": "Mateo, 19, spends about three hours daily under bright lights checking the bridge of his nose in mirrors and photos. He says it looks bumpy and too wide, though his dermatologist and friends see nothing unusual. He has skipped class photos, avoids group selfies, and has asked two surgeons about rhinoplasty. His mirror checking and reassurance seeking are only about how his face looks, never about germs, harm, or order.",
+  "discriminator": "His intrusive thoughts and rituals center only on how his nose looks, not on germs, harm, or needing things orderly."
+ },
+ {
+  "answer": 27,
+  "other": 21,
+  "vignette": "Dana, 19, spends nearly two hours each morning studying her nose in the mirror and has had three rhinoplasty consultations. She insists the bridge looks crooked, though her surgeon and family see nothing unusual. She skipped her college presentation because she believed classmates would fixate on it. Her fear centers on that nose rather than on being judged in general.",
+  "discriminator": "Her fear is confined to one nose feature that others cannot see, with hours of daily mirror checking, rather than a general fear of evaluation."
+ },
+ {
+  "answer": 30,
+  "other": 29,
+  "vignette": "Dana, 19, spends evenings picking at small bumps on her cheeks and forehead with her fingernails and a tweezer. She has tried to stop several times, promising herself she would quit, but returns to it within days. Her face has scabs and a scar, and she avoids dates and wears heavy concealer to work. Her eyebrows and scalp look full.",
+  "discriminator": "The behavior is aimed at her skin itself, producing scabs and scarring, while her hair and scalp are unaffected, so hair pulling is ruled out."
+ },
+ {
+  "answer": 28,
+  "other": 26,
+  "vignette": "A 58-year-old widower lives alone. His kitchen counters and both bedroom chairs are buried under newspapers, mail, and broken appliances he insists might be useful someday. He feels real distress whenever his daughter suggests discarding anything, though he admits he has no fear that something bad will happen if he throws things away. Stacks now block his stove and bed, and a neighbor reported a fire hazard.",
+  "discriminator": "The distress is tied to parting with items and a sense they're needed, not to intrusive fears or rituals that neutralize them."
+ },
+ {
+  "answer": 26,
+  "other": 19,
+  "vignette": "Maya, 19, has been unable to stop a sudden image of her younger brother being hurt. She recites a set counting sequence silently forty times each time it appears, then says a prayer to cancel it. She knows the image is baseless and hates it. These rituals take about three hours daily, and she has skipped classes because of them.",
+  "discriminator": "The counting and prayer are performed specifically to cancel an unwanted intrusive image, which is a neutralizing ritual rather than worry about realistic problems."
+ },
+ {
+  "answer": 26,
+  "other": 27,
+  "vignette": "A 19-year-old college student washes her hands until the skin cracks, fearing invisible germs from doorknobs will sicken her infant nephew. She recognizes the fear as excessive yet cannot stop, and she rechecks the stove five times before leaving. Washing and checking consume about three hours daily, and she has skipped classes to finish them. Her appearance has never bothered her.",
+  "discriminator": "Her preoccupation is contamination and checking, not appearance, which rules out body dysmorphic disorder."
+ },
+ {
+  "answer": 26,
+  "other": 28,
+  "vignette": "Marcus, 27, checks that the stove is off and the door is locked up to forty times before leaving home. Each time, an unwanted image of a fire he caused floods his mind, and he feels he must repeat the check until it feels right. He knows the image is irrational, but says stopping makes his chest tighten. His apartment is clean and uncluttered, and he has never kept or struggled to discard possessions.",
+  "discriminator": "Checking is driven by an unwanted fire image and is neutralized by repeating the check, with no clutter or saving of possessions."
+ },
+ {
+  "answer": 29,
+  "other": 80,
+  "vignette": "Maya, a 16-year-old, noticed a thinning patch above her left ear that she has hidden with a headband for months. She pulls strands while doing homework or scrolling her phone. She has tried keeping her hands busy, wearing gloves at night, and setting a rule to stop, but within days she is pulling again. The pulls are deliberate, aimed at particular strands, and she feels ashamed. Her scalp exam is otherwise normal.",
+  "discriminator": "Repeated failed attempts to stop, plus deliberate targeting of specific strands, point to hair pulling rather than a rhythmic, non-purposive movement disorder."
+ },
+ {
+  "answer": 29,
+  "other": 27,
+  "vignette": "A 16-year-old girl has pulled hair from her scalp for three years, mostly while doing homework or watching television. She has noticed a thinning patch above her left ear and has repeatedly promised herself, and her mother, that she will stop, but the urge returns within days. She says she has no concern about her looks and never checks her reflection; the pulling simply happens without thought about how she looks.",
+  "discriminator": "The patient repeatedly tried and failed to stop pulling, and she has no appearance preoccupation; she pulls automatically, not to fix a perceived flaw."
+ },
+ {
+  "answer": 105,
+  "other": 64,
+  "vignette": "Daniel, 27, has felt intense arousal for about two years when he shows his genitals to women walking alone in parks. He fantasizes about it most days and has done it roughly monthly, always with strangers who did not expect it. He has no history of theft, fighting, lying for gain, or disregard for others' safety. He is ashamed and distressed, and he recently sought help after nearly losing his job.",
+  "discriminator": "Arousal is focused on showing genitals to unsuspecting strangers for over six months, with no broader pattern of theft, deceit, or rule-breaking."
+ },
+ {
+  "answer": 109,
+  "other": 110,
+  "vignette": "For eight months, a 26-year-old man has felt intense, recurring arousal when he sees women's feet in sandals or high heels, and he spends several hours weekly searching online for photos of them. He has been caught staring at shoes on a partner's feet, and his girlfriend now threatens to leave. He has never wanted to dress in women's clothing; his arousal is directed at the shoes and feet themselves.",
+  "discriminator": "The arousal targets feet and footwear rather than clothing worn to dress as the other sex, which is what transvestic disorder requires."
+ },
+ {
+  "answer": 109,
+  "other": 106,
+  "vignette": "A 24-year-old man has spent the past two years becoming intensely aroused by women's shoes. He spends hours each week browsing online listings and has collected more than forty pairs, hiding them in a storage unit. His girlfriend discovered the collection and threatened to leave. He reports he has never touched anyone without permission and feels ashamed of the hidden spending.",
+  "discriminator": "Arousal centers on an inanimate object (shoes) with no unwanted touching of others, ruling out the option based on rubbing against nonconsenting people."
+ },
+ {
+  "answer": 109,
+  "other": 104,
+  "vignette": "A 24-year-old man has, for over two years, felt intense sexual arousal whenever he handles women's knee-high leather boots. He spends several hours weekly searching auction sites for used pairs, has run up debts buying them, and his girlfriend has threatened to leave over it. He has never watched strangers or touched anyone.",
+  "discriminator": "Arousal is tied to a nonliving object, leather boots, and he never watches unsuspecting people, which rules out the observation-based alternative."
+ },
+ {
+  "answer": 106,
+  "other": 105,
+  "vignette": "Daniel, 26, has for about two years felt intense sexual arousal when he presses against strangers on crowded subway platforms. He has done this roughly weekly and feels ashamed, yet he keeps seeking packed trains. He has never shown his genitals to anyone, and he has not done anything sexual with others in private. He wants help because the urges are costing him sleep and his job.",
+  "discriminator": "His arousal comes from pressing against unwilling people in crowds, with no genital display, which rules out the exposure-based alternative."
+ },
+ {
+  "answer": 106,
+  "other": 104,
+  "vignette": "For the past 18 months, Daniel, 34, has repeatedly sought out crowded subway cars during rush hour. He times his position so he can press against the thighs of women who cannot see him, and he feels intense arousal during contact. He has been stopped twice by strangers who confronted him. He reports feeling ashamed and wants help before his job is at risk.",
+  "discriminator": "The arousal comes from physically pressing against the thighs of unaware strangers, not from watching anyone."
+ },
+ {
+  "answer": 106,
+  "other": 64,
+  "vignette": "For two years, a 24-year-old man has felt intense sexual excitement when pressing against strangers on crowded subway cars. He targets women he does not know, waits for the doors to close, and then rubs against them. Otherwise he holds steady employment, keeps friendships, pays his bills on time, and has no history of lying, fighting, or theft before age 18. He says the urges dominate his thoughts and he feels ashamed.",
+  "discriminator": "The arousal is tied specifically to touching unaware strangers in crowds, and his otherwise responsible life and lack of misconduct before age 15 argue against a pervasive disregard for others' rights."
+ },
+ {
+  "answer": 124,
+  "other": 64,
+  "vignette": "Dana, 29, has had intense sexual urges toward young children for over two years, mostly girls under ten he sees at his sister's church. He has no history of theft, fraud, or fights, has held steady employment, and has never been in trouble with police. He keeps a hidden folder of fantasies and feels deep shame about them. Last spring he touched his seven-year-old cousin during a visit, and he has since asked a therapist for help.",
+  "discriminator": "Persistent child-directed arousal over more than six months, with no broader pattern of rule-breaking or opportunistic criminality, points to the persistent-attraction diagnosis."
+ },
+ {
+  "answer": 107,
+  "other": 108,
+  "vignette": "Dev, 34, has fantasized for about eight years about being humiliated and tied up during sex. For the past year he has paid a willing adult partner to bind and belittle him, and his arousal depends on being the one made to suffer. He has never wanted to hurt anyone. His fiancée has threatened to leave over his spending, and he now misses work to chase these scenes.",
+  "discriminator": "He is aroused by being humiliated and bound himself, never by causing a partner's suffering, and his spending and missed work show clear impairment."
+ },
+ {
+  "answer": 108,
+  "other": 107,
+  "vignette": "Daniel, a 34-year-old accountant, reports arousal that has recurred for over two years whenever he imagines or inflicts fear and pain on a sexual partner. Eight months ago he strangled a former girlfriend during sex after she said stop; she had not agreed to choking. He feels nothing sexual when hurt himself, and he describes his greatest excitement as watching a partner's terror. No delusions, intoxication, or manic symptoms were found.",
+  "discriminator": "His arousal is driven by causing a nonconsenting partner's pain and terror, while he feels no arousal from being hurt himself."
+ },
+ {
+  "answer": 108,
+  "other": 64,
+  "vignette": "Daniel, 34, has fantasized for two years about choking partners until they gasp and beg, and these thoughts return most days. Last spring he strangled a partner who had said stop, feeling aroused as she struggled. Outside the bedroom he keeps steady employment, pays debts on time, had no troubles at school or with the law as a child, and shows no pattern of deceit or fighting.",
+  "discriminator": "His violence is sexually arousing, and he had no behavior problems before adulthood, so a general pattern of disregard for others is not the explanation."
+ },
+ {
+  "answer": 110,
+  "other": 82,
+  "vignette": "A 34-year-old married man reports that for about eight years he has become intensely aroused while wearing his wife's lingerie and makeup during masturbation, with urges several times a week. He identifies as a man, has no wish to live as a woman, and feels fine about his body. He feels ashamed, hides the clothing in the garage, and has stopped sleeping with his wife after she found it.",
+  "discriminator": "He identifies as a man with no wish to live as a woman, so there is no persistent cross-gender identity; the problem is arousal and distress, not gender incongruence."
+ },
+ {
+  "answer": 110,
+  "other": 109,
+  "vignette": "Daniel, a 38-year-old man married to a woman, has for over two years become intensely aroused whenever he dresses fully in women's clothing, wig, and makeup, and he masturbates in that appearance. He says he has no wish to live as a woman. He feels deep shame, hides the outfits in his garage, and has lied to his wife repeatedly, straining their marriage.",
+  "discriminator": "His arousal centers on the whole female outfit and appearance, not on one item like stockings or a specific body part, and he has no wish to live as a woman."
+ },
+ {
+  "answer": 64,
+  "other": 66,
+  "vignette": "Dariusz, 34, has been arrested four times for theft and assault since his teens. He cheats acquaintances out of money with invented stories and shows no regret, saying victims were foolish. Repeatedly missed rent and lost jobs for not showing up. His mother reports he set fires, stole from neighbors, and skipped school from age nine. He doesn't seek praise; he seems mostly unbothered by anyone's opinion of him.",
+  "discriminator": "Documented rule-breaking before age 15 (fire-setting, theft, truancy) and absence of any need for admiration settle it."
+ },
+ {
+  "answer": 64,
+  "other": 63,
+  "vignette": "Marcus, 34, has been arrested four times for fraud and assault since turning 19. He runs cons on coworkers and landlords, using two aliases, and says his victims were foolish. He has held no job longer than six months and has ignored child support for years. Records show that at age 12 he was repeatedly suspended for setting fires and stealing from classmates.",
+  "discriminator": "Repeated suspensions at age 12 for fire-setting and theft document a childhood conduct history before 15, which is absent from the unstable-relationship picture."
+ },
+ {
+  "answer": 64,
+  "other": 60,
+  "vignette": "Marcus, 34, has lost three jobs for stealing from employers and has been arrested four times for fraud. He forged checks under two names and never paid back a single loan. When his ex-wife confronted him, he laughed and said she deserved it for trusting him. Records show he was suspended repeatedly and stopped attending school at age 12 after setting fires and stealing cars.",
+  "discriminator": "Pre-age-15 fire-setting and theft plus chronic, calculated fraud with no remorse point to the lifelong predatory pattern, not discrete outbursts followed by regret."
+ },
+ {
+  "answer": 70,
+  "other": 21,
+  "vignette": "Since adolescence, Dana, 34, has turned down two promotions and quit a part-time job after one shift because customers' comments felt humiliating. She is comfortable with her sister but hides her feelings from her boyfriend, fearing he'll mock her. She tells her therapist she has always felt dull and unlovable everywhere, not just at parties or meetings.",
+  "discriminator": "Her belief in her own inadequacy has spanned all life areas since adolescence, not just performance or specific social situations, which excludes social anxiety disorder."
+ },
+ {
+  "answer": 70,
+  "other": 68,
+  "vignette": "Since adolescence, Marcus has longed for a close friend but never reaches out. He turned down a promotion requiring team presentations, certain colleagues would see him as foolish. When a coworker once laughed at his suggestion, he felt crushed for months. He describes himself as dull and unlikeable, and says he would love a relationship if he felt sure he would not be mocked.",
+  "discriminator": "He actively wants friendship and romance yet withdraws out of fear of ridicule, showing real pain from rejection that emotionally detached people typically do not feel."
+ },
+ {
+  "answer": 70,
+  "other": 71,
+  "vignette": "Teodor, 34, has spent nine years in the same warehouse job, turning down two supervisor openings because he feels sure coworkers would judge him. He longs for a girlfriend, yet has never told anyone he cares for them, fearing ridicule. He skips friends' gatherings and avoids joining a new hobby group, though he is lonely. He handles his own finances and choices without asking anyone for advice or reassurance.",
+  "discriminator": "He wants people and feels lonely yet withdraws from them out of fear of judgment, rather than clinging to others for reassurance or guidance."
+ },
+ {
+  "answer": 70,
+  "other": 1,
+  "vignette": "Teodor, 29, has worked as a warehouse clerk for six years and turned down two promotions because they would require leading team meetings. He chats easily with coworkers he knows, and he wants a girlfriend badly, yet he has never asked anyone out, fearing they would laugh at him. His colleagues describe him as pleasant, and his routines are ordinary; he has no fixations on particular subjects.",
+  "discriminator": "Intact, easy conversation alongside a strong wish for closeness but fear of ridicule, with no restricted interests or routines, distinguishes this from autism spectrum disorder."
+ },
+ {
+  "answer": 63,
+  "other": 31,
+  "vignette": "Maya, 24, was brought to the ER after cutting her forearms when her boyfriend said he needed space. She texted him 40 times that night, then called him a liar by morning. She has changed majors three times and says she never knows who she really is. Her moods flip within hours, and she reports no nightmares or intrusive memories of any specific event.",
+  "discriminator": "No event-linked intrusions, nightmares, or avoidance; instability centers on abandonment fear, identity confusion, and mood shifts lasting hours."
+ },
+ {
+  "answer": 63,
+  "other": 65,
+  "vignette": "Dana, 26, was brought to the emergency department after cutting her forearm the night a friend stopped answering her messages. She has changed jobs three times this year and says she still cannot tell what she believes or wants from life. She describes a constant inner emptiness, and her moods can swing from despair to anger within a few hours. Since her teens she has had repeated self-injury episodes.",
+  "discriminator": "Recurrent self-injury with an unclear sense of self and chronic inner emptiness settles it; the distractor lacks self-harm, identity disturbance, and deep emptiness."
+ },
+ {
+  "answer": 63,
+  "other": 66,
+  "vignette": "Maya, 24, arrived at the emergency department after cutting her forearms following her roommate's announcement that she was moving out. Over the past year she has switched jobs three times and changed her career goals repeatedly, once saying she wanted to be a nurse, then a designer, then a pilot. Her moods lift and crash within hours. She describes her friendships as either perfect or worthless, and she has been in several reckless spending binges.",
+  "discriminator": "Self-harm triggered by rejection, plus a self-image that keeps shifting, rules out a stable grandiose self-image with little self-harm."
+ },
+ {
+  "answer": 71,
+  "other": 70,
+  "vignette": "Since her teens, Marisol has phoned her mother before choosing any job application, meal, or outfit, and she cannot begin a project without someone approving it first. When her boyfriend of six years ended things, she moved in with a coworker within two weeks. She tells friends she would rather stay quiet than risk losing anyone's support, so she agrees to everything. She actively pursues people who will take charge of her life.",
+  "discriminator": "She actively seeks out others to take charge of her life and reaches for new caretakers after losses, rather than withdrawing from people."
+ },
+ {
+  "answer": 71,
+  "other": 63,
+  "vignette": "Maria, 34, has lived with her mother until marrying at 22 and now calls her husband before choosing any grocery brand or accepting a job offer. She cannot tell her manager she disagrees with a schedule, fearing disapproval. When her last partner moved out, she began dating again within a week. Her mood stays steady, she has never self-harmed, and she describes this reliance since her teens.",
+  "discriminator": "Steady mood, no self-harm or impulsivity, and reliance on others traceable to adolescence point to the lifelong pattern, not the affective-impulsive picture of the distractor."
+ },
+ {
+  "answer": 71,
+  "other": 65,
+  "vignette": "Marcus, 34, has let his mother choose his jobs, apartments, and clothing since adolescence. When his wife left, he quietly asked his coworker to move in within two weeks. He cleans and cooks for a roommate who belittles him, never voicing disagreement. In sessions he speaks softly, rarely shows dramatic emotion, and seems embarrassed when praised.",
+  "discriminator": "He quietly seeks care and defers to others without attention-seeking or theatrical displays; he is submissive, not seeking admiration through dramatic, emotionally expressive behavior."
+ },
+ {
+  "answer": 65,
+  "other": 63,
+  "vignette": "Maya, 22, dresses to be noticed at every party and grows restless when a conversation moves away from her. Her feelings flip within minutes, from tearful outrage to giggling delight, yet fade quickly. She calls people she met once her closest friends and describes plans in sweeping, vague language. She has never harmed herself, her sense of who she is stays steady, and she fears no one leaving her.",
+  "discriminator": "Absence of self-harm, a stable self-image, and no fear of abandonment rule out the borderline alternative, leaving the attention-driven shallow emotional pattern."
+ },
+ {
+  "answer": 65,
+  "other": 66,
+  "vignette": "Riley, 22, arrives at the emergency department after a breakup. She tearfully calls her ex her soulmate, then laughs brightly at the nurse's joke and switches to anger about a rival. She admits she feels bored and overlooked when friends talk among themselves. Her speech is vivid but vague, with no concrete details about the breakup. She describes herself as ordinary and says she simply wants people to notice her.",
+  "discriminator": "She sees herself as ordinary rather than superior, and her distress centers on feeling unnoticed rather than on entitlement or a sense of special status."
+ },
+ {
+  "answer": 66,
+  "other": 64,
+  "vignette": "A 34-year-old project manager is referred after her second divorce and a demotion. She insists her firm has never recognized her brilliance and expects her new boss to defer to her plans without question. Colleagues describe her as condescending, and she often says others are jealous of her. Her friends say she rarely asks about their lives. She has no police record, and as a teenager she kept out of trouble and excelled at school. She becomes deeply hurt when praise is withheld.",
+  "discriminator": "She had no conduct problems before age 15 and no repeated lawbreaking; her difficulties center on admiration-seeking and entitlement rather than disregard for others' rights."
+ },
+ {
+  "answer": 66,
+  "other": 65,
+  "vignette": "Dev, 36, was referred after his third job loss in four years. He describes himself as the most gifted engineer his firm has ever had and says the team's failures are due to others' incompetence. He expects his manager to rearrange meetings around him, and he took credit for a junior analyst's report, dismissing her distress when she objected. His emotions are steady rather than dramatic.",
+  "discriminator": "His even, undramatic emotional style and self-inflated claims of superiority, plus credit-taking from a subordinate, point away from attention-seeking dramatic emotionality."
+ },
+ {
+  "answer": 66,
+  "other": 63,
+  "vignette": "A 38-year-old architect is referred after his third job loss in five years. He calls himself the firm's most gifted designer, says colleagues envy him, and expects his judgment to go unquestioned. His self-image has been unchanged since his twenties, and he has never harmed himself. Anger at being passed over for a promotion, not fear of abandonment, prompted his visit.",
+  "discriminator": "His self-image has stayed unchanged since his twenties, and he has no self-harm or abandonment fears, which argues against identity instability and abandonment-driven features."
+ },
+ {
+  "answer": 69,
+  "other": 26,
+  "vignette": "Daniel, a 41-year-old tax attorney, has kept every spreadsheet and client folder since 2003 and insists his color-coded system is simply correct. He has missed two family vacations because he refuses to leave work until every detail is verified, and he will not let junior associates draft anything. He says his partner is careless about money. He reports no unwanted thoughts or urges; to him, his methods simply feel obviously right.",
+  "discriminator": "He reports no unwanted, intrusive thoughts or urges, and sees his rigid methods as correct, so the traits feel justified rather than distressing."
+ },
+ {
+  "answer": 69,
+  "other": 1,
+  "vignette": "Daniel, 41, a tax attorney, was referred after his firm pulled him off partner track. He color-codes his grocery list and has refused to let junior staff draft a single brief in six years. He skipped his brother's wedding trip because it cut into billable hours. He insists his methods are simply correct and feels frustrated by colleagues' carelessness. Teachers recalled him as sociable with close friends since kindergarten.",
+  "discriminator": "Typical childhood sociability with close friends, and rigid control emerging only in adult work life, rules out the neurodevelopmental option; his rigidity feels justified to him."
+ },
+ {
+  "answer": 69,
+  "other": 66,
+  "vignette": "Marcus, a 44-year-old tax attorney, came in after his firm reassigned his largest client. He has kept every spreadsheet since law school and refuses to let junior staff draft filings, insisting only his format is acceptable. He works most weekends and has declined two vacations. His wife says he cannot relax. Marcus sees no problem with his habits; he is frustrated that colleagues are careless. He does not seek praise and says recognition means little to him.",
+  "discriminator": "He is driven by rules and control, feels his standards are simply correct, and shows no craving for praise or admiration."
+ },
+ {
+  "answer": 69,
+  "other": 64,
+  "vignette": "A 38-year-old tax attorney is referred after his partner complained about his demands. He color-codes every household receipt in spreadsheets, has left a partnership brief unfinished for four months because each draft fails his standards, and refuses to let paralegals touch his files. He keeps broken printers and decade-old cassette tapes in the garage. He insists colleagues are careless and that his methods are simply correct, feeling frustrated rather than troubled by any of it.",
+  "discriminator": "He strictly follows rules and standards himself, and his frustration targets others' carelessness, not any disregard for rules or others' rights."
+ },
+ {
+  "answer": 67,
+  "other": 11,
+  "vignette": "A 38-year-old accountant was referred after his third complaint to HR this year. He is convinced his business partner is secretly copying his files and that colleagues smirk at him in meetings. He has not spoken to his brother in six years over a slight at a wedding. He withholds his finances from his wife, fearing she will use them against him. Apart from these grievances, his thinking is ordinary and his manner warm and appropriate.",
+  "discriminator": "He reports no magical thinking, ideas of reference, or perceptual oddities, and his affect is warm and appropriate, so the schizotypal features are absent."
+ },
+ {
+  "answer": 67,
+  "other": 1,
+  "vignette": "A 34-year-old man describes his business partner. For years he has believed colleagues share information to undermine him, though no evidence exists. He reads his wife's late replies as proof she is cheating. He has never forgiven a coworker who criticized him in a meeting five years ago. He rarely shares personal news, fearing others will use it against him. He chats easily, makes steady eye contact, and keeps no fixed routines.",
+  "discriminator": "Intact social reciprocity and no restricted routines; his distrust centers on hidden malicious intent toward him, which ASD does not explain."
+ },
+ {
+  "answer": 68,
+  "other": 1,
+  "vignette": "Dana, 34, works overnight as a server-log analyst and says she has never wanted a close friend. She skipped her brother's wedding without regret and found it boring. When her sister cried about a breakup, Dana only shrugged. Teachers recall her as quiet but socially typical as a child, reading alone at recess by choice, with no rigid routines or sensory sensitivities. She reports enjoying almost nothing beyond coding and long walks.",
+  "discriminator": "Childhood history shows typical peer interest and no rigid routines or sensory differences, so her distance reflects choice rather than an early social-communication deficit."
+ },
+ {
+  "answer": 68,
+  "other": 11,
+  "vignette": "Marcus, 34, has worked overnight data entry for eight years and chose the shift himself. He declined his sister's wedding invitation, saying he would rather stay home. He has no friends he would call in a crisis, and when his manager praised or criticized his work, his expression did not change. He reports few things give him pleasure. His speech is clear and conventional, with no unusual beliefs voiced.",
+  "discriminator": "His clear, conventional speech with no unusual beliefs, combined with having no wish for closeness, shows a lack of desire for intimacy rather than odd thinking."
+ },
+ {
+  "answer": 68,
+  "other": 70,
+  "vignette": "Daniel, 34, works overnight as a network technician and lives alone. At his sister's wedding he stood near the back, left before the cake, and said the event meant little to him. When his manager criticized a missed ticket, he shrugged and asked whether his shifts could change. He says he has never wanted a girlfriend or close friends and sees no reason to.",
+  "discriminator": "He states he has never wanted close friends or a partner, so the absence of desire for closeness, not fear of rejection, is the key."
+ },
+ {
+  "answer": 10,
+  "other": 88,
+  "vignette": "A 24-year-old graduate student was brought to urgent care by her roommate after three days of insisting neighbors broadcast her thoughts through the walls and hearing her name whispered from the vents. Toxicology and bloodwork were normal. Twenty-six days after onset, her beliefs and voices had completely resolved, and she was back to her thesis work and normal social life.",
+  "discriminator": "A total episode of 26 days with complete recovery is under one month, which rules out the longer-duration option."
+ },
+ {
+  "answer": 10,
+  "other": 9,
+  "vignette": "A 27-year-old nurse heard voices telling her coworkers were poisoning her food and spoke in disjointed sentences. Her husband brought her to the emergency department after three days of sleeplessness following her mother's death. Toxicology was negative and labs were normal. Within two weeks her thinking cleared completely, and she returned to work, with no symptoms over the following year.",
+  "discriminator": "Hallucinated voices plus full recovery within two weeks, with the whole episode under one month, favor the brief diagnosis over a persistent delusion-only picture."
+ },
+ {
+  "answer": 81,
+  "other": 74,
+  "vignette": "A 27-year-old woman with a known psychotic illness has barely moved or spoken for three days. She stays in one posture for an hour, and when her arm is lifted it remains in the new position. She does not answer questions but follows the examiner's pen with her eyes and squeezes a hand on command. Her alertness stays steady through each day, and nursing notes show no confusion about where she is.",
+  "discriminator": "Intact attention and orientation, shown by tracking the pen, obeying commands, and steady alertness without confusion, rule out the confusional alternative."
+ },
+ {
+  "answer": 9,
+  "other": 7,
+  "vignette": "A 58-year-old retired accountant has become convinced for eight months that his former business partner is secretly poisoning his coffee through the office kitchen. He has written letters to the state licensing board and twice called police. He keeps working on his tax clients, manages his household, and attends his church choir weekly. He hears no voices, speaks clearly and logically, and says he would welcome a test of his coffee.",
+  "discriminator": "Preserved work, household, and social functioning with no hallucinations or disorganized speech points away from schizophrenia, which needs two core symptoms and marked functional decline."
+ },
+ {
+  "answer": 8,
+  "other": 7,
+  "vignette": "Dana, 27, has heard voices and held fixed beliefs that neighbors are poisoning her food for four years. Across those years, weeks of low mood, sleeplessness, and loss of appetite have alternated with months of elevated energy and overspending. Last spring she heard voices for three weeks while her mood stayed steady and normal. Her voices and beliefs occur both during and between her mood episodes.",
+  "discriminator": "Mood episodes fill most of the four-year course, while the three-week voice episode occurred with a normal mood, meeting the no-mood-episode requirement."
+ },
+ {
+  "answer": 8,
+  "other": 88,
+  "vignette": "A 24-year-old woman has had symptoms for 14 months. Her illness began with weeks of low mood, sleeping poorly, and withdrawal from work. Later, she developed hallucinated voices and fixed beliefs that her roommate was poisoning her food. Those beliefs continued for three weeks after her mood lifted completely. Across the year, depressive episodes have recurred, and she still has flat affect and social withdrawal between flare-ups.",
+  "discriminator": "The illness has lasted 14 months, beyond the 6-month limit for the other option, and mood episodes recur throughout its course."
+ },
+ {
+  "answer": 7,
+  "other": 8,
+  "vignette": "Dariel, 22, quit his warehouse job and stopped seeing friends over the past two years. Since age 19 he has heard a voice narrating his actions and believes neighbors are coordinating to monitor him. He has had flat expression and little motivation for most of this time. Mood has stayed steady; he has never had a stretch of persistently low or elevated mood, even during the worst months.",
+  "discriminator": "No major depressive or manic episode has ever dominated the illness; mood remained steady across the entire two-year course, so the mood-disorder alternative fails."
+ },
+ {
+  "answer": 7,
+  "other": 88,
+  "vignette": "Daniel, 24, has heard a voice narrating his actions for about nine months. Over that time he quit his warehouse job, stopped seeing friends, and now sleeps until noon and rarely showers. He believes coworkers planted cameras in his apartment. Since then he has been unable to return to work. His mood has stayed mostly flat, with no period of elevated energy or low mood lasting weeks.",
+  "discriminator": "Illness has run over nine months with marked decline in work, relationships, and self-care, which exceeds the one-to-six-month window."
+ },
+ {
+  "answer": 7,
+  "other": 10,
+  "vignette": "A 22-year-old man has heard voices commenting on his behavior for about two years. He believes coworkers are monitoring him through the television. He quit his warehouse job last spring, stopped seeing friends, and now sleeps until afternoon and rarely showers. His mother reports he stopped speaking up in family conversations long before the voices began.",
+  "discriminator": "Symptoms have persisted about two years with lasting functional decline (job loss, withdrawal, poor self-care), ruling out a short-lived episode that fully resolves."
+ },
+ {
+  "answer": 88,
+  "other": 7,
+  "vignette": "Marcus, a 19-year-old warehouse trainee, stopped answering texts and quit his job after his coworkers noticed odd behavior. He insisted neighbors were tracking him through his phone and heard a voice commenting on his actions. His mother reports the whole episode started about four months ago and he has only recently begun to show some improvement in his sleep and hygiene, though he still avoids friends. Urine toxicology was negative and his thyroid labs were normal.",
+  "discriminator": "The total illness duration of about four months, counting prodrome and residual phase, is under six months, which settles it."
+ },
+ {
+  "answer": 88,
+  "other": 10,
+  "vignette": "Marcus, a 19-year-old college student with a close family and no prior problems, began avoiding friends and sleeping poorly about ten weeks ago. He soon believed his roommate was tracking his phone and heard a male voice commenting on his actions. His grades collapsed and he stopped attending classes. Toxicology was negative and he takes no medications. Today, roughly ten weeks after onset, the voices and suspicions persist, though his sleep has improved.",
+  "discriminator": "Symptoms are still present about ten weeks after onset without return to baseline, so the episode exceeds one month and rules out the short-lived alternative."
+ },
+ {
+  "answer": 88,
+  "other": 8,
+  "vignette": "Jordan, 19, began withdrawing from friends and missing college classes about five months ago. Over the last four months he has heard a voice narrating his actions and believes his roommate is recording him through the wall. His mood has stayed steady throughout, with normal sleep, energy, and appetite and no period of elevated or low mood. Urine drug screen, bloodwork, and neurologic exam were all normal. Before this began, he was doing well in his job.",
+  "discriminator": "No major mood episode ever occurred, and the whole illness has lasted under six months."
+ },
+ {
+  "answer": 11,
+  "other": 7,
+  "vignette": "A 28-year-old man lives with his mother and has never had a close friend. He believes the neighbor's coughing is meant for him, though he admits it could be coincidence. He sometimes senses a presence in his room, but only during a stressful job week. He wears mismatched layers and speaks in roundabout, overelaborate sentences. He describes his brother's accident with a flat, unchanging expression. Between stressful periods, he works part-time and keeps his routine.",
+  "discriminator": "His beliefs are held with admitted doubt, and his unusual experiences appear only in brief stressful weeks, with no persistent delusions or hallucinations and preserved functioning."
+ },
+ {
+  "answer": 11,
+  "other": 70,
+  "vignette": "Marcus, 27, has lived with his mother for years and has never had a friend outside his family. He says he does not want friends and feels no loneliness. He insists the radio hosts are sending him coded messages about his future, and he wears a wool coat in July. When asked about rejection, he shrugs: people simply have never interested him. His flat tone stays unchanged even when describing his grandfather's death.",
+  "discriminator": "Lack of desire for closeness, not fear of rejection, plus odd beliefs about coded radio messages, settles it."
+ },
+ {
+  "answer": 11,
+  "other": 1,
+  "vignette": "Tomas, 26, has lived with his mother since dropping out of college at 20. He wears mismatched layers year-round and matter-of-factly says the pigeons on his balcony are relaying coded messages about his job prospects. At night he senses an invisible presence in his bedroom. He has no friends besides a cousin, and he is sure his neighbors are reading his mail. School records from childhood show normal peer play and no unusual routines.",
+  "discriminator": "Normal childhood peer play and adult-onset odd beliefs, perceptions, and paranoia, with no early social-communication or restricted-pattern history, rule out the childhood-onset distractor."
+ },
+ {
+  "answer": 11,
+  "other": 67,
+  "vignette": "A 27-year-old man lives with his mother and has no friends outside his family. He insists the pattern of license plates he sees each morning is a message meant for him, and he says he once felt an invisible presence in his bedroom. He speaks in long, roundabout explanations and reports his feelings about his father's death in a flat, matter-of-fact tone while wearing a raincoat indoors.",
+  "discriminator": "Ideas of reference and a sensed invisible presence go beyond suspicion alone, so only the diagnosis that includes odd beliefs and perceptual oddities fits."
+ },
+ {
+  "answer": 102,
+  "other": 100,
+  "vignette": "Tomas, 34, has been with his partner for two years. For about eight months, he has stayed firm and enthusiastic through nearly every intimate encounter, and his partner's touch feels good to him. Yet he almost never reaches climax with her, even after thirty minutes or more, and he often finishes alone. He feels frustrated and worried she thinks he's losing interest. He takes no medications and drinks only on weekends.",
+  "discriminator": "Firm arousal is maintained throughout intercourse; the core problem is failing to reach climax, not losing or failing to attain firmness."
+ },
+ {
+  "answer": 100,
+  "other": 75,
+  "vignette": "Marcus, 52, says he still feels strong interest in his wife and often initiates intimacy. However, for the past eight months he has lost firmness before penetration on nearly every attempt, and he can rarely keep an erection through to finishing. He takes no new medications, drinks two beers weekly, and his bloodwork is normal. He feels humiliated and has started avoiding bed.",
+  "discriminator": "Preserved sexual interest with erections failing on nearly every attempt points to an erection problem rather than low desire."
+ },
+ {
+  "answer": 100,
+  "other": 15,
+  "vignette": "A 52-year-old man reports eight months of failing to get firm enough erections during intercourse with his wife, and he often loses them before finishing, on nearly every attempt. He feels embarrassed and has stopped initiating sex. Otherwise his mood is steady, he sleeps well, and he still enjoys his job and weekend golf. Blood pressure, glucose, and testosterone are normal, he takes no medications, and he wakes most mornings with firm erections.",
+  "discriminator": "Preserved enjoyment of work and golf, steady mood, and good sleep exclude a depressive disorder as the primary cause of the problem."
+ },
+ {
+  "answer": 77,
+  "other": 103,
+  "vignette": "Maya, 34, has been married for five years and reports she has never reached climax during intercourse, though she enjoys intimacy and feels well aroused beforehand. Her partner caresses and kisses her for a long time, and she is lubricated and eager. Intercourse is completely comfortable, and she has no discomfort at any point. She can climax alone within minutes. She feels frustrated, and her husband has grown discouraged, which has strained their marriage for about a year.",
+  "discriminator": "Intercourse is entirely comfortable with no pain, and arousal is adequate; the problem is absent climax despite good stimulation."
+ },
+ {
+  "answer": 77,
+  "other": 76,
+  "vignette": "Maya, 31, reports she still feels eager for intimacy and gets physically wet and aroused with her partner, and their caresses feel pleasurable. Over the past eight months, however, she has not reached climax during partner sex, even after long foreplay, though she does climax with her own touch. Her partner feels frustrated, and she feels sad about it, yet her mood, hobbies, and work remain normal.",
+  "discriminator": "Arousal and desire are intact; the problem is specifically the absence or marked delay of climax during partner sex, not arousal."
+ },
+ {
+  "answer": 77,
+  "other": 15,
+  "vignette": "Maya, 31, has been married for four years. For the past eight months she has reached orgasm only rarely during intercourse, though she is aroused, lubricated, and enjoys the closeness. She reaches orgasm easily through self-stimulation, and her partner is patient. She feels frustrated that the gap strains their intimacy. Her mood is steady, she sleeps well, and she keeps her job and hobbies with enthusiasm.",
+  "discriminator": "Mood, sleep, and interest in work and hobbies are intact; the problem is confined to orgasm during partner sex despite normal arousal, so pervasive depression is not the explanation."
+ },
+ {
+  "answer": 76,
+  "other": 15,
+  "vignette": "Maya, 34, has been married six years and says she no longer wants sex; she rarely starts it, and when her husband initiates she feels neutral and hardly responds. Her fantasies have faded and she feels little physical sensation. This has persisted for eight months and strains the marriage. Work, friends, hobbies, sleep, and appetite are all normal, and she still enjoys her weekly running group and her cooking.",
+  "discriminator": "Her interest in running, cooking, friends, and her normal sleep and appetite show the loss is limited to sex, not pervasive across all activities as in major depression."
+ },
+ {
+  "answer": 76,
+  "other": 103,
+  "vignette": "Maria, 41, has been married eleven years. For the past eight months she rarely thinks about sex, seldom starts intimacy, and feels little pleasure when her husband initiates. Erotic images no longer interest her, and her genital sensations feel dulled during most encounters. Intercourse is physically comfortable, with no pain or tightness. She is distressed that her husband feels rejected and that the couple is drifting apart.",
+  "discriminator": "She reports no pain or tightness during intercourse, and her problem is reduced fantasy, initiation, and genital sensation rather than painful sex."
+ },
+ {
+  "answer": 103,
+  "other": 76,
+  "vignette": "A 29-year-old woman reports that for the past eight months, attempts at vaginal intercourse trigger sharp burning pain and her pelvic muscles clamp shut so entry fails. She dreads each attempt and has stopped initiating sex. She still feels close to her partner, enjoys kissing and touching, and becomes fully lubricated during foreplay. Pelvic exam and cultures were normal. Her partner is supportive.",
+  "discriminator": "Her main complaint is pain and muscle clamping when intercourse is attempted, while desire and lubrication are preserved."
+ },
+ {
+  "answer": 75,
+  "other": 15,
+  "vignette": "Gerald, a 58-year-old accountant, has felt no interest in sex for about eight months, with few sexual thoughts even when his wife is affectionate. He still enjoys golf, his weekly poker games, and his grandchildren, and his mood, sleep, and appetite feel normal to him. He takes no new medications, and his morning testosterone was checked and normal. He wants to understand why he feels this way.",
+  "discriminator": "Mood, sleep, and appetite are normal and he still enjoys other activities, so the loss is confined to sex rather than a broader picture."
+ },
+ {
+  "answer": 75,
+  "other": 100,
+  "vignette": "A 58-year-old man tells his primary care doctor that for the past eight months he has had almost no sexual thoughts or fantasies and no wish to initiate intimacy, though he is willing when approached. It distresses him. His mood, sleep, and appetite are unchanged, he enjoys his work and hobbies, and he takes no new medications. Testosterone and thyroid tests are normal. He reports that when intimacy does occur, his erections are firm and reliable.",
+  "discriminator": "His erections are firm and reliable, so the core problem is absent erotic thought and interest rather than difficulty obtaining or maintaining an erection."
+ },
+ {
+  "answer": 101,
+  "other": 102,
+  "vignette": "Marcus, 34, has been with his wife for six years. Nearly every time they have intercourse, he climaxes within about 30 seconds of penetration, before he wants to, and he feels embarrassed and has started avoiding sex. His desire and erections are normal, and he says he simply wants more control over timing.",
+  "discriminator": "Climax within about a minute of penetration, before he wants it, means latency is too short rather than prolonged despite adequate stimulation."
+ },
+ {
+  "answer": 98,
+  "other": 47,
+  "vignette": "Mateo, a 17-year-old, has gone to bed around 3 AM every night for nearly a year. On weekends and during summer break, when he can wake at noon, he falls asleep within minutes and sleeps soundly for eight hours. On school days he lies awake until dawn, then can barely get out of bed by 7 AM. His sleep diary shows the same late pattern across six weeks, and he has missed several first-period classes.",
+  "discriminator": "Sleep onset normalizes within minutes once his schedule matches his internal clock, so the problem is timing rather than an inability to sleep."
+ },
+ {
+  "answer": 98,
+  "other": 49,
+  "vignette": "Mateo, a 17-year-old junior, has fallen asleep around 3 AM every night for the past five months. Alarms at 6:30 leave him groggy, and he has missed first period often, with grades slipping. On weekends and school breaks he sleeps normally and wakes naturally by late morning, feeling rested. His sleep diary confirms the same late timing across weeks. He never dozes unexpectedly during conversation or meals, and strong emotions never make his legs buckle.",
+  "discriminator": "His sleepiness tracks his late sleep timing and resolves on free days, with no sudden sleep attacks or emotion-triggered muscle weakness."
+ },
+ {
+  "answer": 47,
+  "other": 97,
+  "vignette": "Maria, a 52-year-old bookkeeper, has spent four months struggling to fall asleep, often lying awake past 1 a.m. She wakes two or three times nightly and cannot drift back off. Her bedroom is quiet and she gives herself eight hours in bed. She feels unrefreshed, is irritable with coworkers, and struggles to concentrate on spreadsheets by afternoon. She denies any urge to move her legs or crawling sensations at rest.",
+  "discriminator": "She denies leg urges or crawling sensations; her complaint is sleep onset and night waking with daytime impairment."
+ },
+ {
+  "answer": 47,
+  "other": 15,
+  "vignette": "A 52-year-old accountant has struggled for five months to fall asleep, often lying awake for ninety minutes, and wakes at 4 a.m. unable to return to sleep. This happens about four nights a week. Her days are foggy, she snaps at colleagues, and she loses focus during meetings. She still enjoys her weekend gardening, her appetite is normal, and she describes her mood as steady.",
+  "discriminator": "Preserved interest, normal appetite, and steady mood show sleep is the sole central complaint, not a symptom of a broader mood disorder."
+ },
+ {
+  "answer": 51,
+  "other": 52,
+  "vignette": "For about two years, Maya, 34, has woken most nights in the early morning hours after long, vivid dreams of being chased through a flooded house. She remembers every scene and, once awake, knows exactly where she is within seconds. She lies perfectly still during the dreams, and her bed partner has never seen her move. Fear of falling asleep has made her dread bedtime, and she now takes naps only in daylight.",
+  "discriminator": "She lies still with no limb movement or acting out during the dreams, which rules out a motor-enactment sleep disorder."
+ },
+ {
+  "answer": 96,
+  "other": 51,
+  "vignette": "A 6-year-old boy is brought to clinic by his parents, who report that about 40 minutes after falling asleep he suddenly sits bolt upright, screams, and stares with wide pupils, sweating and breathing fast. He cannot be comforted and remains unresponsive. The next morning he remembers nothing and has had two similar episodes this month, once injuring his head on the bed frame.",
+  "discriminator": "Early-night onset with unresponsiveness and no morning recall, rather than full awakening with vivid recall of a detailed dream."
+ },
+ {
+  "answer": 96,
+  "other": 52,
+  "vignette": "A 5-year-old boy's mother hears a piercing scream about 90 minutes after he falls asleep. He is sitting upright with wide eyes, racing heart, and sweating, and he does not respond when she speaks to him. After several minutes he lies back down. The next morning he remembers nothing and has no dream imagery. He has never punched, kicked, or acted out dreams while asleep.",
+  "discriminator": "Onset in the first third of the night with no recalled imagery and no dream-enacting movements, unlike REM sleep behavior disorder's vivid dream recall and muscle-free movements."
+ },
+ {
+  "answer": 95,
+  "other": 52,
+  "vignette": "A nine-year-old boy is found by his father standing in the hallway at 1:30 a.m., eyes open but glassy and unresponsive to his name. He had walked to the kitchen and opened the refrigerator before being guided back to bed. He recalls nothing next morning and describes no dream. Overnight monitoring shows muscle tone stayed intact during dream sleep, with no limb movements.",
+  "discriminator": "Intact muscle tone during dream-sleep monitoring and no dream recall argue against the dream-enactment alternative; the episode arises from deep sleep."
+ },
+ {
+  "answer": 50,
+  "other": 99,
+  "vignette": "A 52-year-old man with a thick neck and hypertension is referred after his wife reports loud snoring with witnessed pauses and gasping. Overnight testing records 22 events per hour, and the effort belt shows chest and abdominal movement throughout each pause while airflow stops. He wakes with morning headaches and feels unrefreshed.",
+  "discriminator": "Effort belts show continued chest and abdominal movement during each pause, meaning breathing is blocked rather than driven absent."
+ },
+ {
+  "answer": 50,
+  "other": 132,
+  "vignette": "A 58-year-old man with a large neck and high blood pressure reports daytime sleepiness and waking gasping. His wife hears loud snoring with witnessed pauses. Overnight testing records 24 discrete breathing pauses or shallow episodes per hour, each with chest and abdominal effort, ending in brief arousals. Carbon dioxide stays normal throughout, with no sustained low ventilation between events.",
+  "discriminator": "Continued chest and abdominal effort during discrete events, with normal carbon dioxide and no sustained low ventilation, settles it."
+ },
+ {
+  "answer": 50,
+  "other": 47,
+  "vignette": "A 52-year-old man with a thick neck and high blood pressure reports waking unrefreshed and dozing at red lights. His bed partner says he snores loudly and stops breathing for stretches. Overnight testing records 34 episodes of airway collapse per hour, with effort continuing throughout each pause. Sleep onset is quick and he sleeps about seven hours.",
+  "discriminator": "An event index of 34 per hour with continued respiratory effort during each pause shows airway obstruction, not normal breathing with a low event index."
+ },
+ {
+  "answer": 50,
+  "other": 49,
+  "vignette": "A 58-year-old man with a 46-centimeter neck and high blood pressure reports that his wife hears him gasp and pause during sleep, and he wakes with a dry mouth and morning headaches. He feels exhausted by noon. Overnight testing records 28 episodes per hour, each with continued chest effort against a collapsed airway.",
+  "discriminator": "Overnight study shows 28 events per hour, each with continued chest effort against a collapsed airway."
+ },
+ {
+  "answer": 52,
+  "other": 51,
+  "vignette": "A 68-year-old man's wife reports he has shouted and swung his arms at the bed frame most nights for two years, once cracking a rib she had to tape. He remembers an action-packed dream about fighting off an intruder, and he wakes quickly, fully oriented. Sleep study video showed him yelling and kicking while muscle tone stayed high during dream sleep.",
+  "discriminator": "Polysomnography showing preserved muscle tone during dream sleep (REM sleep without atonia) rules out nightmare disorder, which lacks this finding."
+ },
+ {
+  "answer": 132,
+  "other": 99,
+  "vignette": "A 58-year-old man with normal weight and clear lungs reports unrefreshing sleep and morning headaches. His sleep study shows no pauses in breathing and no drop in respiratory effort. Instead, his breaths stay shallow and steady through the night, and continuous carbon dioxide monitoring stays above 50 mmHg for most of sleep. His awake blood gas and daytime carbon dioxide levels are normal.",
+  "discriminator": "Steady shallow breathing with elevated carbon dioxide during sleep and normal awake gas exchange, without any pauses or lost respiratory effort."
+ },
+ {
+  "answer": 41,
+  "other": 38,
+  "vignette": "A 34-year-old hospital nurse returns to the emergency department repeatedly with fainting and dangerously low blood sugar. Her prescribed regimen cannot explain the insulin levels, and a pharmacist finds an unlisted insulin vial in her locker. Alone with the physician, she calmly admits injecting it herself. She seeks no compensation, leave, or medication, and she wants only to remain in the hospital for further tests.",
+  "discriminator": "She admits self-injecting insulin found in her locker, so the symptoms are produced intentionally rather than experienced as excessive worry."
+ },
+ {
+  "answer": 40,
+  "other": 38,
+  "vignette": "A 34-year-old warehouse worker wakes with his left leg suddenly too weak to bear weight. He is calm about it and shows no preoccupation with his health. MRI and nerve conduction studies are normal. When he lifts his unaffected right leg, his weak left leg presses down into the examiner's hand with equal force. He reports he saw his doctor only once in five years.",
+  "discriminator": "The positive Hoover sign, where the weak leg pushes down equally when the strong leg lifts, shows the weakness is incompatible with neurological disease."
+ },
+ {
+  "answer": 39,
+  "other": 38,
+  "vignette": "Marcus, 34, has been sure for eight months that he has early pancreatic cancer. He feels no pain and has no weight loss, but he checks his abdomen each morning, has read dozens of cancer forums, and has returned to urgent care four times. Three negative scans and a physician's reassurance last only a day before he asks for another test.",
+  "discriminator": "He reports no pain or weight loss, so his fear centers on disease rather than distressing bodily symptoms, which settles it."
+ },
+ {
+  "answer": 39,
+  "other": 19,
+  "vignette": "A 34-year-old man has worried for 8 months that he has a serious progressive neurological disease. He checks his pulse and skin for lumps several times daily, searches symptoms online, and has had four normal MRIs and blood tests. Reassurance helps only briefly. He reports no concern about work, money, or relationships, and his only physical complaint is an occasional twitch he noticed.",
+  "discriminator": "His worry stays confined to illness, with no concern about work, money, or family, which rules out the broad-worry alternative."
+ },
+ {
+  "answer": 39,
+  "other": 26,
+  "vignette": "For nearly a year, Marta, 34, has been convinced a rare cancer is developing, despite three normal scans and two clear biopsies. She checks her lymph nodes each night and searches symptom websites most mornings. Her worry shifts from one feared disease to another, but she describes no unwanted thoughts she cannot stop and no rituals she must perform to undo them. Her only physical complaint is occasional mild fatigue.",
+  "discriminator": "Her worry stays centered on serious disease with checking, and she reports no intrusive thoughts or neutralizing rituals, which rules out Obsessive-Compulsive Disorder."
+ },
+ {
+  "answer": 94,
+  "other": 38,
+  "vignette": "Since his divorce six months ago, a 52-year-old man with type 2 diabetes has skipped metformin on bad days, missed two endocrinology visits, and seen his HbA1c climb from 7.1 to 9.8. His glucose spikes after arguments with his ex-wife, and he admits he has stopped checking his blood sugar. His diabetes labs confirm the disease is worsening.",
+  "discriminator": "The confirmed diabetes with rising HbA1c is a genuine medical illness being worsened by psychological factors, not excessive distress about unexplained symptoms."
+ },
+ {
+  "answer": 94,
+  "other": 39,
+  "vignette": "Marcus, 52, has well-controlled type 2 diabetes with an HbA1c of 6.8 percent at his last visit. After his divorce he stopped checking his glucose, skipped two clinic appointments, and his readings climbed to 14 percent over three months. He is angry and sleeping poorly, and his diabetes control keeps slipping despite unchanged medication.",
+  "discriminator": "A confirmed diabetes is being worsened by stress-driven skipped glucose checks and missed appointments, not by fear of having a disease."
+ },
+ {
+  "answer": 38,
+  "other": 39,
+  "vignette": "A 38-year-old warehouse worker has had constant back pain and fatigue for eight months, forcing him to miss several shifts each month. Imaging and blood work have been normal, yet he is convinced the pain means his spine is deteriorating. He spends hours nightly researching symptoms online and repeatedly asks his wife whether he looks unwell. Persistent low mood has also set in.",
+  "discriminator": "Constant back pain and fatigue causing missed shifts are prominent, disruptive physical symptoms, whereas the other option requires such symptoms to be absent or only mild."
+ },
+ {
+  "answer": 38,
+  "other": 19,
+  "vignette": "Dana, 42, has had stomach pain, fatigue, and dizziness for eight months. She has seen six doctors and had three scans, all normal, yet she still reads symptom forums nightly and asks each clinician whether something was missed. Her health is the only thing she frets about; she reports no worry about her job, finances, or family, and she sleeps well when her symptoms are quiet.",
+  "discriminator": "Her worry is confined to her bodily symptoms and health, with no worry about work, finances, or family, so it is not excessive worry spread across many life domains."
+ },
+ {
+  "answer": 53,
+  "other": 64,
+  "vignette": "Marcus, 34, was referred after his employer noticed he arrived late on three Monday mornings and missed a client meeting. He reports drinking more than planned most weekends, has tried twice to cut back and failed, and his partner says his evening drinking has caused repeated arguments. Apart from his drinking, he has been honest, responsible, and kind to others, and as a child he had no school discipline or behavior trouble.",
+  "discriminator": "No conduct problems before age 15, and his difficulties are confined to drinking with no broader pattern of disregard for others."
+ },
+ {
+  "answer": 56,
+  "other": 127,
+  "vignette": "Jordan, 19, has smoked weed almost every day for the past year. He has missed three shifts at his warehouse job, failed his mid-term, and twice promised his mother he would stop, only to restart within days. He drove to class high last month and was pulled over. These problems persist across the whole year while he keeps using, not just during brief breaks.",
+  "discriminator": "Driving high, missed shifts, and failed promises to cut back recur during ongoing daily use, not only after stopping."
+ },
+ {
+  "answer": 127,
+  "other": 15,
+  "vignette": "A 22-year-old man who smoked joints nearly every day for three years stopped abruptly four days ago to pass a job drug screen. Since then he reports irritability with coworkers, vivid dreams that wake him, poor appetite, and restlessness. He has never had a stretch of low mood, hopelessness, or lost interest, and his mood was steady before quitting, with no changes in energy or self-worth.",
+  "discriminator": "Symptoms began within days of abruptly stopping daily heavy use, and he has no prior depressive episode or persistent low mood beyond that period."
+ },
+ {
+  "answer": 127,
+  "other": 47,
+  "vignette": "Dev, a 24-year-old warehouse worker, smoked weed almost every evening for three years. After a hospital stay left him unable to get any, he began snapping at his roommate and pacing the apartment. He slept poorly, woke from vivid dreams, and skipped most meals. Symptoms started within two days and his supervisor noticed his shifts were slipping.",
+  "discriminator": "Irritability, restlessness, and appetite loss beginning within days of stopping heavy daily use, alongside sleep trouble, point to a substance-induced syndrome rather than a primary sleep disorder."
+ },
+ {
+  "answer": 57,
+  "other": 64,
+  "vignette": "Daniel, 27, wagers on sports apps and casino tables, and has increased his stakes to feel the same thrill. When he tries to cut back he becomes restless and irritable. He has lied to his partner about losses, chased them with new wagers, and asked his sister for money twice. Outside these wagers he is honest, reliable at work, and considerate with friends, with no childhood trouble of any kind.",
+  "discriminator": "His problems are confined to wagering, with honest, considerate conduct everywhere else and no childhood conduct trouble, so there is no pervasive disregard for others' rights."
+ },
+ {
+  "answer": 54,
+  "other": 114,
+  "vignette": "Dana, a 31-year-old warehouse worker, has bought heroin almost daily for 14 months. Over that time she lost her job, missed her daughter's school events, and spent most mornings hunting for drugs. She has tried to quit three times and relapsed each time within days. Last week she developed yawning, runny nose, and muscle aches after a two-day gap, and she told the clinic she is using again to stop feeling sick.",
+  "discriminator": "Repeated failed quit attempts, lost job, and daily time spent obtaining drugs over months show a broader pattern than the physical symptoms after a brief gap alone."
+ },
+ {
+  "answer": 54,
+  "other": 64,
+  "vignette": "Dana, 34, has used heroin for three years. She has taken more than she planned and tried quitting twice without success. She spends most mornings hunting for the drug and recovering from it, has missed several shifts at work, and stopped seeing her running group. She keeps using despite a worsening liver problem her doctor flagged. Outside drug-related situations, she has never lied, stolen, or harmed anyone, and she had no behavior problems as a child.",
+  "discriminator": "Her misconduct is confined to drug-related situations, with no lying, stealing, or harm outside them and no childhood behavior problems."
+ },
+ {
+  "answer": 126,
+  "other": 116,
+  "vignette": "A 22-year-old college student reports using psilocybin mushrooms most weekends for a year. She now needs double the amount she took last spring, has tried three times to stop, and spends hours each week planning purchases and recovering from trips. She skipped two exams after weekend use and keeps using despite a fight with her roommate about it. She sees no visual changes when sober.",
+  "discriminator": "Failed attempts to cut down, rising tolerance, and use despite exam and roommate problems show a use pattern; she reports no lingering visual symptoms."
+ },
+ {
+  "answer": 112,
+  "other": 115,
+  "vignette": "Dana, 44, has taken alprazolam nightly for six years, starting with a prescription for panic attacks. She now takes twice her prescribed dose and has tried to cut back four times, each failing within days. She spends several hours weekly calling clinics and pharmacies for early refills, and she missed two shifts at her job this month. Her last pill was yesterday, and she feels fine today with no tremor, sweating, or racing pulse.",
+  "discriminator": "Repeated failed cut-down attempts and hours spent obtaining extra pills, with no current autonomic signs, mark the behavioral pattern, not withdrawal."
+ },
+ {
+  "answer": 112,
+  "other": 53,
+  "vignette": "Dana, 41, was prescribed clonazepam for panic attacks two years ago. She now takes four times the original dose, has run out early three times, and has seen two other doctors for extra refills. She skipped her hiking group because of drowsiness and cannot focus at work. She reports no drinking of any kind in the past year.",
+  "discriminator": "She reports no drinking, so the compulsive pattern of early refills and extra prescribers centers on the prescribed pills rather than a different substance."
+ },
+ {
+  "answer": 115,
+  "other": 117,
+  "vignette": "A 46-year-old woman arrives at urgent care with tremor, sleeplessness, sweating, and a pulse of 112. Her nightly alprazolam, taken for eight years, ran out yesterday after a pharmacy delay, and her symptoms began that same evening. She has not had a drink in over a year, denies other drug use, and her ethanol level is undetectable. Her thyroid tests are normal. She reports the symptoms have disrupted her job.",
+  "discriminator": "Symptoms began within hours of abruptly running out of a long-term prescribed benzodiazepine, and the patient has had no alcohol intake for over a year."
+ },
+ {
+  "answer": 128,
+  "other": 15,
+  "vignette": "Marcus, 34, spent four days awake on a binge of crystal meth at home, then stopped abruptly. Over the next two days he slept fourteen hours daily, ate constantly, and felt tearful and flat. He had never had low mood before, and he has no history of depressive episodes during periods of sobriety. Symptoms began after stopping and were fading by day eight.",
+  "discriminator": "Depressive symptoms emerged only after abrupt cessation of a multi-day binge and resolved within a week, with no prior episodes during sobriety."
+ },
+ {
+  "answer": 128,
+  "other": 114,
+  "vignette": "Marco, 29, binged on pills and powder for six days, sleeping almost not at all, then stopped abruptly when his partner locked him out. Over the next two days he felt hopeless and irritable, slept fourteen hours at a stretch, ate constantly, and woke from vivid, frightening dreams. He has no runny nose, watery eyes, yawning, sweating, or diarrhea, and his pupils are normal.",
+  "discriminator": "Hypersomnia, hunger, and vivid dreams without autonomic signs like rhinorrhea, lacrimation, yawning, or mydriasis point to the stimulant rebound pattern rather than opioid withdrawal."
+ },
+ {
+  "answer": 113,
+  "other": 129,
+  "vignette": "Marcus, 41, has smoked a pack a day for twenty years. Over the past year he has tried to cut down three times, each time smoking more than he planned. He now spends his lunch breaks buying cigarettes, missed his daughter's recital to smoke, and quit hiking after breathlessness. His cardiologist warned him about his blood pressure, yet he keeps smoking.",
+  "discriminator": "Ongoing smoking across the past year despite cardiology warnings, plus repeated failed quit attempts and lost activities, shows a persistent pattern beyond abstinence symptoms alone."
+ },
+ {
+  "answer": 113,
+  "other": 15,
+  "vignette": "Maria, 34, has smoked a pack of cigarettes daily for twelve years. This year she tried to stop three times and relapsed within days each time. She smokes more than planned, often before breakfast, and once skipped her son's school play to step outside. She keeps smoking despite a persistent morning cough her physician has linked to her lungs. Her sleep, appetite, and hobbies are unchanged, and her mood is steady.",
+  "discriminator": "Her mood, sleep, appetite, and enjoyment are unaffected; the pattern of failed quits and use despite known lung harm settles it."
+ },
+ {
+  "answer": 129,
+  "other": 19,
+  "vignette": "Dana, 41, had smoked a pack a day for fifteen years. Yesterday morning she stopped completely. By evening she was snapping at her children, restless, jittery, and unable to focus on invoices. She slept only four hours and kept craving a cigarette. Before this week she had never worried about anything beyond ordinary deadlines. Her symptoms have eased steadily over three weeks.",
+  "discriminator": "Her anxiety and other symptoms began within a day of stopping daily smoking and are fading, with no prior chronic worry."
+ },
+ {
+  "answer": 129,
+  "other": 15,
+  "vignette": "Dana, 41, has kept a daily habit for fifteen years and quit abruptly yesterday before a flight. By this morning she was snapping at coworkers, unable to focus on reports, sleeping poorly, eating constantly, and feeling flat. She has no history of persistent low mood, and her mood was fine until she stopped.",
+  "discriminator": "Symptoms began within a day of abruptly stopping years of daily use, with no prior persistent low-mood episode, pointing to the withdrawal syndrome rather than a primary mood disorder."
+ },
+ {
+  "answer": 129,
+  "other": 113,
+  "vignette": "Marcus has smoked a pack a day for twelve years and never tried to quit before. He stopped abruptly when admitted to hospital on Monday morning. By that evening he was irritable, restless, sleeping poorly, and unable to focus on his reports at work. Symptoms are gradually easing a week later, and he has never lost control over how much he uses.",
+  "discriminator": "Symptoms began within hours of abrupt cessation after daily use, and he never lost control or failed to cut down."
+ },
+ {
+  "answer": 32,
+  "other": 31,
+  "vignette": "Nine days after a highway collision in which her car rolled, Maya, 34, keeps replaying the crash in intrusive images and wakes at night sweating. She feels detached from her surroundings, cannot recall the final seconds before impact, avoids driving past the intersection, and startles at car horns. Her sister reports she has been irritable and unable to concentrate at work for the past week.",
+  "discriminator": "Symptoms are documented at nine days post-crash, inside the 3-day-to-1-month window, which rules out the diagnosis requiring symptoms beyond one month."
+ },
+ {
+  "answer": 32,
+  "other": 33,
+  "vignette": "Maya, a 34-year-old nurse, was driving home when a truck slammed into her car, and she pulled a driver from the burning wreck. Four days later she still replays the screams nightly, wakes sweating, and feels oddly detached from her own kitchen. She has skipped her usual route and cannot recall how she got out of the car. Her sleep is broken and she startles at every horn.",
+  "discriminator": "Direct exposure to a life-threatening crash is the qualifying event here; adjustment disorder requires no such exposure."
+ },
+ {
+  "answer": 32,
+  "other": 10,
+  "vignette": "Nine days after a highway collision, Maya, 34, keeps replaying the crash in unwanted images, wakes most nights from dreams of the impact, and feels oddly detached from her surroundings. She now takes long detours to avoid the intersection where it happened. Her beliefs about the crash match what witnesses describe, and she perceives nothing that others around her do not. Her sleep is poor, and she startles at car horns at work.",
+  "discriminator": "Her intrusive crash memories and avoidance of the intersection are trauma-linked, and her reality testing is intact with no hallucinations or delusions, ruling out the alternative."
+ },
+ {
+  "answer": 33,
+  "other": 15,
+  "vignette": "Dana, 34, was laid off from her accounting job in March. Within two weeks she began crying at home, felt tense whenever she opened bank statements, and found her concentration slipping at work. She endorses just two of the usual sadness-related symptoms, sleeps and eats normally, and has no hopelessness or thoughts of death. Her distress seems excessive for a layoff she expected, and she is struggling to keep up with bills and her job search.",
+  "discriminator": "Only two symptoms are present, below the five-symptom threshold for the distractor, and symptoms began within weeks of an identifiable layoff."
+ },
+ {
+  "answer": 33,
+  "other": 31,
+  "vignette": "A 42-year-old warehouse supervisor was laid off two months ago when his plant closed. Since then he has felt tearful most days, snaps at his teenage children, and has struggled to sleep. He reports the layoff was stressful but denies any dangerous event, and he has no flashbacks or nightmares about it. He can still manage routine errands but has stopped looking for work.",
+  "discriminator": "The stressor was a job loss with no threatened death, serious injury, or sexual violence, and no intrusive or avoidant symptoms are present."
+ },
+ {
+  "answer": 33,
+  "other": 90,
+  "vignette": "A 34-year-old warehouse worker was laid off when the plant closed. Within six weeks he began snapping at his children, skipping calls from friends, and feeling tearful most evenings. He reports poor sleep and trouble focusing on job applications. He has no prior psychiatric history, no trauma exposure, and his symptoms have eased since starting a retraining program.",
+  "discriminator": "The triggering event is a plant layoff, not a person's death, so criteria tied to bereavement and a deceased person cannot apply."
+ },
+ {
+  "answer": 33,
+  "other": 32,
+  "vignette": "A 41-year-old accountant was laid off from her firm six weeks ago after twenty years there. Since then she has felt tearful most afternoons, worries constantly about money, and has stopped answering friends' calls. She sleeps poorly and has missed two job interviews because she cannot concentrate. She reports no exposure to violence, injury, or threat of death, and her symptoms began within two weeks of the layoff.",
+  "discriminator": "Symptoms have lasted six weeks after a non-traumatic layoff, beyond the one-month limit of the competing diagnosis, which also demands traumatic exposure."
+ },
+ {
+  "answer": 89,
+  "other": 34,
+  "vignette": "Maya, a 3-year-old adopted at age two after 18 months in a crowded orphanage, greets every new adult with open arms. In a clinic waiting room she climbed onto a stranger's lap and then walked out the door holding his hand without glancing back at her mother. Her mother reports the same at playgrounds and stores. When Maya is hurt, she turns to whichever nearby adult is closest rather than to her mother.",
+  "discriminator": "She readily leaves with and seeks comfort from unfamiliar adults without checking back on her mother, rather than showing guarded, withdrawn stance toward caregivers."
+ },
+ {
+  "answer": 89,
+  "other": 1,
+  "vignette": "Four-year-old Mia spent her first two years in an understaffed institution and joined her adoptive family eight months ago. At a clinic waiting room she walked up to a stranger, climbed onto his lap, and chatted about her shoes. When her mother stepped away to sign forms, Mia wandered out with a passerby without glancing back. Her conversations flow naturally, she shares toys, and she plays pretend games with no lining up of objects or repetitive movements.",
+  "discriminator": "Intact back-and-forth reciprocity with no restricted or repetitive behaviors excludes the spectrum option, while the institutional history and eager approach to strangers fit."
+ },
+ {
+  "answer": 31,
+  "other": 32,
+  "vignette": "Six weeks after a highway collision in which a passenger died beside her, Maya keeps replaying the crash in unwanted images, and she now takes a different route to avoid the intersection. She sleeps poorly, startles at car horns, snaps at her partner, and has stopped seeing friends who remind her of that day. She blames herself for not swerving and feels numb toward her kids. Her work performance has slipped.",
+  "discriminator": "Symptoms persisting past one month (here, six weeks) rule out acute stress disorder, which is limited to the first month after the event."
+ },
+ {
+  "answer": 31,
+  "other": 33,
+  "vignette": "Marcus, a 34-year-old delivery driver, was rear-ended and watched the other driver die in the burning wreck. For five months he has had recurring vivid images of the fire, wakes sweating from nightmares, and has stopped driving on highways. He jumps at car horns, snaps at his partner, and sleeps about four hours a night. His alcohol use began after the crash and he now drinks daily.",
+  "discriminator": "He witnessed a fatal crash, a qualifying exposure, and full criteria persisting five months exclude adjustment disorder."
+ },
+ {
+  "answer": 31,
+  "other": 15,
+  "vignette": "A 34-year-old nurse was pulled from a rollover crash on the highway last spring. Since then she has had nightmares about the crash most nights and flashbacks of the screaming passenger whenever she hears brakes squeal. She now drives forty minutes to avoid that highway and has stopped visiting her sister's house, which sits along the route. She also sleeps poorly, startles easily, and feels detached from coworkers. Her mood is stable and she still enjoys her garden.",
+  "discriminator": "Trauma-linked reexperiencing (nightmares, flashbacks) and cue-driven avoidance after a violent crash settle it; depression lacks these and mood here is preserved."
+ },
+ {
+  "answer": 31,
+  "other": 20,
+  "vignette": "Dana, 34, was rear-ended at a highway interchange three months ago when a truck ran a red light. Since then she has had recurring dreams of the collision and wakes drenched in sweat. She now takes a longer route to avoid that interchange and no longer drives at night. She is irritable with her husband, sleeps poorly, and startles at car horns. She denies any sudden spells of intense fear that come out of nowhere.",
+  "discriminator": "Cue-linked nightmares of the crash and avoidance of that interchange, not abrupt surges of fear, settle it."
+ },
+ {
+  "answer": 90,
+  "other": 15,
+  "vignette": "Eighteen months after her husband died in a car accident, Marta sets out two coffee cups each morning. She longs for his voice and searches the street whenever a truck passes. Sadness hits in waves, mostly when she hears his favorite song or sees his jacket, then eases. She feels she is a capable nurse and enjoys her garden. Most days she avoids his side of the closet and feels part of herself died with him.",
+  "discriminator": "Her low mood arrives in waves tied to reminders of her husband, while her self-worth and enjoyment of other areas of life remain intact."
+ },
+ {
+  "answer": 90,
+  "other": 33,
+  "vignette": "Two years after her husband died in a car accident, Marisol still sets out his coffee cup each morning and cannot bring herself to enter his study. Most days she aches for his voice and feels her life has lost its meaning. She has stopped seeing friends and quit her job as a nurse, and she feels hollow and lonely. Sleep is broken. Sadness hits hardest when she passes places they once shared.",
+  "discriminator": "Her husband died over two years ago, and nearly daily yearning plus several other symptoms persist, so the twelve-month adult time threshold is met."
+ },
+ {
+  "answer": 34,
+  "other": 1,
+  "vignette": "Mei, age three, spent her first two years in an understaffed orphanage where caregivers rarely comforted her. After adoption, she turns away and does not reach for her new mother when frightened, showing little joy at home. At preschool she plays easily beside peers, speaks fluently, and has no repetitive routines. Her mother says she is slowly warming up in the stable home.",
+  "discriminator": "Withdrawal follows an understaffed orphanage and eases in a stable home, with no restricted or repetitive behaviors present anywhere."
+ },
+ {
+  "answer": 34,
+  "other": 89,
+  "vignette": "Mariah, age three, spent her first two years in an understaffed institution where crying often went unanswered. Since moving to her foster home eight months ago, she rarely smiles, and when frightened she turns away from her foster mother rather than reaching for her. Her foster mother's soothing is pushed away. With the clinic receptionist, Mariah stays close to the wall and hides her face from strangers.",
+  "discriminator": "She withdraws from and rejects comfort from her consistent foster mother while staying wary of strangers, rather than approaching unfamiliar adults without hesitation."
+ },
+ {
+  "answer": 34,
+  "other": 31,
+  "vignette": "Maya, age 3, has lived in four homes since she was 18 months old, and each placement ended after a few months. Her current foster mother reports that Maya rarely seeks comfort when frightened, pushes away offers of cuddling, and shows little joy even during calm bath time. She plays quietly alone and watches adults closely. Her distress does not seem linked to any particular event, and she is equally guarded with every adult in the house.",
+  "discriminator": "Withdrawal is generalized toward all caregivers and present in calm moments, not tied to a specific event, reminder, or intrusive re-experiencing."
+ }
+]
