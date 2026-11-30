@@ -133,3 +133,12 @@ Stage -> model, and why:
 | grading (prefix solve + audit) | GLM-5.3-flash (batch) | cheapest, different family from both writers |
 | explanations | GLM-5.3-flash (batch) | answer fixed; cheap tier |
 | Groups tiles, Duel rounds | DeepSeek v4.1-flash (batch), checked by GLM | cheap tier; tiles merged with Haiku's |
+
+**HY4 and caching (measured, testing paused 1 Dec at Oscar's request)**: HY4's production drafts got 6% of
+input tokens from cache. That is mostly structural: HY4 writes one draft per diagnosis, so the only prefix
+shared across its requests is the system prompt (about half of each prompt). Its caching is implicit and
+per provider (Tencent and Together serve it and keep separate caches), and it isn't controllable with
+cache_control. A follow-up (pin to Tencent, which costs half as much as Together, cap output at 1,200 tokens
+because valid answers are 280-470 tokens and runaways burned most of HY4's spend, warm the cache before fanning
+out) is drafted but uncommitted and untested. HY4 contributes 21 of 122 live cases; every other stage's cache
+rate is in the tables above.
