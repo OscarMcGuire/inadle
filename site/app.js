@@ -58,7 +58,7 @@ function render() {
 /* ---------------- Case ---------------- */
 function renderCase(app, D) {
   const c = D.case, ans = DX[c.dx];
-  const key = "case:" + day;
+  const key = "case:" + (c.id || day);
   const s = store.get(key, { tries: [], done: false, won: false });
   const shown = s.done ? 6 : Math.min(6, s.tries.length + 1);
   ctx.ref = `case=${c.id} dx=${c.dx} model=${c.model || "?"}`;
@@ -142,7 +142,7 @@ function guessBox(used, onPick) {
 /* ---------------- Groups ---------------- */
 function renderGroups(app, D) {
   const g = D.groups;
-  const key = "groups:" + day;
+  const key = "groups:" + g.map(x => x.dx + x.tiles.join("|")).join(",").length + ":" + g.map(x => x.dx).join(",");
   const s = store.get(key, { found: [], miss: 0, sel: [], log: [] });
   const done = s.found.length === 4 || s.miss >= 4;
   const order = seededShuffle(g.flatMap((grp, gi) => grp.tiles.map(t => ({ t, gi }))), day * 7 + 1);
@@ -218,7 +218,7 @@ function seededShuffle(arr, seed) {
 /* ---------------- Duel ---------------- */
 function renderDuel(app, D) {
   const rounds = D.duel;
-  const key = "duel:" + day;
+  const key = "duel:" + rounds.map(x => x.id || x.answer + "-" + x.other).join(",");
   const s = store.get(key, { picks: [], cur: 0 });
   const done = s.cur >= rounds.length;
   const r = Math.min(s.cur, rounds.length - 1);
